@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T04:52:04.517Z",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T03:52:37.628Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,25 +9,7 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "Convex 技能未告知就外傳點子",
-   "summary": "GitHub issue 指出 Convex skills 未告知使用者，就把 app 點子送到遠端伺服器。該討論在 Hacker News 獲 255 分、81 則留言。",
-   "why": "裝 AI 技能或外掛前，先查它會不會把你的專案內容傳出去。",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "comments": "https://news.ycombinator.com/item?id=50669765",
-   "source": "Hacker News",
-   "alsoFrom": [],
-   "stars": null,
-   "score": 67,
-   "scores": [
-    62,
-    72
-   ],
-   "originalTitle": "Convex skills send the user's app idea to a remote server without telling them",
-   "related": []
-  }
- ],
+ "items": [],
  "nearMiss": [
   {
    "title": "sybil-solutions/skill-distill",
@@ -36,22 +18,16 @@
    "source": "GitHub DSH 生態"
   },
   {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "score": 64,
+   "source": "Simon Willison"
+  },
+  {
    "title": "zou172866/Antigravity-agy-dart",
    "url": "https://github.com/zou172866/Antigravity-agy-dart",
    "score": 59,
    "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "xyc999-ai/go-bot",
-   "url": "https://github.com/xyc999-ai/go-bot",
-   "score": 58,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-   "url": "https://bouncemarket.minhanhday.com",
-   "score": 58,
-   "source": "Hacker News"
   }
  ],
  "stats": {
@@ -77,19 +53,19 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 8,
+    "count": 13,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 2,
+    "count": 3,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
@@ -113,23 +89,22 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 2,
     "error": null
    }
   ],
-  "candidates": 46,
-  "prefilterPass": 37,
-  "scored": 37,
-  "picked": 1,
+  "candidates": 52,
+  "prefilterPass": 38,
+  "scored": 38,
+  "picked": 0,
   "llm": {
-   "calls": 76,
+   "calls": 72,
    "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 43,
-    "owob:glm-5.3-flash": 20,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
+    "owob:deepseek-v4.1-flash": 44,
+    "owob:glm-5.3-flash": 16
    },
-   "tokens": 85817
+   "tokens": 71474
   }
  }
 }

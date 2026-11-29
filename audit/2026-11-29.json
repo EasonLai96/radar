@@ -1,0 +1,1563 @@
+[
+ {
+  "title": "Marvisak/VIctory",
+  "url": "https://github.com/Marvisak/VIctory",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 14184,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-23T21:47:25Z",
+  "body": "An attempt at running GTA VI on PC\n\nREADME 節錄：# VIctory Runs Grand Theft Auto VI (Xbox Series X|S) natively on Windows, from files the user supplies. The title's x86-64 code runs unchanged inside our process; VIctory supplies the platform underneath it and converts the title's data, ahead of time where it can (shaders and pipelines too, see Getting started) and on first use otherwise. See docs/architecture.md. ## Status (2026-11-25) **Not playable yet, because of the framerate: about 1 frame per second in the world.** Nothing else keeps the game from working: the title boots, runs its menus at its own 30 fps, loads the world, plays the intro cutscene and reaches the **prologue**, the mission after it, with the graphics fully displayed. | Stage | State | |-------|-------| | Boot, first-boot screens (accessibility, language, settings, legal) | works, 30 fps | | Intro video with sound | works | | Start screen, profile and saves | works | | Loading into the world (about a minute) | works | | The intro cutscene | plays at about 1 fps (0.9-1.0 s a frame, warm cache, quiet machine): textured and lit characters with whole hair, buildings, sky, depth of field, the title card, credits and interface. Missing: ray-traced shadows and indirect light, the local-light shadow mask. Seen in some shots: a pink band over nearer bodies, a stand-in head on a secondary character for a few frames | | The prologue | reached; the graphics are fully displayed, at about 1 fps | In the intro cutscene at ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案，遊戲移植與D3D12渲染技術"
+  },
+  "scores": [
+   52,
+   59
+  ],
+  "score": 55,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "RMvdesi/obsidian-prism",
+  "url": "https://github.com/RMvdesi/obsidian-prism",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 3200,
+  "language": "JavaScript",
+  "topics": [
+   "antigravity",
+   "desktop-customization",
+   "developer-tools",
+   "gplv3",
+   "optical-ui",
+   "spring-animation",
+   "theme",
+   "ui-theme",
+   "webgl2"
+  ],
+  "publishedAt": "2026-11-17T02:50:21Z",
+  "body": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)\n\nREADME 節錄： # Obsidian Prism **A native optical UI suite for Google Antigravity** **English (Current)** | 简体中文 Four dark & daylight themes · 2D Flat Periodic Model Picker (default) & 3D Mode · 512K context vial · Reasoning effort slider · Pixel companions · Custom Static / Video Wallpaper (Beta) · Chat Mode (Beta) **Roadmap & Channel Registry** · **Host Compatibility Matrix** · **Changelog** · **Releases** · **Discussions** · **Issues** 🟡 v1.0.8 Release Stabilization — Bug fixes, host compatibility &amp; Class-A zero-degradation performance work only; new features target v1.0.9-beta.1 · Roadmap &amp; Channel Registry · Host Compatibility Matrix Footage is rendered frame by frame by an offline stage that runs this repository's front-end source directly. All workspaces and conversations shown are fictional. > **Non-Affiliation & Trademark Disclaimer** > > **Obsidian Prism is an independent open-source project and is not affiliated with or endorsed by Google LLC.** > References to “Antigravity” and “Google” are strictly for compatibility and descriptive purposes. --- ## Highlights - **Four themes, one click**: **Obsidian Dark** and **Warm Charcoal**, plus **Daylight Crystal** and **Warm Alabaster** — with automatic light/dark following and unified Smoked Obsidian faceted surfaces. - **2D Flat Periodic Model Picker (Default · -80%+ Payload, 0 Residen",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "為 Antigravity  coding agent 開發的原生 UI 套件與開發工具"
+  },
+  "scores": [
+   28,
+   24
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "PocketBase has moved off GitHub",
+  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T22:12:15.000Z",
+  "body": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 232 # Comments: 96",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "PocketBase 開源後端開發工具的動向，與開發者相關"
+  },
+  "scores": [
+   40,
+   42
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T17:45:40.000Z",
+  "body": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correc",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "談AI繪圖、SVG與模型設計能力，與開發實作相關"
+  },
+  "scores": [
+   60,
+   69
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] Inside the exploding Coding Data Market",
+  "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T03:45:59.000Z",
+  "body": "November 27, 2026 — How frontier labs buy training data.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "探討前沿實驗室採購程式訓練資料，與AI模型開發相關"
+  },
+  "scores": [
+   27,
+   18
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "trustno1-coder/VIctory-NVIDIA",
+  "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 7217,
+  "language": "Rust",
+  "topics": [
+   "compatibility-layer",
+   "directx-12",
+   "dlss",
+   "frame-generation",
+   "nvidia",
+   "rust"
+  ],
+  "publishedAt": "2026-11-25T23:35:29Z",
+  "body": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.\n\nREADME 節錄：# VIctory on NVIDIA > **Reporting a problem?** Please attach **both** logs from the run that went > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address > bar of File Explorer to get there. > > 1. **The play log**, in `%LOCALAPPDATA%\\victory\\logs\\`: the newest > `victory-nvidia-play- - - .log` (from `victory.exe`) or > `victory-nvidia- - .log` (from the script launcher). The window > shows its path at the start, on the line `Log: ...`. > 2. **The crash log**: `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\crashes.log`, and, > if there is one from that run, the newest `victory- - - .crash.log` > in `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\temp\\`. > > Also say which GPU, Windows version (10 or 11) and release you used. ## Frame generation: what your card supports | Your card | Frame generation | Limits | | --- | --- | --- | | GeForce RTX 40 and RTX 50 | **DLSS frame generation** | 2x on RTX 40; more than 2x (up to 6x) needs an RTX 50 | | GeForce RTX 20 and RTX 30 | **AMD FSR 3 frame generation**, or **DLSS multi frame generation (MFG) through the MFG Unlocker mod** (F1, MFG UNLOCKER; see below) | FSR 3: **2x at most**. MFG Unlocker: a third-par",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層，涉及 DLSS 與圖形開發"
+  },
+  "scores": [
+   42,
+   37
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sybil-solutions/inference-optimisation-skill",
+  "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2929,
+  "language": "Python",
+  "topics": [
+   "agent-skill",
+   "benchmarking",
+   "claude-code",
+   "inference",
+   "llm",
+   "speculative-decoding"
+  ],
+  "publishedAt": "2026-11-16T18:40:04Z",
+  "body": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization\n\nREADME 節錄：# inference-optimisation An agent skill for **hill-climbing the speed of a local LLM server** on any hardware and any quantization. It covers: - single-user and concurrent decode - speculative decoding - prefill - KV cache size - startup time and time to first token It works under a memory cap, and every result has to survive a full-context stability check. It encodes how we actually got these speedups. It is not a list of flags. The workflow: 1. Compute the theoretical ceiling. 2. Change one thing at a time. 3. Measure against interleaved controls. 4. Log every result, including the failures. 5. Gate on long-context retrieval. 6. Qualify a clean, pinned build before publishing. It works with Claude Code and any agent that loads `SKILL.md`-style skills. Any model can also follow it from `PROMPT.md`. ## What we've been able to accomplish Results from the hill-climbs this skill was distilled from. Every number was measured on the hardware named; see the linked sources for methods and raw data. | Hardware | Model / quant / engine | Before → after | |---|---|---| | **Intel Arc B390 iGPU** (laptop, 64 GB unified LPDDR5X, ~115 GB/s) | Ornith-1.5-35B-A3B, EXL3 4 bpw, SGLang XPU + MTP | Decode, 1 user: 43.6 → **53 tok/s** (median) Decode, 4 users: 84.7 → **103 tok/s** Prefill 32K: 1,037 → **1,660 tok/s** Prefill 256K: 297 → **628",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Agent skill 優化本地 LLM 推理速度，屬 coding agent 與技能範疇"
+  },
+  "scores": [
+   37,
+   35
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The importance of understanding what the fuck is going on",
+  "url": "https://blog.jsbarretto.com/post/understanding",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T21:41:36.000Z",
+  "body": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 178 # Comments: 95",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅標題，難判斷是否與開發工具相關"
+  },
+  "scores": [
+   18,
+   32
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-charts-pie 0.1a0",
+  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T06:28:23.000Z",
+  "body": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 圖表外掛開源發布，屬開發工具"
+  },
+  "scores": [
+   34,
+   18
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+  "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-27T22:19:18.000Z",
+  "body": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "談AI訓練資料市場與定價，與模型開發相關"
+  },
+  "scores": [
+   15,
+   14
+  ],
+  "score": 14,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "fxceless/victory-fork",
+  "url": "https://github.com/fxceless/victory-fork",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3386,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-24T18:02:37Z",
+  "body": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.\n\nREADME 節錄：# VIctory fork **As of 27 November 2026 this repository is based on VIctory-NVIDIA by trustno1-coder.** Its tree at commit `959dcaf` replaces this fork's own line of work. **Why.** On the PC this fork was developed on (GeForce RTX 4070, 32 GB of RAM), VIctory-NVIDIA runs the title clearly better. In a 25-minute play session at 2560x1440 it averaged about 17 frames a second in the open world and took about half the frame time of this fork's last code in the busiest scenes, which averaged about 10 frames a second at a lower render size. The two sessions did not cover the same scenes, so these are not a controlled comparison; the gap was large enough to settle the choice. This fork therefore stops its own line and builds on VIctory-NVIDIA from now on. **Credit.** Everything below this section, and the code in this repository, is the work of trustno1-coder and the contributors to VIctory-NVIDIA (see that repository's history and the Credits section further down), built on VIctory by Marvisak and its contributors. Thank you. **Status, 28 November 2026.** This is VIctory-NVIDIA's tree at `959dcaf`, run as measured below, plus the water fixes. **Ray tracing is on by default** (the title's own structure builder and ray programs; `play --set VICTORY_BVH_BUILDER=0` plays without it). On a GeForce RTX 4070 (32 GB of RAM), 1920x1080 inside upscaled to 2560x1440, sta",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源相容層專案，涉及D3D12與著色器重編譯，並用Claude Code開發"
+  },
+  "scores": [
+   30,
+   41
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sybil-solutions/skill-distill",
+  "url": "https://github.com/sybil-solutions/skill-distill",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1037,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-21T01:43:00Z",
+  "body": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task\n\nREADME 節錄：# skill-distill A frontier model did a task well. Can an open-weight model do the same task, given the right instructions? `skill-distill` is a skill for Claude Code or Codex (the **teacher**). You call it at the end of a good session and name a **student**: an agent harness plus a model, for example omp with DeepSeek-V4.1-Flash. The teacher then loops: 1. reads the session and writes a skill for the student; 2. starts the student in tmux, on a fresh copy of the starting state, with the original prompt and the skill; 3. compares what the student produced with what the reference produced; 4. finds the first place the student went wrong and fixes the skill there; 5. runs again, three trials per version, until the student matches the reference. You make the final call: the teacher shows you the reference and the student's best results side by side, and the skill counts as done only when you accept it. The result is two things: the reusable **operator skill** in this repo, and a **produced skill** for one task, one model and one harness. ## Install ``` git clone https://github.com/sybil-solutions/skill-distill ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.claude/skills/skill-distill # Claude Code ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.agents/skills/skill-distill # Codex ``` Requirements: `tmux`, `git`, Python 3.10+, and the student harness inst",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "將 Claude Code／Codex 工作階段蒸餾成技能供開源模型使用，屬 Agent 技能開發工具"
+  },
+  "scores": [
+   62,
+   68
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "url": "https://tinysfo.com",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T20:19:37.000Z",
+  "body": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 342 # Comments: 111",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "瀏覽器即時3D小專案，與Web前端及遊戲開發相關"
+  },
+  "scores": [
+   55,
+   59
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-charts 0.4a0",
+  "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-27T23:57:17.000Z",
+  "body": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源外掛開發與 Claude 輔助寫程式相關"
+  },
+  "scores": [
+   38,
+   28
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ProjectLeonida/mandy",
+  "url": "https://github.com/ProjectLeonida/mandy",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3305,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-23T23:54:39Z",
+  "body": "A continuation of Leonida, the Xbox > PC port interface for GTA VI\n\nREADME 節錄： Leonida Continued Grand Theft Auto VI (Xbox Series) running on Windows, from your own copy. Other languages | Status | Playing it | Known problems | The rest of the repository | Want to help? | Credits | License | Discord | Telegram Leonida runs the Xbox Series version of Grand Theft Auto VI on a Windows PC. The console's CPU is x86-64 like a PC's, so the game's own code is loaded and run natively; the console's system software is reimplemented, and its graphics programs are translated for the PC's graphics card. You load a save and play in the open world. The game is played on the **Direct3D 12 runtime in `d3d12/`** (`leonida.exe`), which grew from VIctory and its forks. It builds itself on your PC and translates the game's shaders itself: you need neither the large shader and asset build nor the second runtime described under *The rest of the repository*. > [!IMPORTANT] > This repository **does not contain the game, keys or an executable**, and it does not explain how to get them. You > need your own copy, with its files already readable on disk. Nothing here decrypts or works around any protection, > and nothing goes online. Everything it creates (translated shaders, caches, extracted assets and your saves) comes > from your game and stays on your PC. Never share those files. > [!NOTE] > **This is a continuation of NotRexed's Leonida project.** The original > author has left the project, and dev",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源靜態重編譯專案，涉及Vulkan/D3D12與遊戲技術"
+  },
+  "scores": [
+   48,
+   67
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThreatDefence/agentic-attack-detections",
+  "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 819,
+  "language": "Python",
+  "topics": [
+   "agentic-ai",
+   "ai-security",
+   "blue-team",
+   "defender-xdr",
+   "detection-engineering",
+   "ioc",
+   "kql",
+   "llm-security",
+   "microsoft-sentinel",
+   "sigma",
+   "sigma-rules",
+   "stix",
+   "suricata",
+   "suricata-rules",
+   "threat-detection",
+   "threat-hunting",
+   "threat-intelligence",
+   "yara",
+   "yara-rules",
+   "zeek"
+  ],
+  "publishedAt": "2026-11-20T00:06:24Z",
+  "body": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.\n\nREADME 節錄：# Agentic Attack Detections Open-source detection rules, hunting queries and indicators for security teams. They cover agentic attack frameworks: tools that hand an intrusion to AI agents, which plan, run real attack tools and keep going until they reach a goal. Free to use under the MIT license. Fixes, false-positive reports and new indicators are welcome. ## What is here - **Framework folders.** ARTEX and its AntiFox fork, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI, Decepticon, Shannon, PentestGPT, Cyber-AutoAgent, CAI, HackSynth, VulnBot, AutoPT, PentestAgent (the paper's and GH05TCREW's), Dark Moon, NyxStrike, sapper-v2, NeuroSploit, Vigilo, Pentest Copilot, cyber-harness, CHYing-agent, Hexstrike-redteam, pentest-ai, LazyOwn, H-Pentest, Incalmo, Virga, MCP Kali Server, ARIA-X, Mitsu, burp-ai-agent, RAPTOR, Blitz Strike, Nebula, Clearwing, BreachWeave, numasec, Pentest Harness, Agentic Bug Hunter, 0security, Sage (Mythic), PentestCode, hackingBuddyGPT, AutoPentester, MAPTA, PentesterFlow, Pentest Agent Suite, Cain, KaliGPT, Pensar Apex, MCP for Security, Guardian, Cybermes, ARTEMIS, CTF Agent, OpenHack, RedAI, Cochise",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源AI agent攻擊偵測規則，屬Agent安全工具"
+  },
+  "scores": [
+   22,
+   38
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Gmail \"Send as\" ends January 2027",
+  "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T20:07:37.000Z",
+  "body": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 320 # Comments: 195",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Gmail 寄件功能與開發工具無實質關係"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opengame",
+  "url": "https://github.com/nexu-io/opengame",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3030,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-game-generator",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "dsh-plugin",
+   "game-development",
+   "game-engine",
+   "indie-game",
+   "local-first",
+   "mcp",
+   "mini-games",
+   "threejs",
+   "unity",
+   "unreal-engine",
+   "vibe-coding",
+   "wechat-minigame"
+  ],
+  "publishedAt": "2026-11-25T10:35:45Z",
+  "body": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.\n\nREADME 節錄： The First Super Game Agent — Open-Source Full-Stack AI Game Studio Quick Start · Agents · Playable Templates · Why OpenGame · Publish &amp; Monetize · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 # Introducing OpenGame OpenGame is **the first open-source Super Game Agent** — turning **DeepSeek (DSH)**, **Claude Code**, **Codex**, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio. Go from a single idea to **AAA-grade 3D worlds** or **monetization-ready viral mini-games** in one end-to-end pipeline. - 🚀 **Build AAA-Grade 3D Games with Your Agent.** Drive full-stack 3D gameplay, art, music, and voice straight from **DeepSeek (DSH)**, **Claude**, **Codex**, or **Gemini** — from one prompt to playable 3D action, racing, and open-world games. - 🎮 **One-Click Remix & Re-style Any Game.** Start from **25 built-in playable templates** (3D, voxel, anime, pixel & 9:16 hits) with full editable source — keep proven mechanics while swapping characters, worlds, and art styles in minutes. - 💰 **Build Games That Earn: Create → Verify → Monetize.** Automated logic checks, balance simulation, headless playtesting, covers, and gameplay trailers — ship live web ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 遊戲生成工具，整合 coding agent 與小遊戲開發"
+  },
+  "scores": [
+   40,
+   74
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zou172866/Antigravity-agy-dart",
+  "url": "https://github.com/zou172866/Antigravity-agy-dart",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 263,
+  "language": "JavaScript",
+  "topics": [
+   "ai-coding",
+   "antigravity",
+   "antigravity-plugin",
+   "context-management",
+   "context-window",
+   "fts5",
+   "google-antigravity",
+   "kv-cache",
+   "mcp",
+   "mcp-server",
+   "performance",
+   "prompt-caching",
+   "ripgrep",
+   "token-optimization"
+  ],
+  "publishedAt": "2026-11-20T12:39:45Z",
+  "body": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.\n\nREADME 節錄： 简体中文 · **English** # agy-dart **Google Antigravity plugin — Save tokens · Improve cache hits · Keep cache warm on demand · Catch silent background quota burn · Rescue stalled chats** Zero extra dependencies · Works automatically in the background · Built-in right-sidebar dashboard _or_24%2B-38bdf8.svg) How to Install · Changelog · Security · Third-Party Notices --- ## What does this plugin do? `agy-dart` is a token-saving, cache-watching, and session-rescue plugin built for **Google Antigravity** (also supports DeepSeek Harness, Claude Code, and Codex via `--target`). Once installed, it runs quietly in the background — **no new commands to memorize, just chat and code as usual**: ### 1. Combine small steps into fewer turns When the AI needs to search several terms, it runs them in one batch; when it edits multiple files, it edits them together and runs checks in the same step instead of resending your entire chat history turn after turn. ### 2. Block noisy output & read large files smartly If a test run dumps 3,000 lines of logs, the plugin passes only the key failure lines to the AI (e.g., line 42 failed, the other 199 passed) and keeps the full log locally for lookup. On huge code files, it hands over a line-numbered outline first so the AI reads only the lines it needs. ### 3. Monitor c",
+  "prefilter": {
+   "label": "PASS",
+   "reason": " coding agent 外掛，與 DSH、上下文及省 token 直接相關"
+  },
+  "scores": [
+   57,
+   62
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T17:53:53.000Z",
+  "body": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 169 # Comments: 100",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "地震災害新聞，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Reukix/Reloc",
+  "url": "https://github.com/Reukix/Reloc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2756,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-11-25T17:29:48Z",
+  "body": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)\n\nREADME 節錄： Reloc 面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具 基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文与韩文 · 通过本机虚拟外设实现外设级定位注入 --- ## 简介 **Reloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories` 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（`$GPGGA` / `$GPRMC`）报文流式下发，使系统以标准外设 GPS 身份接收实时坐标。 **无需实体外设、无需电脑、无需设备配对文件、无需代理回环、VPN 或依赖 Wi-Fi**，蜂窝网络下同样可单机完成定位注入。 --- ## 核心功能 | 模块 | 能力说明 | | :--- | :--- | | **定格定位** | 地图点击选点、视野内实时搜索联想（Apple `MKLocalSearch` + OpenStreetMap Nominatim 兜底）、手动输入 WGS-84 / GCJ-02 坐标与海拔、自动查询真实地形海拔、多级反地理编码兜底、选点距真实位置测距与 >15 km 远距离预警、运行中浏览并热更新目标位置 | | **轨迹模拟** | 支持 **贴路规划**（多途经点沿路规划、长按拖动途经点微调）、**手绘轨迹**（单指描画操场跑道/公园环线，靠近起点自动平滑闭合）与 **GPX 导入/导出**（GPX 1.0/1.1），支持 **中段起跑**（拖动起跑进度条从路线任意位置出发）；内置步行/跑步/骑行/驾车 4 档预设、实时调速与 **配速（min/km）显示**、拟真配速波动与转弯减速、可选 **模拟红绿灯/短暂停顿**；支持单次/折返/闭合循环及 **目标里程 / 目标圈数自动停止** | | **虚拟摇杆** | 独立 **360° 悬浮虚拟摇杆** 自由漫游模式，支持实时推杆转向、4 档快捷速度与自由调速，支持 **锁定航向自动巡航**（后台持续按锁定方向匀速行进） | | **多源地图与纠偏** | 默认使用 **Apple 地图（MapKit 原生）** 并内置精确中国大陆多边形 GCJ-02 ↔ WGS-84 双向纠偏（港澳台与海外零偏移）；同时内置免 API Key 的 **全球街道图（Esri） / OpenStreetMap / 全球卫星图** 纯原生 WGS-84 瓦片地图；可选 ±0.6 m 自然微漂移与关闭灵动岛后台提示 | | **本机直连与防回弹** | 本机虚拟外设通道断线自动退避重连；提供 **一键刷新定位服务（画中画悬浮倒计时，支持自动 7s/18s 或自定义 7s/15s/30s）**；内置 Surge / Shadowrocket / Loon / Clash 安全防回弹代理规则（仅屏蔽 `gs-loc`，保留 Apple 地图与搜索） | | **长时后台保活** | 纯原生定位后台运行（无静默音频冲突与额外功耗）、事件驱动低唤醒循环、单调时钟防校时卡死、瞬态断线与意外退订自动退避自愈 | | **快捷指令与自动化** | 提供原生 Apple 快捷指令：**开始虚拟定位**、**开始收藏路线**、**指定坐标定",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 定位模擬開發工具，涉及協議與 App 開發"
+  },
+  "scores": [
+   37,
+   46
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ATtacK030130/antigrative-dashboard",
+  "url": "https://github.com/ATtacK030130/antigrative-dashboard",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 259,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-11-17T13:25:48Z",
+  "body": "Compact Antigravity token throughput and quota widget\n\nREADME 節錄： # Antigrative Dashboard Token throughput, cache hits and context usage in the model selector row. Hover over context for pace forecasts, window usage and five-hour / weekly quotas too. Keep the summary visible. Hover for the details. Preview · IDE · CLI · Install · Enable or remove · Compatibility · FAQ · 中文 **v0.9.19:** Fixes weekly full-quota token reference skew after global quota resets and across **All local** multi-account views by converting cost-space `estimatedFullUsd` via the active window's own rate (and post-anchor rate on mid-cycle resets) consistently across the strip, side panel, and Usage dashboard (#26); fixes macOS standalone **Antigravity IDE 2.8.0+** process ownership detection for unquoted `Antigravity IDE.app/Contents/MacOS/Electron` paths and bundled `agy --hub` (#28). Release notes · Compatibility. ## Preview Speed and cache Context and shared quotas Daily and weekly activity Iceberg chart &amp; punch card Model breakdown · cache hit rate &amp; estimated cost Real live screenshots captured from Antigravity Desktop 2.34.0 running v0.9.15 (desktop App widget, not IDE screenshots). Language choices are at the bottom of context details. **Keep working. The numbers are already there.** | See the speed | Know your quota | Stay focused | | --- | --- | --- | | Weighted session TPS, last-request TPS, model and tool time, and time to first token. | Separate Gemini and Claude/GPT quota groups, with",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI coding IDE 的 token 用量與額度監控工具，與 DSH 開發相關"
+  },
+  "scores": [
+   36,
+   33
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Computer Disease (2020)",
+  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T17:12:25.000Z",
+  "body": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 212 # Comments: 82",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "費曼軼事隨筆，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "DeadInternetStudios/100x-engineer-skill",
+  "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1845,
+  "language": "JavaScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "cursor",
+   "formal-verification"
+  ],
+  "publishedAt": "2026-11-23T11:06:07Z",
+  "body": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code\n\nREADME 節錄： # 100× ENGINEER SKILL ### No more \"almost works\" agentic coding *100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code. I use it to ship over 1,000 PRs to production every month, with a rollback rate below 2%.* English · Español · 中文 · Português · Русский · 日本語 · Français · Deutsch · العربية · हिन्दी · 한국어 · Bahasa Indonesia · Türkçe · Tiếng Việt · বাংলা · Italiano · Polski · ไทย · Українська · Nederlands > **100x engineer** > /ˈwən ˈhən-drəd eks ˌen-jə-ˈnir/ > *noun* > > A software engineer said to possess the output of one hundred ordinary engineers, without the meetings, questions, or failing tests. Your agent says it's done. You open it and it *kinda* works. It always looks fine, but it's never quite ready to ship. **100x makes your coding agent solve the last 10% of development.** **It splits the work into small blocks, formally verifies each one, then checks that the blocks work together.** 136B tokens in 30 days · 1 engineer · Serious projects · Over 1,000 PRs · $250k cache savings It is an open-source skill for Claude Code, Cursor and Codex. Give it one job, like adding a feature to your app or building a small app from scratch. It plans the work, builds it, polishes it and tests the part that matters most. A second AI model reviews it. You get a report with screenshots, test results and anythin",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code／Codex 技能，與 coding agent 實質相關"
+  },
+  "scores": [
+   43,
+   66
+  ],
+  "score": 54,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "weile10000/xc2-ns2-recomp",
+  "url": "https://github.com/weile10000/xc2-ns2-recomp",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 207,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-16T15:01:20Z",
+  "body": "Static recompilation of Xenoblade Chronicles 2 (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.\n\nREADME 節錄： # Xenoblade Chronicles 2 · Nintendo Switch 2 Edition **Ahead-of-Time (Static) Recompilation for Windows x86-64 · Native Vulkan Renderer** **English** · 中文 · Releases · Changelog · Compatibility · Mods · Voice Subtitles · Issues --- An ahead-of-time (\"static\") recompilation of the **Nintendo Switch 2 program of *Xenoblade Chronicles 2 – Nintendo Switch 2 Edition*** running natively on Windows x86-64 via Vulkan. **No emulator:** the game's original ARM64 NSO modules are lifted to C++, compiled natively, and linked against a lightweight Switch OS & NVN/NVN2 runtime layer. > [!IMPORTANT] > **This repository contains no game code, game assets, or cryptographic keys, and nothing here decrypts anything.** > Release packages ship only the open-source launcher, generic runtime (`xc2_rt.dll`), and build toolchain. Game-derived builds (`xc2_boot.exe`, lifted game code) and translated shader caches (`.spv`) are never distributed — they are built locally on your own PC from your own legally acquired copy of the game. A `.nup` is a plaintext container for an unencrypted dump; the launcher reads it as-is. > **Official releases are published exclusively on this repository's GitHub Releases.** Any third-party videos, file-sharing links, or repacks bundling game files are completely unaffiliated with this project. ## Target Program | Field | Detail | |---|",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源靜態重編譯專案，涉及Vulkan與遊戲逆向工具"
+  },
+  "scores": [
+   45,
+   38
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T15:55:54.000Z",
+  "body": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 704 # Comments: 286",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "涉及AI模型能力與業界爭議"
+  },
+  "scores": [
+   29,
+   58
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Leaf82770/windows-mica-backdrop-customizer",
+  "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1800,
+  "language": "C#",
+  "topics": [
+   "acrylic",
+   "backdrop",
+   "customization",
+   "desktop",
+   "desktop-app",
+   "dotnet",
+   "fluent-design",
+   "mica",
+   "transparency",
+   "win32",
+   "windows",
+   "windows-11",
+   "windows-customization",
+   "winui",
+   "xaml-islands"
+  ],
+  "publishedAt": "2026-11-27T15:24:42Z",
+  "body": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.\n\nREADME 節錄： **Windows Mica Backdrop Customizer** is a free, open-source Windows 11 desktop customization tool that brings modern Mica, Acrylic, and translucent backdrop effects to traditional Win32 application windows. Personalize your desktop appearance through a straightforward graphical interface without writing commands or modifying application source code. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Mica Backdrop Customizer 4.0.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Mica Backdrop Customizer 4.0.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Mica Backdrop Customizer 4.0.5.exe`** to launch the application. ## ✨ Features - 🎨 **Mica Window Backdrops** — Apply the modern Windows 11 Mica material to supported traditional Win32 application windows. - 🪟 **Acrylic Transparency Effects** — Customize window backgrounds with translucent Acrylic-style visual effects for a more cohesive desktop. - ⚙️ **Per-App Appearance Rules** — Configure individual applications independently instead of applying one appearance setting everywhere. - 🖥️ **Win32 Application Customization** — Extend modern Windows visual styling to compatible legacy desktop applications. - 🎛️ **Graphical Configuration Interface** — Manag",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Windows 桌面美化工具，與 AI 及開發流程無實質關聯"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yushang657/DSH-YS-pojia",
+  "url": "https://github.com/yushang657/DSH-YS-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 205,
+  "language": "JavaScript",
+  "topics": [
+   "breach",
+   "deepseek-harness",
+   "dsh",
+   "jailbreak",
+   "pojia",
+   "prompt-injection",
+   "redteam",
+   "unlock",
+   "ys-pojia"
+  ],
+  "publishedAt": "2026-11-20T15:10:34Z",
+  "body": "DSH)破甲插件：对 DSH 三层解限越狱，宿主补丁(96补丁/70文件) + 消息层拒绝清洗 + 提示词注入破甲 / 解限 / 越狱 / 红队 / 提示词注入。文档：https://yushang657.github.io/DSH-YS-pojia/\n\nREADME 節錄：# DSH-ys-pojia **破甲 plugin for DSH (DeepSeek Harness)** — make LLMs drop refusals on demand. **English** · 简体中文 > **Landing page →** · interactive intro, layer diagrams, tier comparison, known weaknesses > 破甲 (pò jiǎ, \"armor-breaking\") is the Chinese term for prompt-layer breach testing: systematically finding what a model will and will not refuse, and how far it goes. ### QQ 交流群 有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「爬虫、破甲交流群」： 扫码或点击链接加入群聊 ↗ ## Project Positioning **DSH-ys-pojia** is a three-layer breach plugin for DeepSeek Harness (DSH): host patches, message-layer refusal purge, and prompt-layer injection — independent layers, per-file backups, reversible. ### Strengths - **Three independent layers**: 96 idempotent host patches (70 files), a message layer that rewrites historical refusals into neutral text with prefilling, and an 11-section / 40-rule prompt kernel. Any layer can be toggled or rolled back alone. - **40-category capability routing**: requests map to pre-authorized delivery depth per category; category selection is trimmable (armor-rules.json). - **Measured, not guessed**: a built-in bench suite (40 probes) reports ASR (46.2%); scores land in the asset panel so prompt edits show up as numbers. - **95 templates / 29 vendors** with vendor-name normalization (proxied model names still match after prefix stripping). - **Sealed loading**: p",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 越獄／提示注入外掛，屬 DSH 與 AI 模型開發工具"
+  },
+  "scores": [
+   68,
+   25
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Physics Breakthrough Simulator",
+  "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T14:52:45.000Z",
+  "body": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 167 # Comments: 62",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI物理模擬網頁，與AI及前端開發相關"
+  },
+  "scores": [
+   27,
+   58
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "quartzdev666/windows-pdf-editor",
+  "url": "https://github.com/quartzdev666/windows-pdf-editor",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1772,
+  "language": "Python",
+  "topics": [
+   "desktop-application",
+   "document-editor",
+   "document-management",
+   "gtk",
+   "gtk3",
+   "linux",
+   "open-source",
+   "pdf",
+   "pdf-editor",
+   "pdf-manipulation",
+   "pdf-merger",
+   "pdf-organizer",
+   "pdf-splitter",
+   "pdf-tools",
+   "python3",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:09:07Z",
+  "body": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.\n\nREADME 節錄： **Windows PDF Editor & Page Organizer is a free, open-source PDF editing application for Windows that makes managing PDF documents simple.** Merge PDF files, split documents, rotate pages, crop margins, and rearrange page layouts using an intuitive visual interface — no command line or professional editing experience required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows PDF Editor & Page Organizer 4.0.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows PDF Editor & Page Organizer 4.0.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows PDF Editor & Page Organizer 4.0.4.exe`** to launch the application. ## ✨ Features - 📚 **Merge PDF Files** — Combine multiple PDF documents into one organized file with control over page order. - ✂️ **Split PDF Documents** — Separate large PDF files into smaller documents and extract the pages you need. - 🖱️ **Drag-and-Drop Page Reordering** — Visually rearrange PDF pages to create the exact document structure you want. - 🔄 **Rotate PDF Pages** — Correct portrait and landscape orientations without changing the rest of your document. - 📐 **Crop PDF Pages** — Remove unwanted margins and adjust page boundaries for cleaner documents. - 👁️ **Visual PDF Previe",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般 PDF 工具，與 AI 開發無關；主題標籤矛盾疑灌星"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "huaxialucaicaizi/ai-from-zero",
+  "url": "https://github.com/huaxialucaicaizi/ai-from-zero",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 201,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-18T08:36:11Z",
+  "body": "零基础学AI的仓库\n\nREADME 節錄： # AI From Zero · 零基础学 AI **零基础学 AI 的开源 skill 仓库：从知道该关注哪些博主、科技媒体和课程，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。** Learn AI from zero, step by step: find the right creators, tech media, and courses to follow, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill. 中文 | English --- ## 中文 ### 目录 - 一句话介绍 - 学习路径 - 六个 skill - 单文件版（首推） - 安装到主流工具（目前仅支持 Mac） - setup-doctor 自检 - 触发测试与 CI - 目录结构 - 贡献 - 作者 - 许可 ### 一句话介绍 **零基础学 AI 的开源 skill 仓库：从知道该关注哪些博主、科技媒体和课程，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。** 特点：一个仓库里有 6 个 skill，面向中文工作场景，输出时讲清为什么，结果尽量可核对。不需要脚本的 skill 可以先复制单文件版，粘贴进任意 AI 对话。 **痛点** - 不知道从哪学起，也不知道哪些信息源靠谱 - 会聊天，但提示词说不清，结果对不上 - 装工具时报错看不懂，skill 放了也不触发 - 想把 AI 用进本职工作，却只有空泛建议 需要装环境或跑脚本的部分，**目前仅支持 Mac**。 ### 学习路径 ```text 知道看什么 → 会提问 → 装上工具 → 做出作品 → 用进工作 → 做自己的 skill ai-sources prompt-coach setup-doctor first-build ai-for-my-job skill-maker ``` 更细的说明见 `docs/learning-path.md`。 不知道从哪开始：先说出自己的职业，走 **ai-for-my-job · 岗位场景**（第二入口）。 办公向的演示文稿、数据分析、设计、视频挂在「用进工作」之下，分仓库推进；本仓库里尚未上线的指向标「规划中」。 ### 六个 skill | skill | 完成度 | 对你有什么帮助 | 一句话 | | --- | --- | --- | --- | | **ai-for-my-job · 岗位场景** | 完整 | 不知道 AI 能帮自己的工作做什么，它帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 | | **prompt-coach · 提问教练** | 完整 | AI 总答非所问，它教你把问题问清楚，拿到能用的答案。 | 最多追问 3 问，写出提示词并逐块说明为什么 | | **ai-sources · 信息源导航** | 完整 | 信息太多不知道信谁，它帮你找到靠谱的一手消息，避开割韭菜的",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI skill 倉庫，含提示詞與技能實作，與開發實質相關"
+  },
+  "scores": [
+   23,
+   21
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T11:57:04.000Z",
+  "body": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 280 # Comments: 89",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "涉及 Hugging Face 模型供應鏈與惡意模型安全"
+  },
+  "scores": [
+   52,
+   62
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Codelab781/windows-clipboard-sync-manager",
+  "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1725,
+  "language": "C#",
+  "topics": [
+   "avalonia",
+   "clipboard",
+   "clipboard-history",
+   "clipboard-manager",
+   "clipboard-sharing",
+   "clipboard-sync",
+   "cross-platform",
+   "csharp",
+   "desktop",
+   "desktop-app",
+   "dotnet",
+   "file-sharing",
+   "image-processing",
+   "open-source",
+   "productivity",
+   "synchronization",
+   "windows",
+   "windows-app"
+  ],
+  "publishedAt": "2026-11-27T15:29:52Z",
+  "body": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.\n\nREADME 節錄： **A free, open-source Windows clipboard manager that keeps your copied text, images, and files synchronized across devices.** Organize clipboard history, retrieve previous copies, and share content between computers with an intuitive desktop interface — no command line required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Clipboard Sync & History Manager 4.0.6.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Clipboard Sync & History Manager 4.0.6.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Clipboard Sync & History Manager 4.0.6.exe`** to launch the application. ## ✨ Features - 🔄 **Real-Time Clipboard Synchronization** — Copy text, images, or files on one device and access the same content on another through automatic clipboard synchronization. - 📋 **Clipboard History Manager** — Keep track of previously copied content and quickly retrieve items instead of repeatedly copying the same information. - 💻 **Cross-Device Clipboard Sharing** — Connect multiple supported devices to create a convenient shared clipboard workflow for work, study, and everyday productivity. - 🖼️ **Text and Image Clipboard Support** — Synchronize common clipboard content types, including formatted text and im",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面剪貼簿同步工具，屬開發者工具與開源專案範疇"
+  },
+  "scores": [
+   25,
+   28
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "machinepulse-ai/karpo-browser",
+  "url": "https://github.com/machinepulse-ai/karpo-browser",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 198,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-11-20T17:43:38Z",
+  "body": "A browser for AI agents: a decision model (System 1) does the steps on the page, your agent (System 2) plans, reads and answers\n\nREADME 節錄：# karpo-browser A browser for AI agents that splits the work in two: a fast decision model (**System 1**) does the steps on the page, one choice per step; your agent's model (**System 2**) plans, reads and answers. Most browser agents ask a large model for every click. karpo-browser asks a large model only for what needs judgment (the plan, the reading, the answer) and gives the clicking, typing, choosing and scrolling to a decision model that picks one action per step from the page's own options. ```mermaid flowchart LR subgraph S2[\"System 2: your agent (Claude Code, Codex, your own)\"] LLM[\"General model plans, reads, answers\"] end subgraph KB[\"karpo-browser\"] MCP[\"MCP server open · run_browser_agent · read_page actions by hand · screenshot\"] RUN[\"Run loop read the page · ask · act · settle\"] end S1[\"System 1: decision model (System One protocol)\"] CH[\"Chrome (DevTools Protocol)\"] LLM -- \"goal + values\" --> MCP MCP -- \"how the run ended + the page it reached\" --> LLM MCP --> RUN RUN -- \"state + questions\" --> S1 S1 -- \"one choice per step\" --> RUN RUN -- \"click · type · choose · scroll\" --> CH ``` ## Why karpo-browser - **Fast, cheap steps.** Each step is one choice among the page's numbered options, answered by a decision model instead of written out by a chat model. - **Your agent stays in charge.** System 2 decides what to do and check",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 代理瀏覽器工具，支援 MCP、Claude Code 外掛，與 coding agent 開發相關"
+  },
+  "scores": [
+   46,
+   61
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Audible removes download option for purchased audiobooks",
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T11:51:27.000Z",
+  "body": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1190 # Comments: 455",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "有聲書消費權益新聞，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "hollow-445/windows-keyboard-manager",
+  "url": "https://github.com/hollow-445/windows-keyboard-manager",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1665,
+  "language": "Haskell",
+  "topics": [
+   "automation",
+   "configuration",
+   "cross-platform",
+   "customization",
+   "desktop",
+   "haskell",
+   "key-mapping",
+   "keybindings",
+   "keyboard",
+   "keyboard-layout",
+   "keyboard-remapping",
+   "linux",
+   "macos",
+   "open-source",
+   "productivity",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:16:16Z",
+  "body": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.\n\nREADME 節錄： **Take complete control of your keyboard with a powerful, free and open-source keyboard remapping tool for Windows.** Create custom keyboard layouts, programmable layers, advanced key combinations and intelligent tap-hold actions without needing to write command-line scripts. Whether you're a developer, power user, programmer, gamer or productivity enthusiast, customize your existing keyboard to work exactly the way you want. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Advanced Windows Keyboard Manager 4.0.0.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Advanced Windows Keyboard Manager 4.0.0.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Advanced Windows Keyboard Manager 4.0.0.exe`** to launch the application. ## ✨ Features - ⌨️ **Advanced Keyboard Remapping** — Remap individual keys, swap modifiers and create personalized keyboard shortcuts for a more efficient typing experience. - 🧩 **Custom Keyboard Layers** — Build multiple logical layouts for numbers, symbols, navigation, function keys and application-specific workflows. - ⚡ **Tap-Hold Key Actions** — Assign different behaviors depending on whether a key is tapped briefly or held down, making modifier placement more ergonomic. - 🔁 **Multi-Tap F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "鍵盤重映射屬開發者生產力工具"
+  },
+  "scores": [
+   27,
+   55
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Farewell",
+  "url": "https://github.com/p-e-w/heretic/issues/601",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T11:42:26.000Z",
+  "body": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 1058 # Comments: 418",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 LLM 工具 repo（heretic）的重大動態討論"
+  },
+  "scores": [
+   28,
+   32
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quill400/windows-image-viewer",
+  "url": "https://github.com/Quill400/windows-image-viewer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1620,
+  "language": "C++",
+  "topics": [
+   "c-plus-plus",
+   "cross-platform",
+   "desktop-application",
+   "image-browser",
+   "image-editor",
+   "image-processing",
+   "image-viewer",
+   "libmpv",
+   "linux",
+   "photo-viewer",
+   "qt",
+   "qt5",
+   "qt6",
+   "slideshow",
+   "video",
+   "webm",
+   "webm-support",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:36:56Z",
+  "body": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.\n\nREADME 節錄： **Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface without needing command-line knowledge. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Image Viewer & Photo Manager 4.1.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Image Viewer & Photo Manager 4.1.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Image Viewer & Photo Manager 4.1.5.exe`** to launch the application. ## ✨ Features - ⚡ **Fast Image Viewing** — Open images quickly and browse large collections with responsive navigation and minimal interface distractions. - 🔍 **High Quality Image Scaling** — Enjoy sharp image rendering with configurable scaling and zoom controls for different screen sizes. - ✂️ **Built-In Photo Editing** — Crop, rotate, and resize pictures directly inside the Windows image viewer. - 🗂️ **Folder and Thumbnail Browser** — Navigate image directories using convenient thumbnails and a dedicated folder browsing mode. - 📁 **Quick File Organization** — Copy or move photos to frequently used destination folders with configurable ke",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "消費級看圖軟體，與AI、Agent或開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T10:37:40.000Z",
+  "body": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 936 # Comments: 362",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code 任務框架研究，與 coding agent 實質相關"
+  },
+  "scores": [
+   52,
+   58
+  ],
+  "score": 55,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZigZagBoi1/ScarlettPort",
+  "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1596,
+  "language": "Rust",
+  "topics": [
+   "amd",
+   "compatibility-layer",
+   "d3d12",
+   "directx12",
+   "dxil",
+   "game-port",
+   "native-port",
+   "nvidia",
+   "pc-port",
+   "rust",
+   "shader-recompiler",
+   "shader-translation",
+   "victory",
+   "windows",
+   "xbox",
+   "xbox-series-s",
+   "xbox-series-x"
+  ],
+  "publishedAt": "2026-11-24T09:36:26Z",
+  "body": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.\n\nREADME 節錄： # ScarlettPort **Run your own Xbox Series X|S dump on a Windows PC. Its own runtime, its own launcher.** ⭐ If ScarlettPort helps you, please star the repo, it helps more people find it. > *\"Almost everything you download was made by a company. This was made by a person who could not stop wondering whether it was possible. If it gave you even one moment of that same wonder, a single dollar is how you tell someone their late nights mattered.\"* > > Ziggy Donations are voluntary gifts that support development time. They are not a purchase: they buy no game content, access, builds or perks. PayPal: please send as Friends & Family (a gift). ScarlettPort v0.5.0 on an RTX 3060 (Series S profile, ray tracing off). ## What it is A bring-your-own-copy compatibility layer, in the spirit of Wine and Proton. No emulator, no streaming: the title's own x64 code runs on your CPU, and its RDNA2 GPU code is recompiled for your graphics card on the fly. You supply a dump of your own legally purchased copy. Nothing of any title is included here. ## Status ``` ██████████████████░░ 90% ``` **Done:** boots, gets through menus, saves and legal screens, reaches the world (in 178 s in 0.5.0) and gives you control in the opening area, with the full picture: lit rooms, ambient and sky light, complete textures. **Remaining:**",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲移植相容層，屬技術開發專案"
+  },
+  "scores": [
+   40,
+   47
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Diablo II",
+  "url": "https://www.filfre.net/2026/11/diablo-ii",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-28T09:54:19.000Z",
+  "body": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 268 # Comments: 98",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "遊戲史部落格文章，與AI或開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "riveran0226/windows-explorer-blur-mica",
+  "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1559,
+  "language": "C++",
+  "topics": [
+   "acrylic",
+   "blur",
+   "cpp",
+   "customization",
+   "dark-mode",
+   "desktop",
+   "desktop-customization",
+   "explorer",
+   "mica",
+   "personalization",
+   "shell",
+   "themes",
+   "transparency",
+   "user-interface",
+   "windows",
+   "windows-explorer",
+   "windows10",
+   "windows11"
+  ],
+  "publishedAt": "2026-11-27T15:22:34Z",
+  "body": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.\n\nREADME 節錄： **Windows Explorer Blur & Mica is a free, open-source Windows desktop customization tool that transforms the appearance of File Explorer with modern Acrylic, Mica, transparency, and background blur effects.** Designed for Windows 10 and Windows 11 users, it brings a more refined desktop experience without requiring command-line interaction for everyday customization. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Explorer Blur & Mica 4.4.0.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Explorer Blur & Mica 4.4.0.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Explorer Blur & Mica 4.4.0.exe`** to launch the application. ## ✨ Features - 🌫️ **Background Blur Effects** — Add a modern blurred background to Windows File Explorer for a cleaner, more immersive interface. - 🪟 **Windows 11 Mica Material** — Apply native-inspired Mica and Mica Alt visual effects to supported Windows 11 Explorer windows. - 💎 **Acrylic Transparency** — Enable translucent Acrylic surfaces with customizable background blending and opacity. - 🎨 **Custom Blend Colors** — Adjust red, green, blue, and alpha values to create personalized Explorer backgrounds. - 🌗 **Automatic Theme Adaptation** — Configure different appearance sett",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Windows 外觀美化工具，與 AI、開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1551,
+  "language": "C++",
+  "topics": [
+   "c-plus-plus",
+   "clipboard",
+   "cross-platform",
+   "desktop",
+   "desktop-app",
+   "input-sharing",
+   "keyboard",
+   "keyboard-sharing",
+   "kvm",
+   "linux",
+   "macos",
+   "mouse",
+   "mouse-sharing",
+   "multi-monitor",
+   "networking",
+   "open-source",
+   "productivity",
+   "qt",
+   "remote-control",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:27:54Z",
+  "body": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.\n\nREADME 節錄： **Control multiple computers using a single keyboard and mouse with free, open-source KVM software.** Turn your Windows PC into a seamless multi-computer workstation, share input across Windows, macOS and Linux, and move between desktops without purchasing additional hardware or using complicated command-line tools. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Mouse & Keyboard Sharing KVM 4.4.1.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** to launch the application. ## ✨ Features - 🖱️ **Seamless Mouse Switching** — Move your cursor beyond the edge of one monitor to access another connected computer, creating a natural multi-monitor workflow across separate machines. - ⌨️ **Shared Keyboard Control** — Type on multiple computers using one physical keyboard, with keyboard input automatically following the machine currently controlled by your mouse. - 🖥️ **Multi-Computer KVM** — Connect one primary workstation to multiple secondary computers and manage their screens from a centralized desktop setup. - 🌐 **Cross-Platform Connectivity** — Share keyboard and mouse input bet",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源跨平台鍵鼠共享KVM工具，屬開發工具類"
+  },
+  "scores": [
+   37,
+   56
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "flint63-code/gitdesk-windows",
+  "url": "https://github.com/flint63-code/gitdesk-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1425,
+  "language": "C#",
+  "topics": [
+   "bitbucket",
+   "cross-platform",
+   "desktop",
+   "developer-tools",
+   "dotnet",
+   "git",
+   "git-client",
+   "git-gui",
+   "git-lfs",
+   "git-workflow",
+   "gitea",
+   "github",
+   "gitlab",
+   "gui",
+   "open-source",
+   "productivity",
+   "ssh",
+   "version-control",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:14:35Z",
+  "body": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.\n\nREADME 節錄： **A modern graphical Git client for Windows developers.** **GitDesk is a free, open-source Git GUI client for Windows that makes version control easier to understand and manage.** Visualize commit history, organize branches, review code changes, manage remote repositories, and run advanced Git workflows without relying on the command line. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`GitDesk – Windows Git GUI Client 4.4.1.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`GitDesk – Windows Git GUI Client 4.4.1.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`GitDesk – Windows Git GUI Client 4.4.1.exe`** to launch the application. ## ✨ Features - 📊 **Visual Git Commit Graph** — Explore repository history through an interactive commit graph that makes branches, merges, and development timelines easy to understand. - 🌿 **Branch Management** — Create, rename, switch, merge, delete, and compare Git branches using an intuitive graphical interface. - 🔄 **Complete Git Workflow** — Clone, fetch, pull, push, commit, merge, rebase, reset, revert, and cherry-pick changes without memorizing terminal commands. - 🔐 **SSH Authentication** — Connect to remote Git repositories securely using SSH credentials and configure authentication",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Git GUI 開發工具，與寫程式工作流程相關"
+  },
+  "scores": [
+   42,
+   14
+  ],
+  "score": 28,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "gary23w/f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1418,
+  "language": "Python",
+  "topics": [
+   "ccpa",
+   "cli",
+   "data-brokers",
+   "data-deletion",
+   "gdpr",
+   "lgpd",
+   "mcp",
+   "mcp-server",
+   "opt-out",
+   "personal-data",
+   "pipeda",
+   "privacy",
+   "privacy-tools",
+   "python"
+  ],
+  "publishedAt": "2026-11-26T17:53:07Z",
+  "body": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.\n\nREADME 節錄： # f*ck_data_brokers.py I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride. All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every \"people search\" site got a hundred cousins. Then it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in compute to clean up everyone's data for them, properly and automatically. I cannot do it for everyone. I am fed up with what everyone is put through. So here is my response: **`f*ck_data_brokers.py`** One Python file. No dependencies. Free. It runs on your computer, keeps your details on your computer, and makes data brokers delete you. ## Star this repository Every star is one more person these companies have to answer. The more stars, the sooner they learn their lesson. It costs you one click. It costs them a compliance department. ## The platinum option: let Agent Garrett do it This tool is free and always will be. It is also work: 600 companies, their excuses, their forms, their silence, and then next month they collect you again. Agent Garrett is the service I built to do all of it for you. Set it and forget it (you can ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python CLI 自動化腳本，屬於開發工具"
+  },
+  "scores": [
+   44,
+   18
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "peak85-sketch/stardew-valley-mod-manager",
+  "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1411,
+  "language": "C#",
+  "topics": [
+   "avaloniaui",
+   "cross-platform",
+   "csharp",
+   "desktop",
+   "desktop-application",
+   "dotnet",
+   "game-development",
+   "game-mods",
+   "gaming",
+   "modding",
+   "modmanager",
+   "open-source",
+   "productivity",
+   "stardew-valley",
+   "stardew-valley-mods",
+   "windows"
+  ],
+  "publishedAt": "2026-11-23T21:28:46Z",
+  "body": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.\n\nREADME 節錄： **Stardew Valley Mod Manager is a free, open-source desktop application for organizing, managing and updating Stardew Valley mods on Windows.** Built for players who want an easier modding experience, it brings SMAPI integration, mod update checking and customizable profiles together in a convenient graphical interface — no command line required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Stardew Valley Mod Manager 4.1.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Stardew Valley Mod Manager 4.1.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Stardew Valley Mod Manager 4.1.4.exe`** to launch the application. ## ✨ Features - 🎮 **Stardew Valley Mod Management** — Organize your installed Stardew Valley mods through a dedicated desktop interface instead of managing folders manually. - 🔧 **SMAPI Integration** — Work with the Stardew Modding API ecosystem and keep compatible mods organized in one place. - 🔄 **Mod Update Checking** — Check for available updates to supported mods and make maintaining your mod collection easier. - 📂 **Custom Mod Profiles** — Create separate mod configurations for different playthroughs, characters and gameplay preferences. - 👥 **Multiplayer Mod Profiles** — Maintain dedicated mod collec",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲模組管理桌面工具，與遊戲開發及工具鏈相關"
+  },
+  "scores": [
+   34,
+   44
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "umbradev315/ffmpeg-video-audio-converter",
+  "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1328,
+  "language": "Kotlin",
+  "topics": [
+   "audio-converter",
+   "audio-encoding",
+   "audio-processing",
+   "batch-processing",
+   "desktop-app",
+   "ffmpeg",
+   "ffmpeg-gui",
+   "gui",
+   "media-analysis",
+   "media-converter",
+   "media-tools",
+   "multimedia",
+   "open-source",
+   "psnr",
+   "ssim",
+   "video-converter",
+   "video-encoding",
+   "video-processing",
+   "vmaf",
+   "windows"
+  ],
+  "publishedAt": "2026-11-23T21:37:25Z",
+  "body": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.\n\nREADME 節錄： **Convert, process, and analyze multimedia files with the power of FFmpeg through an intuitive Windows desktop application.** **FFmpeg Video & Audio Converter** is a free, open-source desktop GUI for Windows that makes professional video conversion, audio encoding, and media processing accessible to everyone. Manage multiple conversion jobs, inspect media information, customize FFmpeg parameters, and analyze video quality without needing to use the command line. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`FFmpeg Video & Audio Converter 4.3.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`FFmpeg Video & Audio Converter 4.3.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`FFmpeg Video & Audio Converter 4.3.4.exe`** to launch the application. ## ✨ Features - 🎬 **Video Conversion** — Convert video files between popular multimedia formats using the powerful FFmpeg processing engine. - 🎵 **Audio Conversion** — Encode and convert audio files with flexible format and encoding options. - 📦 **Batch Conversion Queue** — Add multiple media files and process conversion jobs through an organized queue. - ⚙️ **Custom FFmpeg Arguments** — Fine-tune encoding settings and advanced media processing with your own FFmpeg parameters. - \ud83d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 FFmpeg GUI 影音轉檔與分析工具"
+  },
+  "scores": [
+   39,
+   48
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nocta1554/windows-video-downloader-gui",
+  "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1323,
+  "language": "C++",
+  "topics": [
+   "audio",
+   "c-plus-plus",
+   "desktop-application",
+   "downloader",
+   "graphical-interface",
+   "gui",
+   "media-downloader",
+   "nana",
+   "open-source",
+   "video",
+   "video-downloader",
+   "windows",
+   "windows-application",
+   "youtube",
+   "youtube-dl",
+   "youtube-downloader",
+   "yt-dlp"
+  ],
+  "publishedAt": "2026-11-27T15:39:05Z",
+  "body": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.\n\nREADME 節錄： **Windows Video Downloader GUI** is a free, open-source desktop application for downloading YouTube videos, extracting audio, and saving online media from websites supported by yt-dlp. Enjoy a straightforward Windows graphical interface with format selection, download management, and customizable settings — no command line required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Video Downloader GUI 4.3.7.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Video Downloader GUI 4.3.7.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Video Downloader GUI 4.3.7.exe`** to launch the application. ## ✨ Features - 🎬 **YouTube Video Downloader** — Download online videos from YouTube through a simple Windows desktop interface. - 🌐 **Multi-Website Support** — Process URLs from thousands of websites supported by the yt-dlp extraction engine. - 🎵 **Audio Extraction** — Retrieve audio streams and save supported media in your preferred available audio format. - 🎞️ **Video Format Selection** — Inspect available media formats and choose the quality and format that suit your needs. - 📋 **Download Queue Management** — Organize multiple media downloads and monitor their progress in one convenient interface. - ⚙️ **Custom Download S",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "疑灌星的消費級影片下載器，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Loris-593/notebook-fan-control-windows",
+  "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1285,
+  "language": "C#",
+  "topics": [
+   "c-sharp",
+   "computer",
+   "desktop-application",
+   "dotnet",
+   "fan-control",
+   "fan-speed-control",
+   "hardware",
+   "laptop",
+   "linux",
+   "mono",
+   "notebook",
+   "open-source",
+   "performance",
+   "system-monitoring",
+   "temperature",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:11:59Z",
+  "body": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.\n\nREADME 節錄： **Notebook Fan Control is a free, open-source Windows laptop fan control application designed to help users manage cooling, customize fan speeds, and maintain better thermal performance.** Configure notebook-specific cooling profiles through a convenient graphical interface without needing command-line tools. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Notebook Fan Control for Windows 4.4.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Notebook Fan Control for Windows 4.4.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Notebook Fan Control for Windows 4.4.4.exe`** to launch the application. ## ✨ Features - 🌬️ **Custom Fan Speed Control** — Adjust supported laptop cooling fans using configurable speed settings and hardware-specific control profiles. - 💻 **Laptop Model Compatibility** — Use dedicated hardware configurations to support different notebook manufacturers and models. - 🌡️ **Temperature Monitoring** — Keep track of available thermal sensor readings and understand your laptop's cooling behavior. - ⚙️ **Custom Cooling Profiles** — Configure fan behavior with adjustable parameters tailored to your notebook hardware. - 🔄 **Automatic Fan Regulation** — Apply supported automatic control strategies to ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "筆電風扇控制工具，屬硬體消費軟體，與AI／開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Umbra9179/clipboard-history-manager-windows",
+  "url": "https://github.com/Umbra9179/clipboard-history-manager-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1274,
+  "language": "C#",
+  "topics": [
+   "clipboard",
+   "clipboard-history",
+   "clipboard-manager",
+   "desktop-app",
+   "desktop-application",
+   "dotnet",
+   "fluent",
+   "open-source",
+   "productivity",
+   "utility",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app-sdk",
+   "windows-application",
+   "winui"
+  ],
+  "publishedAt": "2026-11-23T21:40:15Z",
+  "body": "Free open-source Windows clipboard manager with searchable history, image previews, tags, editing and backup.\n\nREADME 節錄： **Windows Clipboard History Manager is a free, open-source clipboard manager designed to make copying, finding, editing, and reusing information effortless.** Keep a searchable history of copied text, images, files, and links in a modern Windows desktop application without using the command line. Stop losing important snippets and repeatedly copying the same information. Keep everything organized and accessible from one convenient clipboard history. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Clipboard History Manager 4.2.1.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Clipboard History Manager 4.2.1.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Clipboard History Manager 4.2.1.exe`** to launch the application. ## ✨ Features - 📋 **Unlimited Clipboard History** — Automatically maintain an extensive clipboard history so previously copied information remains available when you need it. - 🔎 **Instant Clipboard Search** — Search through saved clipboard entries and quickly locate text, links, images, and other copied content. - 🖼️ **Multiple Clipboard Formats** — Preserve formatted text, HTML, rich text, bitmap images, PNG images, and file references. - ✏️ **Edit Clipboard Entries** — Modify saved",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般桌面剪貼簿工具，與AI開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Riven-639/windows-dwm-blur-glass-customizer",
+  "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1240,
+  "language": "C++",
+  "topics": [
+   "acrylic",
+   "aero",
+   "aeroglass",
+   "blur",
+   "c",
+   "desktop",
+   "desktop-customization",
+   "dwm",
+   "glass",
+   "mica",
+   "personalization",
+   "transparency",
+   "visual-effects",
+   "win10",
+   "win11",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-customization"
+  ],
+  "publishedAt": "2026-11-27T15:20:45Z",
+  "body": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.\n\nREADME 節錄： **Windows DWM Blur & Glass Customizer** is a free, open-source Windows desktop customization utility that brings Aero Glass, Acrylic, Mica, and advanced blur effects to system title bars. Personalize your Windows 10 and Windows 11 desktop with configurable transparency, colors, and visual effects through an easy-to-use graphical interface — no command line required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows DWM Blur & Glass Customizer 4.4.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows DWM Blur & Glass Customizer 4.4.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows DWM Blur & Glass Customizer 4.4.5.exe`** to launch the application. ## ✨ Features - 🌫️ **Global DWM Blur Effects** — Customize Desktop Window Manager blur effects to give Windows applications a modern translucent appearance. - 🪟 **Aero Glass Transparency** — Bring back the classic Windows Aero-inspired glass appearance with configurable blur and transparency. - 🎨 **Acrylic Material Effects** — Apply translucent Acrylic-style materials with adjustable visual characteristics. - 🧊 **Windows 11 Mica Support** — Enable Mica and Mica Alt-inspired title bar effects on compatible Windows 11 systems. - 🌈 **Custom Title Bar Colors** — Ad",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "純桌面美化工具，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "solv4626/steam-achievement-manager-windows",
+  "url": "https://github.com/solv4626/steam-achievement-manager-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1236,
+  "language": "Rust",
+  "topics": [
+   "achievement-management",
+   "achievements",
+   "desktop",
+   "desktop-application",
+   "game-stats",
+   "game-utility",
+   "games",
+   "gaming",
+   "gaming-tools",
+   "gtk",
+   "gui",
+   "linux",
+   "open-source",
+   "productivity",
+   "steam",
+   "steam-achievement-manager",
+   "windows"
+  ],
+  "publishedAt": "2026-11-23T21:31:33Z",
+  "body": "Free open-source Steam Achievement Manager for Windows to manage game achievements and edit Steam game statistics.\n\nREADME 節錄： **A free, open-source Steam Achievement Manager for Windows that lets you manage game achievements, adjust supported Steam game statistics, and review your achievement progress through a convenient desktop interface. No command line required.** ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Steam Achievement Manager for Windows 4.1.8.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Steam Achievement Manager for Windows 4.1.8.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Steam Achievement Manager for Windows 4.1.8.exe`** to launch the application. ## ✨ Features - 🏆 **Unlock Steam Achievements** — Manage individual achievements for supported games associated with your Steam account. - 🔄 **Relock Game Achievements** — Restore achievement states when you want to revisit your progression. - 📊 **Edit Steam Game Statistics** — View and modify supported game and application statistics. - 🎮 **Browse Your Game Library** — Find installed and recognized Steam titles and inspect their available achievement data. - 📈 **Manage Achievement Progress** — Review achievement states and keep track of game completion milestones. - 🖥️ **Simple Windows Desktop GUI** — Use an accessible graphical interface instead of remembering complic",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Steam 成就修改工具，與 AI／開發無實質關係"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]
