@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "generatedAt": "2026-11-29T03:52:37.628Z",
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T04:25:12.786Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,7 +9,40 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
+ "items": [
+  {
+   "title": "Captae：本機媒體下載管理工具",
+   "summary": "Captae 是跨平台開源媒體下載庫，可下載 YouTube、B站、X 等影片並轉檔、轉字幕，附 MCP 供 AI 助手操作。",
+   "why": "想自動下載素材或做AI字幕工具，可參考MCP整合方式。",
+   "url": "https://github.com/sol1560/Captae",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 1264,
+   "score": 70,
+   "scores": [
+    58,
+    82
+   ],
+   "originalTitle": "sol1560/Captae",
+   "related": []
+  },
+  {
+   "title": "AI 桌面應用開機動畫工具",
+   "summary": "這個 repo 替 Claude、ChatGPT 等 AI 桌面應用加開屏動畫，不修改應用本體、可一鍵卸載，支援 Mac 和 Windows。",
+   "why": "想做桌面特效或開場動畫的人，可以看這個 C# 專案的做法。",
+   "url": "https://github.com/wynneceles/ai-boot-animations",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 170,
+   "score": 67,
+   "scores": [
+    65,
+    69
+   ],
+   "originalTitle": "wynneceles/ai-boot-animations",
+   "related": []
+  }
+ ],
  "nearMiss": [
   {
    "title": "sybil-solutions/skill-distill",
@@ -18,16 +51,28 @@
    "source": "GitHub DSH 生態"
   },
   {
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-   "score": 64,
-   "source": "Simon Willison"
+   "title": "enwove/flyx",
+   "url": "https://github.com/enwove/flyx",
+   "score": 63,
+   "source": "GitHub DSH 生態"
   },
   {
-   "title": "zou172866/Antigravity-agy-dart",
-   "url": "https://github.com/zou172866/Antigravity-agy-dart",
-   "score": 59,
+   "title": "beautifulrem/tdl-next",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "score": 63,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "7wdn/7paws",
+   "url": "https://github.com/7wdn/7paws",
+   "score": 61,
    "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+   "score": 61,
+   "source": "GitHub 新專案"
   }
  ],
  "stats": {
@@ -53,13 +98,13 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 13,
+    "count": 12,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
@@ -89,22 +134,24 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 2,
+    "count": 0,
     "error": null
    }
   ],
-  "candidates": 52,
-  "prefilterPass": 38,
-  "scored": 38,
-  "picked": 0,
+  "candidates": 49,
+  "prefilterPass": 32,
+  "scored": 32,
+  "picked": 2,
   "llm": {
-   "calls": 72,
-   "failures": 12,
+   "calls": 65,
+   "failures": 13,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 44,
-    "owob:glm-5.3-flash": 16
+    "owob:deepseek-v4.1-flash": 36,
+    "owob:glm-5.3-flash": 13,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 2,
+    "avianjay:mrtoasterrr/claude-sonnet-5": 1
    },
-   "tokens": 71474
+   "tokens": 68086
   }
  }
 }
