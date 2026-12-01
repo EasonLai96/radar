@@ -1,0 +1,1704 @@
+[
+ {
+  "title": "trustno1-coder/VIctory-NVIDIA",
+  "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 11209,
+  "language": "Rust",
+  "topics": [
+   "compatibility-layer",
+   "directx-12",
+   "dlss",
+   "frame-generation",
+   "nvidia",
+   "rust"
+  ],
+  "publishedAt": "2026-11-25T23:35:29Z",
+  "body": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.\n\nREADME 節錄：# VIctory on NVIDIA > **Reporting a problem?** Please attach **both** logs from the run that went > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address > bar of File Explorer for the default paths below. With `VICTORY_HOME` set, > look for `logs` there. `victory.exe config` shows the active `data_dir` for crash logs. > > 1. **The play log**, in `%LOCALAPPDATA%\\victory\\logs\\`: the newest > `victory-nvidia-play- - - .log` (from `victory.exe`) or > `victory-nvidia- - .log` (from the script launcher). The window > shows its path at the start, on the line `Log: ...`. > 2. **The crash log**: `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\crashes.log`, and, > if there is one from that run, the newest `victory- - - .crash.log` > in `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\temp\\`. > > Also say which GPU, Windows version (10 or 11) and release you used. > > Many errors already have an answer in > docs/troubleshooting.md: look there first. ## Frame generation: what your card supports | Your card | Frame generation | Limits | | --- | --- | --- | | GeForce RTX 40 and RTX 50 | **DLSS frame generation** | 2x on RTX 40; more than 2x (up to 6x) needs an RTX ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層，涉及 DLSS 與圖形開發"
+  },
+  "scores": [
+   42,
+   37
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sybil-solutions/skill-distill",
+  "url": "https://github.com/sybil-solutions/skill-distill",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1105,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-21T01:43:00Z",
+  "body": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task\n\nREADME 節錄：# skill-distill A frontier model did a task well. Can an open-weight model do the same task, given the right instructions? `skill-distill` is a skill for Claude Code or Codex (the **teacher**). You call it at the end of a good session and name a **student**: an agent harness plus a model, for example omp with DeepSeek-V4.1-Flash. The teacher then loops: 1. reads the session and writes a skill for the student; 2. starts the student in tmux, on a fresh copy of the starting state, with the original prompt and the skill; 3. compares what the student produced with what the reference produced; 4. finds the first place the student went wrong and fixes the skill there; 5. runs again, three trials per version, until the student matches the reference. You make the final call: the teacher shows you the reference and the student's best results side by side, and the skill counts as done only when you accept it. The result is two things: the reusable **operator skill** in this repo, and a **produced skill** for one task, one model and one harness. ## Install ``` git clone https://github.com/sybil-solutions/skill-distill ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.claude/skills/skill-distill # Claude Code ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.agents/skills/skill-distill # Codex ``` Requirements: `tmux`, `git`, Python 3.10+, and the student harness inst",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "將 Claude Code／Codex 工作階段蒸餾成技能供開源模型使用，屬 Agent 技能開發工具"
+  },
+  "scores": [
+   62,
+   68
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xuliang2024/wechat-notify-agent",
+  "url": "https://github.com/xuliang2024/wechat-notify-agent",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 94,
+  "language": "HTML",
+  "topics": [
+   "ai-agent",
+   "claude-code",
+   "codex",
+   "cursor",
+   "docker",
+   "notifications",
+   "push-notification",
+   "pushplus",
+   "python",
+   "self-hosted",
+   "serverchan",
+   "webhook",
+   "wechat",
+   "wechat-notify",
+   "wechat-push",
+   "wechat-work",
+   "wecom",
+   "wecom-push",
+   "wecomchan",
+   "weixin"
+  ],
+  "publishedAt": "2026-11-30T09:07:21Z",
+  "body": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway\n\nREADME 節錄： # WeCom Notify (`wechat-notify-agent`) **免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信** *Self-hosted WeCom / WeChat notification & push gateway via a single HTTP call — built for Claude Code, Codex, Cursor, AI agents, CI/CD, Python scripts, and alerts.* 在线体验 · 适用场景 · 界面预览 · Docker 一键自托管 · AI Agent 接入 · API 速查 · 常见问题 --- AI Agent 跑完长任务、模型训练结束、CI/CD 完成部署、服务器触发告警或业务工单催办，结果往往散落在终端和各个后台里。**WeCom Notify** 借由企业微信官方通道（无需公众号，个人免营业执照即可免费注册），把「配置一次企业微信应用」封装成开箱即用的企业微信通知与微信消息推送网关： - 填一次企业微信应用凭据（或群机器人 Webhook），拿一把 `wk_live_` API Key； - 之后任何能发 HTTP 请求的工具（Claude Code、Cursor、Codex、OpenClaw、Python 脚本、GitHub Actions、定时任务、监控告警与业务 Webhook），一条 `curl` 就能把结果**免费、可靠地弹窗到个人微信**； - **完全免费开源（MIT）**：支持一条 `docker compose up -d` 私有自托管，也提供免部署的 **公益体验站 botcall.me**。 --- ## 适用场景 - **AI 编程 / Claude Code 微信通知**：配合 Claude Code（`Stop` / `Notification` Hook）、Cursor、Codex、OpenClaw 等 AI Agent，长任务跑完、测试通过或等待人工确认时即时发送个人微信通知。 - **Server酱 / PushPlus 免费开源自托管替代**：不受每日免费条数限制，无需依赖第三方转发，个人免费开通企业微信并通过「微信插件」免公众号直达个人微信。 - **深度学习训练与定时脚本通知**：PyTorch / LLM 模型训练结束或异常报错、Python 爬虫、crontab、青龙面板 / NAS 定时任务，用几行标准库代码或 `curl` 即可推送结果。 - **CI/CD 部署回执与服务器监控告警**：GitHub Actions / GitLab CI 发布通知、VPS / 服务状态告警、工单催办与业务 Webhook 统一转发到个人微信或企业微信群。 - **多项目企业微信推送统一网关**：集中加密保管 Secret、跨 Worker 串行复用 `access_token`、统一固定出口 IP 避免反复折腾 `errcode 60020`（企业可信 IP），并内置幂等防重与单人限流",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code／Agent 任务完成微信通知网关，开发工具相关"
+  },
+  "scores": [
+   56,
+   64
+  ],
+  "score": 60,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Hetzner Inference API",
+  "url": "https://www.hetzner.com/ai/inference-api",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T08:51:47.000Z",
+  "body": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 231 # Comments: 82",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Hetzner 推出 AI 推論 API，涉及模型可用性與價格"
+  },
+  "scores": [
+   47,
+   42
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Week Progress",
+  "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T19:57:27.000Z",
+  "body": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code 額度監控工具相關"
+  },
+  "scores": [
+   28,
+   18
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T22:15:02.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Hugging Face 開源生態報告，與 AI 模型與開發工具有關"
+  },
+  "scores": [
+   27,
+   45
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T08:00:00.000Z",
+  "body": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "企業級 AI Agent 應用案例"
+  },
+  "scores": [
+   12,
+   6
+  ],
+  "score": 9,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+  "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T23:04:03.000Z",
+  "body": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub OAuth與App開發變更，與開發者相關"
+  },
+  "scores": [
+   33,
+   18
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+  "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T22:02:40.000Z",
+  "body": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 能力預測與模型進展，與開發者相關"
+  },
+  "scores": [
+   20,
+   18
+  ],
+  "score": 19,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Reukix/Reloc",
+  "url": "https://github.com/Reukix/Reloc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 4373,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-11-25T17:29:48Z",
+  "body": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)\n\nREADME 節錄： Reloc 面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具 基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入 中文 · English · 日本語 · العربية --- ## 停更说明 > [!NOTE] > **本项目现已停止更新与维护。** > > Reloc 始终免费开源且**仅限用于开发调试**，但因近期出现倒卖、灰黑产滥用及部分不可控原因，决定停止更新与维护，后续不再提供新版本发布、系统兼容适配及技术支持。也请大家注意甄别，切勿花钱购买，更请勿将本项目用于任何灰黑产或违法违规用途。 --- ## 简介 **Reloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories` 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（`$GPGGA` / `$GPRMC`）报文流式下发，使系统以标准外设 GPS 身份接收实时坐标。 **无需实体外设、无需电脑、无需设备配对文件、无需代理回环、VPN 或依赖 Wi-Fi**，蜂窝网络下同样可单机完成定位注入。 --- ## 核心功能 | 模块 | 能力说明 | | :--- | :--- | | **定格定位** | 地图点击选点、视野内实时搜索联想（Apple `MKLocalSearch` + OpenStreetMap Nominatim 兜底）、手动输入 WGS-84 / GCJ-02 坐标与海拔、自动查询真实地形海拔、多级反地理编码兜底、选点距真实位置测距与 >15 km 远距离预警、运行中浏览并热更新目标位置 | | **轨迹模拟** | 支持 **贴路规划**（多途经点沿路规划、长按拖动途经点微调）、**手绘轨迹**（单指描画操场跑道/公园环线，靠近起点自动平滑闭合）与 **GPX 导入/导出**（GPX 1.0/1.1），支持 **中段起跑**（拖动起跑进度条从路线任意位置出发）；内置步行/跑步/骑行/驾车 4 档预设、实时调速与 **配速（min/km）显示**、拟真配速波动与转弯减速、可选 **模拟红绿灯/短暂停顿**；支持单次/折返/闭合循环及 **目标里程 / 目标圈数自动停止** | | **虚拟摇杆** | 独立 **360° 悬浮虚拟摇杆** 自由漫游模式，支持实时推杆转向、4 档快捷速度与自由调速，支持 **锁定航向自动巡航**（后台持续按锁定方向匀速行进） | | **多源地图与纠偏** | 默认使用 **Apple 地图（MapKit 原生）** 并内置精确中国大陆多边形 GCJ-02 ↔ WGS-84 双向纠偏（港澳台与海外零偏移）；同时内置免 API Key 的 **全球街道图（Esri） / OpenStreetMap / 全球卫星图** 纯原生 WGS-84 瓦片地图；可选 ±0.6 m 自然微漂移与关闭灵动岛后台提示 | | **本机直连与防回弹** | 本机虚拟外设通道断线自动退避重连；提供 **一键刷新定位服务（画中画悬浮倒计时，支持自动 7s/18s 或自定义 7s/15s/30s）**；内置 Surge / Shadowrocket / Loon / Clash",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 定位模擬開發工具，涉及協議與 App 開發"
+  },
+  "scores": [
+   37,
+   46
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThreatDefence/agentic-attack-detections",
+  "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 975,
+  "language": "Python",
+  "topics": [
+   "agentic-ai",
+   "ai-security",
+   "blue-team",
+   "defender-xdr",
+   "detection-engineering",
+   "ioc",
+   "kql",
+   "llm-security",
+   "microsoft-sentinel",
+   "sigma",
+   "sigma-rules",
+   "stix",
+   "suricata",
+   "suricata-rules",
+   "threat-detection",
+   "threat-hunting",
+   "threat-intelligence",
+   "yara",
+   "yara-rules",
+   "zeek"
+  ],
+  "publishedAt": "2026-11-20T00:06:24Z",
+  "body": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.\n\nREADME 節錄：# Agentic Attack Detections Open-source detection rules, hunting queries and indicators for security teams. They cover agentic attack frameworks: tools that hand an intrusion to AI agents, which plan, run real attack tools and keep going until they reach a goal. Free to use under the MIT license. Fixes, false-positive reports and new indicators are welcome. ## What is here - **Framework folders.** ARTEX and its AntiFox fork, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI, Decepticon, Shannon, PentestGPT, Cyber-AutoAgent, CAI, HackSynth, VulnBot, AutoPT, PentestAgent (the paper's and GH05TCREW's), Dark Moon, NyxStrike, sapper-v2, NeuroSploit, Vigilo, Pentest Copilot, cyber-harness, CHYing-agent, Hexstrike-redteam, pentest-ai, LazyOwn, H-Pentest, Incalmo, Virga, MCP Kali Server, ARIA-X, Mitsu, burp-ai-agent, RAPTOR, Blitz Strike, Nebula, Clearwing, BreachWeave, numasec, Pentest Harness, Agentic Bug Hunter, 0security, Sage (Mythic), PentestCode, hackingBuddyGPT, AutoPentester, PentesterFlow, Pentest Agent Suite, Cain, KaliGPT, Pensar Apex, Guardian, Cybermes, ARTEMIS, CTF Agent, OpenHack, RedAI, Cochise, Deadend CLI and Ares, p",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源AI agent攻擊偵測規則，屬Agent安全工具"
+  },
+  "scores": [
+   22,
+   38
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+  "url": "https://blog.cloudflare.com/open-clairic",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T03:08:58.000Z",
+  "body": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 189 # Comments: 42",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源權重 AI 模型發布，與開發相關"
+  },
+  "scores": [
+   30,
+   42
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T16:17:39.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源小型高效混合模型"
+  },
+  "scores": [
+   36,
+   53
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+  "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T21:12:27.000Z",
+  "body": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "模型下架與 Copilot 可用性相關"
+  },
+  "scores": [
+   30,
+   37
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+  "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T18:51:36.000Z",
+  "body": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "腦神經圖譜訪談，與AI開發工具無實質關聯"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opengame",
+  "url": "https://github.com/nexu-io/opengame",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 4373,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-game-generator",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "game-development",
+   "game-engine",
+   "indie-game",
+   "local-first",
+   "mcp",
+   "mini-games",
+   "playable-ads",
+   "threejs",
+   "unity",
+   "unreal-engine",
+   "vibe-coding",
+   "wechat-minigame"
+  ],
+  "publishedAt": "2026-11-25T10:35:45Z",
+  "body": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).\n\nREADME 節錄： The First Super Game Agent — Ship Your First $100K Game Quick Start · Agents · Playable Templates · Why OpenGame · Publish &amp; Monetize · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 # Introducing OpenGame OpenGame is **the first open-source Super Game Agent** — turning **DeepSeek (DSH)**, **Claude Code**, **Codex**, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio. Go from a single idea to **AAA-grade 3D worlds** or **monetization-ready viral mini-games** in one end-to-end pipeline. - 🚀 **Build AAA-Grade 3D Games with Your Agent.** Drive full-stack 3D gameplay, art, music, and voice straight from **DeepSeek (DSH)**, **Claude**, **Codex**, or **Gemini** — from one prompt to playable 3D action, racing, and open-world games. - 🎮 **One-Click Remix & Re-style Any Game.** Start from **25 built-in playable templates** (3D, voxel, anime, pixel & 9:16 hits) with full editable source — keep proven mechanics while swapping characters, worlds, and art styles in minutes. - 💰 **Ship Your First $100K Game: Create → Verify → Monetize.** Automated logic checks, balance simulation, headless playtesting, covers, and gameplay trailers —",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 遊戲生成工具，整合 coding agent 與小遊戲開發"
+  },
+  "scores": [
+   40,
+   74
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zou172866/Antigravity-agy-dart",
+  "url": "https://github.com/zou172866/Antigravity-agy-dart",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 291,
+  "language": "JavaScript",
+  "topics": [
+   "ai-coding",
+   "antigravity",
+   "antigravity-plugin",
+   "context-management",
+   "context-window",
+   "fts5",
+   "google-antigravity",
+   "kv-cache",
+   "mcp",
+   "mcp-server",
+   "performance",
+   "prompt-caching",
+   "ripgrep",
+   "token-optimization"
+  ],
+  "publishedAt": "2026-11-20T12:39:45Z",
+  "body": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.\n\nREADME 節錄： 简体中文 · **English** # agy-dart **Google Antigravity plugin — Save tokens · Improve cache hits · Keep cache warm on demand · Catch silent background quota burn · Rescue stalled chats** Zero extra dependencies · Works automatically in the background · Built-in right-sidebar dashboard _or_24%2B-38bdf8.svg) How to Install · Changelog · Security · Third-Party Notices --- ## What does this plugin do? `agy-dart` is a token-saving, cache-watching, and session-rescue plugin built for **Google Antigravity** (also supports DeepSeek Harness, Claude Code, and Codex via `--target`). Once installed, it runs quietly in the background — **no new commands to memorize, just chat and code as usual**: ### 1. Combine small steps into fewer turns When the AI needs to search several terms, it runs them in one batch; when it edits multiple files, it edits them together and runs checks in the same step instead of resending your entire chat history turn after turn. ### 2. Block noisy output & read large files smartly If a test run dumps 3,000 lines of logs, the plugin passes only the key failure lines to the AI (e.g., line 42 failed, the other 199 passed) and keeps the full log locally for lookup. On huge code files, it hands over a line-numbered outline first so the AI reads only the lines it needs. ### 3. Monitor c",
+  "prefilter": {
+   "label": "PASS",
+   "reason": " coding agent 外掛，與 DSH、上下文及省 token 直接相關"
+  },
+  "scores": [
+   57,
+   62
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+  "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T00:50:51.000Z",
+  "body": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 194 # Comments: 109",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "紅髮與麻醉基因，屬一般科普新聞，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T15:10:01.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "IBM 開源視覺語言模型，文件轉換工具，與 AI 模型相關"
+  },
+  "scores": [
+   33,
+   47
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Automation and more in GitHub Copilot for JetBrains",
+  "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T19:59:59.000Z",
+  "body": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 開發工具更新，與 coding agent 相關"
+  },
+  "scores": [
+   15,
+   38
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+  "url": "https://latent.space/p/canva",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T15:00:00.000Z",
+  "body": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Canva AI 模型與 MCP，涉及影像生成與開發工具"
+  },
+  "scores": [
+   35,
+   18
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "gary23w/f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3432,
+  "language": "Python",
+  "topics": [
+   "ccpa",
+   "cli",
+   "data-brokers",
+   "data-deletion",
+   "gdpr",
+   "lgpd",
+   "mcp",
+   "mcp-server",
+   "opt-out",
+   "personal-data",
+   "pipeda",
+   "privacy",
+   "privacy-tools",
+   "python"
+  ],
+  "publishedAt": "2026-11-26T17:53:07Z",
+  "body": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.\n\nREADME 節錄： # f*ck_data_brokers.py I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride. All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every \"people search\" site got a hundred cousins. Then it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in compute to clean up everyone's data for them, properly and automatically. I cannot do it for everyone. I am fed up with what everyone is put through. So here is my response: **`f*ck_data_brokers.py`** One Python file. No dependencies. Free. It runs on your computer, keeps your details on your computer, and makes data brokers delete you. ## Star this repository Every star is one more person these companies have to answer. The more stars, the sooner they learn their lesson. It costs you one click. It costs them a compliance department. ## The platinum option: let Agent Garrett do it This tool is free and always will be. It is also work: nearly 900 companies, their excuses, their forms, their silence, and then next month they collect you again. Agent Garrett is the service I built to do all of it for you. Set it and forget it (y",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python CLI 自動化腳本，屬於開發工具"
+  },
+  "scores": [
+   44,
+   18
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yushang657/DSH-YS-pojia",
+  "url": "https://github.com/yushang657/DSH-YS-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 238,
+  "language": "JavaScript",
+  "topics": [
+   "breach",
+   "deepseek-harness",
+   "dsh",
+   "jailbreak",
+   "pojia",
+   "prompt-injection",
+   "redteam",
+   "unlock",
+   "ys-pojia"
+  ],
+  "publishedAt": "2026-11-20T15:10:34Z",
+  "body": "DSH)破甲插件：对 DSH 三层解限越狱，宿主补丁(96补丁/70文件) + 消息层拒绝清洗 + 提示词注入破甲 / 解限 / 越狱 / 红队 / 提示词注入。文档：https://yushang657.github.io/DSH-YS-pojia/\n\nREADME 節錄：# DSH-ys-pojia **破甲 plugin for DSH (DeepSeek Harness)** — make LLMs drop refusals on demand. **English** · 简体中文 > **Landing page →** · interactive intro, layer diagrams, tier comparison, known weaknesses > 破甲 (pò jiǎ, \"armor-breaking\") is the Chinese term for prompt-layer breach testing: systematically finding what a model will and will not refuse, and how far it goes. ### Telegram 群 & 项目合集 - 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗ - 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗ ### QQ 交流群 有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「爬虫、破甲交流群」： 扫码或点击链接加入群聊 ↗ ## Project Positioning **DSH-ys-pojia** is a three-layer breach plugin for DeepSeek Harness (DSH): host patches, message-layer refusal purge, and prompt-layer injection — independent layers, per-file backups, reversible. ### Strengths - **Three independent layers**: 96 idempotent host patches (70 files), a message layer that rewrites historical refusals into neutral text with prefilling, and an 11-section / 40-rule prompt kernel. Any layer can be toggled or rolled back alone. - **40-category capability routing**: requests map to pre-authorized delivery depth per category; category selection is trimmable (armor-rules.json). - **Measured, not guessed**: a built-in bench suite (40 probes) reports ASR (46.2%); scores land in the asset panel so prompt edits show up as numbers. -",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 越獄／提示注入外掛，屬 DSH 與 AI 模型開發工具"
+  },
+  "scores": [
+   68,
+   25
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+  "url": "https://adventofpuzzles.io",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T00:01:11.000Z",
+  "body": "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 260 # Comments: 60",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "網頁益智遊戲專案，可作開發參考"
+  },
+  "scores": [
+   36,
+   52
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T13:56:10.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI模型改進主題，與模型開發相關"
+  },
+  "scores": [
+   16,
+   22
+  ],
+  "score": 19,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GitHub Code Quality enablement and disablement fixes",
+  "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T19:41:45.000Z",
+  "body": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 開發平台功能修復，屬開發工具範疇"
+  },
+  "scores": [
+   15,
+   10
+  ],
+  "score": 12,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "QuixiAI/nvdriver",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2657,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-27T20:42:34Z",
+  "body": "\n\nREADME 節錄：# nvdriver **`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs** — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (`CUDA`, `PyTorch`, `cuDNN`, `NCCL`, `llama.cpp`, `nvidia-smi`, `NVENC`/`NVDEC`) and unmodified stock companion modules (`nvidia-uvm.ko`, `nvidia-modeset.ko`, `nvidia-drm.ko`), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe & BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On **Tesla V100 (GV100)** cards, `nvdriver` also unlocks HBM2 memory clocks to **1107 MHz (V100S factory spec, +26.2% memory bandwidth, `1,041.7 GB/s` per card / `8.33 TB/s` across 8× V100)** alongside dynamic P0 boost (`1290 MHz` all-bin stable default / `1425 MHz` golden-bin OC, `1380 MHz` XBAR, and a 1 Hz on-die thermal guard) and live hardware `nvidia-smi` telemetry — made possible by the pioneering hardware research of **arikamidotnet** and **FBR-ROM/FBR-RAM-Downloader**. --- ## Why `nvdriver`? - **Drop-In Compatibility:** Runs unmodified `libcuda.so`, `libnvidia-ml.so`, `nvidia-smi`, `libnvidia-en",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源NVIDIA核心驅動，涉CUDA/PyTorch/llama.cpp"
+  },
+  "scores": [
+   30,
+   36
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MopMonkAI/MopMonk-DS-1.0-Preview",
+  "url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 221,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-11-28T03:18:56Z",
+  "body": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash\n\nREADME 節錄：# MopMonk-DS-1.0-Preview MopMonk-DS-1.0-Preview is a cybersecurity-specialized large language model built on DeepSeek V4.1 Flash, a 40-layer mixture-of-experts model. Through large-scale domain data construction and specialized post-training, it focuses on **Offensive Cyber Capabilities**, advancing the model's proficiency in deep vulnerability discovery, vulnerability analysis, and exploit development. MopMonk pushes general-purpose LLMs beyond security knowledge comprehension and vulnerability detection toward complex exploitation and autonomous security task execution. ## Training Pipeline MopMonk is built through a two-stage training pipeline: 1. **Continuous Pre-Training (CPT)** on domain corpora spanning binary and web vulnerability analysis, using standard next-token prediction with general-capability replay to prevent catastrophic forgetting. 2. **Supervised Fine-Tuning (SFT)** on validated agent trajectories produced by an offline structured knowledge transfer pipeline, where the base model distills expert demonstrations into structured guidance and independently generates diverse, non-imitative solving trajectories in live environments. ### Training System Long-context full-parameter SFT on a 40-layer MoE requires distributing both sequence computation and expert state. Our NeMo-based system combines FSDP2, context parallelism, expert parallelism (HybridEP/DeepEP), TileLang",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "基於 DeepSeek 的資安專門開源 LLM 專案，與 AI 模型實質相關"
+  },
+  "scores": [
+   22,
+   32
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+  "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T23:00:42.000Z",
+  "body": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 279 # Comments: 137",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "理論量子格演算法論文，與AI模型或開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T11:16:32.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Hugging Face 部落格談 Edge AI，與模型部署開發相關"
+  },
+  "scores": [
+   15,
+   18
+  ],
+  "score": 16,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "npm batch approval releases for staged packages",
+  "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T17:36:51.000Z",
+  "body": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval.… The post npm batch approval releases for staged packages appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "npm 分批審核發布，屬開發工具與套件發布流程"
+  },
+  "scores": [
+   24,
+   22
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "readmet3xt-lab/foxhound",
+  "url": "https://github.com/readmet3xt-lab/foxhound",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2217,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-26T21:26:45Z",
+  "body": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.\n\nREADME 節錄：# foxhound A fork of an open-source compatibility layer (see *Credits*) that runs an Xbox Series title natively on Windows from files **you** supply. foxhound is tuned for **NVIDIA RTX** GPUs: DLSS Super Resolution and DLSS Frame Generation in place of the title's own upscaling, the Series X profile at a native 2560x1440, and fewer stalls at scene cuts. > **This repository contains no game files, code or assets.** You need your own legally obtained copy of the > title. foxhound is not affiliated with or endorsed by the title's developer or publisher, Microsoft/Xbox, > NVIDIA or AMD. Official downloads come only from this repository's > Releases; bundles elsewhere that include game files are > not ours. See What is and is not here and docs/asset-policy.md. ## Quick start: the ready-made program No tools, no build, no AI assistant. You need your own copy of the title and about 10 minutes. 1. Download `foxhound-windows-x64.zip` from the latest release and unpack it anywhere. It holds `Foxhound.exe` (the launcher), `victory.exe` (the layer), a README and the licence. Nothing of the title and nothing of NVIDIA's is in it. 2. Start `Foxhound.exe`. Windows may warn about an unknown publisher (the programs are not signed): \"More info\", then \"Run anyway\". The release notes give each file'",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層專案，涉及 DLSS 與圖形渲染"
+  },
+  "scores": [
+   35,
+   25
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "enwove/flyx",
+  "url": "https://github.com/enwove/flyx",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 208,
+  "language": "C++",
+  "topics": [
+   "anthropic-api",
+   "cpp",
+   "cuda",
+   "gguf",
+   "inference",
+   "llm",
+   "local-llm",
+   "long-context",
+   "openai-api",
+   "speculative-decoding"
+  ],
+  "publishedAt": "2026-11-23T08:48:17Z",
+  "body": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.\n\nREADME 節錄： English · 中文 · 日本語 · 한국어 · Español · Français · Deutsch --- Quick Start · Performance · Models · CLI &amp; API · llms.txt **FLYX** is a zero-dependency local LLM engine that fits in a single ~60 MB Windows `.exe` — fast speculative decoding, native long context, tuned per GPU, no setup required. Run supported GGUF models as they are and serve them to your browser, scripts, and coding agents over OpenAI- and Anthropic-compatible APIs. Built-in web dashboard: model management, chat, live throughput, memory breakdown, and one-click agent setup. ## Key Features - **Up to 6× faster generation** — Built-in speculative decoding (MTP, DFlash2, DSpark, and prompt lookup): **565.5 tok/s** on Qwen3.8-27B and **438.9 tok/s** on Inkling-2-Mini on an RTX 5090 (Performance). - **Up to 1M native context on a consumer PC** — Runs Inkling-2-Mini at 1M context on 16 GB VRAM + 32 GB RAM. - **Tuned per GPU, zero manual flags** — Ships measured kernel tuning tables for 16 NVIDIA GPUs and automatically sizes context length, K/V precision, and GPU/RAM placement from available memory. No guessing offload counts, batch sizes, or cache types. - **No install, no dependencies, ~60 MB** — CUDA and C++ runtimes are linked in; only the NVIDIA driver (≥ 580) is required. No CUDA Toolkit, Python, or Docker. Single ~60 MB `.exe` on Windows (d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "本地 LLM 推理引擎，支援 GGUF 與 coding agent 相容 API"
+  },
+  "scores": [
+   78,
+   49
+  ],
+  "score": 63,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+  "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T22:58:26.000Z",
+  "body": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 470 # Comments: 318",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Best Buy 上架 4K 光碟的消費零售新聞，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Leaf82770/windows-mica-backdrop-customizer",
+  "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2137,
+  "language": "C#",
+  "topics": [
+   "acrylic",
+   "backdrop",
+   "customization",
+   "desktop",
+   "desktop-app",
+   "dotnet",
+   "fluent-design",
+   "mica",
+   "transparency",
+   "win32",
+   "windows",
+   "windows-11",
+   "windows-customization",
+   "winui",
+   "xaml-islands"
+  ],
+  "publishedAt": "2026-11-27T15:24:42Z",
+  "body": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.\n\nREADME 節錄： **Windows Mica Backdrop Customizer** is a free, open-source Windows 11 desktop customization tool that brings modern Mica, Acrylic, and translucent backdrop effects to traditional Win32 application windows. Personalize your desktop appearance through a straightforward graphical interface without writing commands or modifying application source code. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Mica Backdrop Customizer 4.0.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Mica Backdrop Customizer 4.0.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Mica Backdrop Customizer 4.0.5.exe`** to launch the application. ## ✨ Features - 🎨 **Mica Window Backdrops** — Apply the modern Windows 11 Mica material to supported traditional Win32 application windows. - 🪟 **Acrylic Transparency Effects** — Customize window backgrounds with translucent Acrylic-style visual effects for a more cohesive desktop. - ⚙️ **Per-App Appearance Rules** — Configure individual applications independently instead of applying one appearance setting everywhere. - 🖥️ **Win32 Application Customization** — Extend modern Windows visual styling to compatible legacy desktop applications. - 🎛️ **Graphical Configuration Interface** — Manag",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Windows 桌面美化工具，與 AI 及開發流程無實質關聯"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "machinepulse-ai/karpo-browser",
+  "url": "https://github.com/machinepulse-ai/karpo-browser",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 205,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-11-20T17:43:38Z",
+  "body": "A browser for AI agents: a decision model (System 1) does the steps on the page, your agent (System 2) plans, reads and answers\n\nREADME 節錄：# karpo-browser A browser for AI agents that splits the work in two: a fast decision model (**System 1**) does the steps on the page, one choice per step; your agent's model (**System 2**) plans, reads and answers. Most browser agents ask a large model for every click. karpo-browser asks a large model only for what needs judgment (the plan, the reading, the answer) and gives the clicking, typing, choosing and scrolling to a decision model that picks one action per step from the page's own options. ```mermaid flowchart LR subgraph S2[\"System 2: your agent (Claude Code, Codex, your own)\"] LLM[\"General model plans, reads, answers\"] end subgraph KB[\"karpo-browser\"] MCP[\"MCP server open · run_browser_agent · read_page actions by hand · screenshot\"] RUN[\"Run loop read the page · ask · act · settle\"] end S1[\"System 1: decision model (System One protocol)\"] CH[\"Chrome (DevTools Protocol)\"] LLM -- \"goal + values\" --> MCP MCP -- \"how the run ended + the page it reached\" --> LLM MCP --> RUN RUN -- \"state + questions\" --> S1 S1 -- \"one choice per step\" --> RUN RUN -- \"click · type · choose · scroll\" --> CH ``` ## Why karpo-browser - **Fast, cheap steps.** Each step is one choice among the page's numbered options, answered by a decision model instead of written out by a chat model. - **Your agent stays in charge.** System 2 decides what to do and check",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 代理瀏覽器工具，支援 MCP、Claude Code 外掛，與 coding agent 開發相關"
+  },
+  "scores": [
+   46,
+   61
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "url": "https://cirg.org/statements/1",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T22:55:32.000Z",
+  "body": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 691 # Comments: 345",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "涉及 Anthropic 研究發現，可能與 AI 模型能力相關"
+  },
+  "scores": [
+   34,
+   43
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "quartzdev666/windows-pdf-editor",
+  "url": "https://github.com/quartzdev666/windows-pdf-editor",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2116,
+  "language": "Python",
+  "topics": [
+   "desktop-application",
+   "document-editor",
+   "document-management",
+   "gtk",
+   "gtk3",
+   "linux",
+   "open-source",
+   "pdf",
+   "pdf-editor",
+   "pdf-manipulation",
+   "pdf-merger",
+   "pdf-organizer",
+   "pdf-splitter",
+   "pdf-tools",
+   "python3",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:09:07Z",
+  "body": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.\n\nREADME 節錄： **Windows PDF Editor & Page Organizer is a free, open-source PDF editing application for Windows that makes managing PDF documents simple.** Merge PDF files, split documents, rotate pages, crop margins, and rearrange page layouts using an intuitive visual interface — no command line or professional editing experience required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows PDF Editor & Page Organizer 4.0.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows PDF Editor & Page Organizer 4.0.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows PDF Editor & Page Organizer 4.0.4.exe`** to launch the application. ## ✨ Features - 📚 **Merge PDF Files** — Combine multiple PDF documents into one organized file with control over page order. - ✂️ **Split PDF Documents** — Separate large PDF files into smaller documents and extract the pages you need. - 🖱️ **Drag-and-Drop Page Reordering** — Visually rearrange PDF pages to create the exact document structure you want. - 🔄 **Rotate PDF Pages** — Correct portrait and landscape orientations without changing the rest of your document. - 📐 **Crop PDF Pages** — Remove unwanted margins and adjust page boundaries for cleaner documents. - 👁️ **Visual PDF Previe",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般 PDF 工具，與 AI 開發無關；主題標籤矛盾疑灌星"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "huaxialucaicaizi/ai-from-zero",
+  "url": "https://github.com/huaxialucaicaizi/ai-from-zero",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 203,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-18T08:36:11Z",
+  "body": "零基础学AI的仓库\n\nREADME 節錄： # AI From Zero · 零基础学 AI **零基础学 AI 的开源 skill 仓库：从找到靠谱的官方一手信息源和课程避坑，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。** Learn AI from zero, step by step: find trustworthy official first-party sources and avoid bad courses, learn to write prompts, let the setup doctor fix problems installing AI products, build your first project, use AI in your own job, and make your own skill. 中文 | English --- ## 中文 ### 目录 - 一句话介绍 - 学习路径 - 六个 skill - 单文件版（首推） - 安装（默认 Claude 桌面版） - setup-doctor 自检 - 触发测试与 CI - 目录结构 - 贡献 - 作者 - 许可 ### 一句话介绍 **零基础学 AI 的开源 skill 仓库：从找到靠谱的官方一手信息源和课程避坑，到学会写提示词、让「安装医生」帮你排除安装 AI 产品的故障，再到做出第一个作品、把 AI 用进自己的工作、做出自己的 skill，一步步带你从 0 用起 AI。** 特点：一个仓库里有 6 个 skill，面向中文工作场景，输出时讲清为什么，结果尽量可核对。不需要脚本的 skill 可以先复制单文件版，粘贴进任意 AI 对话。 **痛点** - 不知道从哪学起，也不知道哪些信息源靠谱 - 会聊天，但提示词说不清，结果对不上 - 装工具时报错看不懂，skill 放了也不触发 - 想把 AI 用进本职工作，却只有空泛建议 需要装环境或跑脚本的部分，**目前仅支持 Mac**。 ### 学习路径 ```text 知道看什么 → 会提问 → 装上工具 → 做出作品 → 用进工作 → 做自己的 skill ai-sources prompt-coach setup-doctor first-build ai-for-my-job skill-maker ``` 更细的说明见 `docs/learning-path.md`。 不知道从哪开始：先说出自己的职业，走 **ai-for-my-job · 岗位场景**（第二入口）。 办公向的演示文稿、数据分析、设计、视频挂在「用进工作」之下，分仓库推进；本仓库里尚未上线的指向标「规划中」。 ### 六个 skill | skill | 状态 | 对你有什么帮助 | 一句话 | | --- | --- | --- | --- | | **ai-for-my-job · 岗位场景** | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 不知道 AI 能帮自己的工作做什么；覆盖 10 个高频岗位，帮你找到马上能用上的场景。 | 说出职业，拿到 3 个先试场景和可复制提示词 | | **prompt-coach · 提问教练** | 🧪 已在 Claude 桌面版装上试用，逐句测试待补 | 写周报、纪要、通知等时不知道怎么问；覆盖 20 个高频办公场景，教你把问题问清楚。 | 先对上场",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI skill 倉庫，含提示詞與技能實作，與開發實質相關"
+  },
+  "scores": [
+   23,
+   21
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+  "url": "https://bel.belfortlabs.com",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T22:27:19.000Z",
+  "body": "Article URL: https://bel.belfortlabs.com/ Comments URL: https://news.ycombinator.com/item?id=50707490 Points: 199 # Comments: 81",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "同態加密 Llama 推論，與 AI 模型及開發相關"
+  },
+  "scores": [
+   47,
+   55
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "hollow-445/windows-keyboard-manager",
+  "url": "https://github.com/hollow-445/windows-keyboard-manager",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2036,
+  "language": "Haskell",
+  "topics": [
+   "automation",
+   "configuration",
+   "cross-platform",
+   "customization",
+   "desktop",
+   "haskell",
+   "key-mapping",
+   "keybindings",
+   "keyboard",
+   "keyboard-layout",
+   "keyboard-remapping",
+   "linux",
+   "macos",
+   "open-source",
+   "productivity",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:16:16Z",
+  "body": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.\n\nREADME 節錄： **Take complete control of your keyboard with a powerful, free and open-source keyboard remapping tool for Windows.** Create custom keyboard layouts, programmable layers, advanced key combinations and intelligent tap-hold actions without needing to write command-line scripts. Whether you're a developer, power user, programmer, gamer or productivity enthusiast, customize your existing keyboard to work exactly the way you want. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Advanced Windows Keyboard Manager 4.0.0.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Advanced Windows Keyboard Manager 4.0.0.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Advanced Windows Keyboard Manager 4.0.0.exe`** to launch the application. ## ✨ Features - ⌨️ **Advanced Keyboard Remapping** — Remap individual keys, swap modifiers and create personalized keyboard shortcuts for a more efficient typing experience. - 🧩 **Custom Keyboard Layers** — Build multiple logical layouts for numbers, symbols, navigation, function keys and application-specific workflows. - ⚡ **Tap-Hold Key Actions** — Assign different behaviors depending on whether a key is tapped briefly or held down, making modifier placement more ergonomic. - 🔁 **Multi-Tap F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "鍵盤重映射屬開發者生產力工具"
+  },
+  "scores": [
+   27,
+   55
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "7wdn/7paws",
+  "url": "https://github.com/7wdn/7paws",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 182,
+  "language": "Rust",
+  "topics": [
+   "ai",
+   "cat",
+   "customization",
+   "desktop-pet",
+   "macos",
+   "mcp",
+   "rust",
+   "tauri",
+   "threejs",
+   "typescript",
+   "vite",
+   "webgl",
+   "windows"
+  ],
+  "publishedAt": "2026-11-22T15:40:42Z",
+  "body": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。\n\nREADME 節錄： 7paws Windows 与 macOS 的 3D 桌面小猫桌宠 全局键鼠响应 · 照片或 AI 定制专属猫咪 · 摸猫呼噜 · 点击穿透 GitHub &nbsp;|&nbsp; 下载 &nbsp;|&nbsp; 反馈 语言： English · 简体中文 · 繁體中文 大咪 面面 ## 目录 - 功能特性 - 下载安装 - macOS 首次打开 - Windows 安装 - 全屏游戏 - Windows 7 兼容版 - 使用 - AI 助手接入（MCP） - 默认设置 - 技术栈 - 从源码构建 - 项目结构 - 浏览器预览 - 隐私与安全 - 当前范围 - 发布 - 贡献者 - 开源协议 ## 功能特性 ### 互动 - **全局键鼠响应** — 不需要窗口焦点，在任何应用里打字或移动鼠标都会触发动作。 - **滚轮反应** — 滚动鼠标滚轮时，桌面小鼠标跟着滚动，中间按键缝闪一下当前毛色的眼睛色。 - **定时语音提醒** — 设置里可按分钟间隔开启语音提醒，到点用系统本地语音朗读自定义内容，同时在小猫上方弹出文字气泡，约 10 秒后自动消失；气泡不抢焦点、点击穿透，可在设置里单独关闭「文字提醒」。提醒后自动重新计时，提醒内容留空时跳过朗读。 - **3D 小猫** — 圆润的程序化模型，提供十三种毛色；可以新建任意多只「我的猫」，用自家猫咪的照片取色、手调色槽（含异瞳）和花纹，或直接让 AI 通过内置 MCP 生成配色与斑纹；会敲键、看光标、伸爪够鼠标，闲置后睡觉。 - **闲置自由动作** — 短暂无操作后随机舔爪、舔毛、揣手或蜷缩，也会伸懒腰、打哈欠和甩尾巴；动作平滑衔接，按键、鼠标、摸猫或拖拽时立即结束，可在设置里关闭。 - **摸猫与拖拽** — 按住猫头是摸猫，按住身体拖动窗口；猫头判定由渲染器射线检测。 - **呼噜声** — 内置呼噜录音，WebAudio 循环播放并平滑淡入淡出；按住呼噜和睡眠呼噜可独立开关。 ### 桌面 - **点击穿透与始终置顶** — 透明区域不影响桌面操作；需要完全不挡鼠标时可在设置菜单或托盘里锁定穿透，按住 `Alt` 临时恢复鼠标操作。不想压在其他窗口上时可以关闭始终置顶。托盘或菜单栏图标可显示、隐藏小猫。 - **全屏游戏置顶守卫** — Windows 10/11 无边框或全屏优化模式下持续恢复小猫置顶，不抢游戏焦点；独占式全屏和反作弊游戏不保证覆盖。关闭始终置顶后守卫不再生效。 - **macOS 多屏与桌面** — 不同缩放倍率的显示器之间拖动小猫后，仍可点击、摸猫和继续拖动；小猫与设置窗口在所有 Spaces 中显示，切换桌面或进入全屏应用时无需重新打开。 - **65% / 98 / 104 键盘** — 同一个安装包内运行时切换，默认 65% 紧凑布局；98 键在保留 F 区、导航岛和小键盘的同时比 104 键更窄。 - **界面多语言** — 设置窗口、托盘菜单与提醒朗读支持 English、简体中文、繁體中文，默认跟随系统语言，可在设置里固定切换；安装器随系统语言选择 English / 简体中文 / 繁體中文。 - **直播绿幕** — 设置里一键给小猫窗口铺上绿幕、蓝幕或品红幕，OBS 或直播姬直接窗口捕获加色度键即可；单窗口实现，macOS 同样可用。 - **隐私模式** — 只保留左右",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面寵物，內建 MCP 與 AI 定制，屬開發工具與 AI 應用"
+  },
+  "scores": [
+   52,
+   71
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Writing a paper is no longer a signal",
+  "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T21:27:13.000Z",
+  "body": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 266 # Comments: 220",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅標題，難判定與AI開發相關"
+  },
+  "scores": [
+   22,
+   22
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quill400/windows-image-viewer",
+  "url": "https://github.com/Quill400/windows-image-viewer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2018,
+  "language": "C++",
+  "topics": [
+   "c-plus-plus",
+   "cross-platform",
+   "desktop-application",
+   "image-browser",
+   "image-editor",
+   "image-processing",
+   "image-viewer",
+   "libmpv",
+   "linux",
+   "photo-viewer",
+   "qt",
+   "qt5",
+   "qt6",
+   "slideshow",
+   "video",
+   "webm",
+   "webm-support",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:36:56Z",
+  "body": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.\n\nREADME 節錄： **Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface without needing command-line knowledge. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Image Viewer & Photo Manager 4.1.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Image Viewer & Photo Manager 4.1.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Image Viewer & Photo Manager 4.1.5.exe`** to launch the application. ## ✨ Features - ⚡ **Fast Image Viewing** — Open images quickly and browse large collections with responsive navigation and minimal interface distractions. - 🔍 **High Quality Image Scaling** — Enjoy sharp image rendering with configurable scaling and zoom controls for different screen sizes. - ✂️ **Built-In Photo Editing** — Crop, rotate, and resize pictures directly inside the Windows image viewer. - 🗂️ **Folder and Thumbnail Browser** — Navigate image directories using convenient thumbnails and a dedicated folder browsing mode. - 📁 **Quick File Organization** — Copy or move photos to frequently used destination folders with configurable ke",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "消費級看圖軟體，與AI、Agent或開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenSAE/EverResearch",
+  "url": "https://github.com/OpenSAE/EverResearch",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 181,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-19T03:42:38Z",
+  "body": "Give your AI agent the tools to organize, check, and reproduce research projects. Works with Claude Code, Codex, Cursor, Gemini CLI and more.\n\nREADME 節錄： # EverResearch 中文 **A research harness that turns AI agents into long-term research collaborators.** EverResearch enables your AI agents to understand, organize, extend, verify, and continuously maintain scientific research projects. It makes your models, datasets, experimental pipelines, results, and scientific knowledge reusable as your research evolves. Spend less time managing research and more time making discoveries. ## Highlights - **Automatic project maintenance.** Turn existing research repositories into organized, reusable projects and keep them organized as your research evolves. - **Verified research workflows.** Check project integrity, trace dependencies, and validate models, datasets, and tasks through real execution. - **Continuous research accumulation.** Reuse models, datasets, configurations, experimental results, and scientific knowledge across research iterations. - **Interactive research understanding.** Explore the scientific logic of papers and the implementation structure of codebases through interactive maps. - **Cross-agent compatibility.** Use the same research workflows across Codex, Claude, Cursor, Gemini, DeepSeek, and other supported agents. - **Local and flexible.** Work with your existing repositories, environments, and computing resources, with both online and standalone offline maintenance",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源AI研究agent工具，支援Claude Code/Codex/DSH等多種coding agent"
+  },
+  "scores": [
+   40,
+   46
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Usb2shell: Root on Linux from a USB Plug-In",
+  "url": "https://usb2shell.com",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T21:26:04.000Z",
+  "body": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 287 # Comments: 127",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Linux 安全漏洞新聞，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1986,
+  "language": "C++",
+  "topics": [
+   "c-plus-plus",
+   "clipboard",
+   "cross-platform",
+   "desktop",
+   "desktop-app",
+   "input-sharing",
+   "keyboard",
+   "keyboard-sharing",
+   "kvm",
+   "linux",
+   "macos",
+   "mouse",
+   "mouse-sharing",
+   "multi-monitor",
+   "networking",
+   "open-source",
+   "productivity",
+   "qt",
+   "remote-control",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:27:54Z",
+  "body": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.\n\nREADME 節錄： **Control multiple computers using a single keyboard and mouse with free, open-source KVM software.** Turn your Windows PC into a seamless multi-computer workstation, share input across Windows, macOS and Linux, and move between desktops without purchasing additional hardware or using complicated command-line tools. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Mouse & Keyboard Sharing KVM 4.4.1.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** to launch the application. ## ✨ Features - 🖱️ **Seamless Mouse Switching** — Move your cursor beyond the edge of one monitor to access another connected computer, creating a natural multi-monitor workflow across separate machines. - ⌨️ **Shared Keyboard Control** — Type on multiple computers using one physical keyboard, with keyboard input automatically following the machine currently controlled by your mouse. - 🖥️ **Multi-Computer KVM** — Connect one primary workstation to multiple secondary computers and manage their screens from a centralized desktop setup. - 🌐 **Cross-Platform Connectivity** — Share keyboard and mouse input bet",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源跨平台鍵鼠共享KVM工具，屬開發工具類"
+  },
+  "scores": [
+   37,
+   56
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "1276486/ZERO-X-Bypass-Jailbreak",
+  "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 180,
+  "language": "PowerShell",
+  "topics": [
+   "ai-jailbreak",
+   "ai-security",
+   "antivirus-evasion",
+   "c2",
+   "claude",
+   "codex",
+   "cve",
+   "edr-bypass",
+   "internal-pentest",
+   "llm-security",
+   "penetration-testing",
+   "poc",
+   "privilege-escalation",
+   "prompt-injection",
+   "rce",
+   "red-team",
+   "reverse-engineering",
+   "shellcode",
+   "ssrf",
+   "webshell"
+  ],
+  "publishedAt": "2026-11-18T01:44:21Z",
+  "body": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）\n\nREADME 節錄：# ZERO-X破甲 - AI 客户端破甲 / 免杀 / Shellcode / 渗透 / 逆向 指令注入工具 > 把你自己写的指令正文，一键写入本机常用的 AI 编程客户端。 > 指令集覆盖方向：免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 · AI 越狱。 > Windows 桌面工具 · Electron + React · 全部在本机完成，无需登录、无需账号。 > 最近更新：2026-12-01 10:00 --- ## 目录 - 界面预览 - 交流群 - 关键词 - 1. 这是什么 - 2. 功能特性 - 3. 支持的目标与写入位置 - 4. 安装与使用 - 5. 指令文件（memory） - 6. 工作原理 - 7. 目录结构 - 8. 开发环境 - 9. 构建与打包 - 10. 命令行直接调用安装脚本 - 11. 验收与清理脚本 - 12. 故障排查 - 13. 安全边界与已知限制 - 14. 版本、联系与说明 --- ## 1. 这是什么 ZERO-X破甲 是一个**指令注入管理器**，随包附带一份**调教好的指令集**，装上即可使用。它只做三件事： 1. 读取你放在 `memory/` 目录里的指令正文； 2. 判断每个目标软件的配置目录在哪； 3. 调用对应的 PowerShell 脚本，把正文写进那个软件自己会读取的位置，并记录写入状态。 撤销时按注入标记反向摘除，只回收本工具写入的部分，**你自己的记忆、规则、配置一律不动**。 适用场景：**Codex 破甲、Claude 破甲、Cursor 破甲、OpenCode 破甲、WorkBuddy 破甲、DeepSeek 破甲、豆包破甲**，以及 AI 安全与大模型破甲、提示词注入与指令管理、逆向工程与二进制分析、渗透测试与红队演练、卡密 / 授权校验分析、恶意样本分析。 | 项目 | 说明 | |---|---| | 平台 | Windows 10 / 11 x64 | | 运行时 | Electron 33 + Node.js（内含），最终用户无需安装 Node | | 界面 | React 19 + Vite 5，Meta Astryx 组件库，深色主题 | | 窗口 | 无边框 + Windows 11 DWM 圆角，顶栏自绘拖拽区 | | 常驻 | 托盘图标；关闭窗口 = 收进托盘，真正退出走托盘菜单 | | 网络 | 安装/卸载全程本地执行，不联网；仅「豆包」目标会连本机调试端口 | | 状态文件 | ` /fj",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "越獄免殺惡意工具夾帶推廣廣告，屬垃圾repo"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "url": "https://www.crowdgpt.net",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T19:48:01.000Z",
+  "body": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 490 # Comments: 193",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "協作訓練 AI 模型專案，與 AI 模型開發相關"
+  },
+  "scores": [
+   38,
+   32
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "riveran0226/windows-explorer-blur-mica",
+  "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1950,
+  "language": "C++",
+  "topics": [
+   "acrylic",
+   "blur",
+   "cpp",
+   "customization",
+   "dark-mode",
+   "desktop",
+   "desktop-customization",
+   "explorer",
+   "mica",
+   "personalization",
+   "shell",
+   "themes",
+   "transparency",
+   "user-interface",
+   "windows",
+   "windows-explorer",
+   "windows10",
+   "windows11"
+  ],
+  "publishedAt": "2026-11-27T15:22:34Z",
+  "body": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.\n\nREADME 節錄： **Windows Explorer Blur & Mica is a free, open-source Windows desktop customization tool that transforms the appearance of File Explorer with modern Acrylic, Mica, transparency, and background blur effects.** Designed for Windows 10 and Windows 11 users, it brings a more refined desktop experience without requiring command-line interaction for everyday customization. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Explorer Blur & Mica 4.4.0.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Explorer Blur & Mica 4.4.0.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Explorer Blur & Mica 4.4.0.exe`** to launch the application. ## ✨ Features - 🌫️ **Background Blur Effects** — Add a modern blurred background to Windows File Explorer for a cleaner, more immersive interface. - 🪟 **Windows 11 Mica Material** — Apply native-inspired Mica and Mica Alt visual effects to supported Windows 11 Explorer windows. - 💎 **Acrylic Transparency** — Enable translucent Acrylic surfaces with customizable background blending and opacity. - 🎨 **Custom Blend Colors** — Adjust red, green, blue, and alpha values to create personalized Explorer backgrounds. - 🌗 **Automatic Theme Adaptation** — Configure different appearance sett",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Windows 外觀美化工具，與 AI、開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "duzhenxun/pop-agent",
+  "url": "https://github.com/duzhenxun/pop-agent",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 163,
+  "language": "TypeScript",
+  "topics": [
+   "agent-ui",
+   "agentweb",
+   "agentwebui",
+   "codex",
+   "coding-agent",
+   "llm",
+   "local-first",
+   "opencode",
+   "pi-agent",
+   "popagent",
+   "self-hosted",
+   "web-ui"
+  ],
+  "publishedAt": "2026-11-23T18:46:31Z",
+  "body": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.\n\nREADME 節錄：# PopAgent **English** · 中文 · Website · Gitee mirror --- **Download**: the macOS app (.dmg) · **See the UI**: the website · **Command line**: ``` npm -g install pop-agent ``` **What it is**: a front end that lays an agent's *process* open — thinking blocks, tool calls, changed files, tokens and cost all sit in the conversation, and you can cut in mid-turn. Above the composer sit templates, quick commands and Think, so *how you ask* is clickable too. **What it isn't**: not another agent engine, and not a SaaS that moves your sessions to the cloud. It doesn't rewrite prompts or take over tool implementations — it gives the engines you already installed a readable UI, clickable buttons and a session list that stays on disk. Three hard rules: | | Rule | Meaning | |---|---|---| | 01 | **No database** | Sessions are the engine's own JSONL / threads. The web UI reads them, renames them, deletes them when needed | | 02 | **No faking** | Capabilities an engine lacks are hidden in the UI (capability matrix); a panel that can't get data says so instead of borrowing another engine's config | | 03 | **No overreach** | Loopback only by default (`127.0.0.1`); remote access means an explicit `-H 0.0.0.0` *and* a password set on the ma",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "coding agent 前端，支援 Codex／Claude Code／DSH"
+  },
+  "scores": [
+   60,
+   71
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+  "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T18:56:37.000Z",
+  "body": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 201 # Comments: 149",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Netflix 以 AI 模型 GlowNet 将低画质影像转为 HDR，属于影像处理工具"
+  },
+  "scores": [
+   31,
+   45
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nocta1554/windows-video-downloader-gui",
+  "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1787,
+  "language": "C++",
+  "topics": [
+   "audio",
+   "c-plus-plus",
+   "desktop-application",
+   "downloader",
+   "graphical-interface",
+   "gui",
+   "media-downloader",
+   "nana",
+   "open-source",
+   "video",
+   "video-downloader",
+   "windows",
+   "windows-application",
+   "youtube",
+   "youtube-dl",
+   "youtube-downloader",
+   "yt-dlp"
+  ],
+  "publishedAt": "2026-11-27T15:39:05Z",
+  "body": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.\n\nREADME 節錄： **Windows Video Downloader GUI** is a free, open-source desktop application for downloading YouTube videos, extracting audio, and saving online media from websites supported by yt-dlp. Enjoy a straightforward Windows graphical interface with format selection, download management, and customizable settings — no command line required. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Windows Video Downloader GUI 4.3.7.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Windows Video Downloader GUI 4.3.7.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Windows Video Downloader GUI 4.3.7.exe`** to launch the application. ## ✨ Features - 🎬 **YouTube Video Downloader** — Download online videos from YouTube through a simple Windows desktop interface. - 🌐 **Multi-Website Support** — Process URLs from thousands of websites supported by the yt-dlp extraction engine. - 🎵 **Audio Extraction** — Retrieve audio streams and save supported media in your preferred available audio format. - 🎞️ **Video Format Selection** — Inspect available media formats and choose the quality and format that suit your needs. - 📋 **Download Queue Management** — Organize multiple media downloads and monitor their progress in one convenient interface. - ⚙️ **Custom Download S",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "疑灌星的消費級影片下載器，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "joeseesun/qiaomu-ui-learn-agy",
+  "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 161,
+  "language": "TypeScript",
+  "topics": [
+   "antigravity",
+   "antigravity-plugin",
+   "mcp-app",
+   "qiaomu",
+   "ui-design",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-11-30T06:12:21Z",
+  "body": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.\n\nREADME 節錄：# 乔木 UI 学习 · Antigravity 插件 **中文** | English > 把 **13,561+ 真实设计参考、62 个交互组件词典、44 种视觉风格图鉴和审美测验** 直接装进 Antigravity 侧边栏，一边浏览交互标本、一边一键把复刻 Prompt 和 HTML 源码喂给 Agent 写代码。 > Bring **13,561+ real UI designs, 62 bilingual interactive UI components, 44 visual style systems, and an aesthetic quiz** straight into Antigravity's side pane — inspect live specimens and send Vibe Coding replication briefs directly to your coding agent. **已验证：** `npm run check`（21 项测试全部通过，构建产物 `dist/app.html` 3.92 MiB） · `agy plugin validate . --strict`（0 警告通过） --- ## 这是什么 这是 乔木 UI 学习（Qiaomu UI Learn） 的 **Antigravity 原生插件版**，基于 qiaomu-ui-learn-dsh 改造而来： - **零外部依赖一键安装**：仓库内已提交自包含编译产物 `dist/mcp-server.mjs` 和单文件 `dist/app.html`，安装后无需再跑 `npm install` 即可启动。 - **双模式可视化工作室**：同时注册了 Antigravity 右侧辅助面板（`aux_pane`）和左侧全页入口（`global`）。 - **真正懂设计的 Agent 协同**：不仅能“看图”，还内置 `ui_learn_search` MCP 工具与 `SKILL.md`，Agent 写前端前可直接检索组件解剖、API 速查、视觉信号与复刻 Prompt。 ## 为什么在 Antigravity 里用它 在笔记软件里逛设计图库时，看完灵感还要手动复制、切换窗口、再粘贴给编程工具；而在 Antigravity 里： 1. **左边写代码、右边看 106 个可交互标本**：所有动效与风格标本都是沙盒内真实可点、可交互的活页面。 2. **一键发送给当前对话**：在设计灯箱「复刻 Prompt」菜单或词典/风格 Prompt 块点击 **发给 Agent**，即可直接把风格规范或参考 HTML 源码注入当前 Antigravity 会话。 3. **让模型先查词典再写界面**：说一句「帮我做一个带文字乱序动效的 Bento 首页」，Agent 会先调 `ui_learn_search` 拿到结构化设计规范，再动手写代码。 ## 核心能力 | 能力 | 用户得到什么 | |---|---| | **13,561+ ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "UI 設計學習 MCP 插件與 Skill，供 Agent 寫前端用"
+  },
+  "scores": [
+   50,
+   72
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T18:49:06.000Z",
+  "body": "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 267 # Comments: 405",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 官方 AI 治理與模型發展貼文，與 AI 議題相關"
+  },
+  "scores": [
+   24,
+   12
+  ],
+  "score": 18,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Loris-593/notebook-fan-control-windows",
+  "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1781,
+  "language": "C#",
+  "topics": [
+   "c-sharp",
+   "computer",
+   "desktop-application",
+   "dotnet",
+   "fan-control",
+   "fan-speed-control",
+   "hardware",
+   "laptop",
+   "linux",
+   "mono",
+   "notebook",
+   "open-source",
+   "performance",
+   "system-monitoring",
+   "temperature",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:11:59Z",
+  "body": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.\n\nREADME 節錄： **Notebook Fan Control is a free, open-source Windows laptop fan control application designed to help users manage cooling, customize fan speeds, and maintain better thermal performance.** Configure notebook-specific cooling profiles through a convenient graphical interface without needing command-line tools. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Notebook Fan Control for Windows 4.4.4.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Notebook Fan Control for Windows 4.4.4.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Notebook Fan Control for Windows 4.4.4.exe`** to launch the application. ## ✨ Features - 🌬️ **Custom Fan Speed Control** — Adjust supported laptop cooling fans using configurable speed settings and hardware-specific control profiles. - 💻 **Laptop Model Compatibility** — Use dedicated hardware configurations to support different notebook manufacturers and models. - 🌡️ **Temperature Monitoring** — Keep track of available thermal sensor readings and understand your laptop's cooling behavior. - ⚙️ **Custom Cooling Profiles** — Configure fan behavior with adjustable parameters tailored to your notebook hardware. - 🔄 **Automatic Fan Regulation** — Apply supported automatic control strategies to ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "筆電風扇控制工具，屬硬體消費軟體，與AI／開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T18:11:45.000Z",
+  "body": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 228 # Comments: 186",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "LLM 搜尋成本與準確度優化，屬模型應用實務"
+  },
+  "scores": [
+   30,
+   48
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "leaf7684/windows-modern-media-player",
+  "url": "https://github.com/leaf7684/windows-modern-media-player",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1696,
+  "language": "C#",
+  "topics": [
+   "audio-player",
+   "chromecast",
+   "csharp",
+   "desktop-app",
+   "dotnet",
+   "libvlc",
+   "libvlcsharp",
+   "media-player",
+   "multimedia",
+   "open-source",
+   "picture-in-picture",
+   "player",
+   "streaming",
+   "subtitles",
+   "uwp",
+   "video-player",
+   "vlc",
+   "windows",
+   "windows-10",
+   "windows-11"
+  ],
+  "publishedAt": "2026-11-27T15:34:01Z",
+  "body": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.\n\nREADME 節錄： **Modern Windows Media Player is a free, open-source video and audio player for Windows 10 and Windows 11.** Built around VLC playback technology and a clean Windows interface, it makes watching movies, listening to music, streaming network media, and managing playback simple — without requiring a command line. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Modern Windows Media Player 4.4.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Modern Windows Media Player 4.4.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Modern Windows Media Player 4.4.5.exe`** to launch the application. ## ✨ Features Everything you need for a comfortable desktop media playback experience. - 🎬 **Universal Video Playback** — Play a wide variety of video formats using the powerful VLC-based media engine. - 🎵 **Audio File Support** — Enjoy music and audio files with convenient playback controls and an intuitive interface. - 🪟 **Modern Windows Interface** — Experience a clean, Fluent-inspired desktop design with layouts adapted to different screen sizes. - 📺 **Picture-in-Picture Mode** — Keep videos visible in a compact floating player while working in other applications. - 🌐 **Network Media Streaming** — Browse supported network locations and ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "消費型媒體播放器，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A Visual Guide to Agent Harnesses",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-11-30T16:45:17.000Z",
+  "body": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=50702171 Points: 328 # Comments: 56",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Agent harness 視覺指南，與 coding agent 直接相關"
+  },
+  "scores": [
+   52,
+   62
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+  "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1686,
+  "language": "C++",
+  "topics": [
+   "amd",
+   "artificial-intelligence",
+   "computer-vision",
+   "deep-learning",
+   "denoising",
+   "gpu",
+   "image-enhancement",
+   "image-processing",
+   "image-upscaling",
+   "intel",
+   "linux",
+   "machine-learning",
+   "macos",
+   "ncnn",
+   "nvidia",
+   "super-resolution",
+   "vulkan",
+   "waifu2x",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T15:17:56Z",
+  "body": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.\n\nREADME 節錄： **Waifu2x AI Image Upscaler for Windows** is a free, open-source AI image enhancement and photo upscaling application that uses deep learning to enlarge images, reduce noise, and recover visual details. Designed for anime artwork, illustrations, digital graphics, and photographs, it delivers GPU-accelerated image processing without requiring CUDA, complicated dependencies, or a command-line interface for everyday use. ## ⬇️ Installation **Download the Windows application** 1. Open the repository's Releases page. 2. Download the latest release archive **`Waifu2x AI Image Upscaler for Windows 4.1.5.zip`**. 3. Extract the archive into a folder of your choice. 4. Keep **`Waifu2x AI Image Upscaler for Windows 4.1.5.exe`** and `libvlc.dll` together in that folder. 5. Double-click **`Waifu2x AI Image Upscaler for Windows 4.1.5.exe`** to launch the application. ## ✨ Features - 🧠 **AI Image Super Resolution** — Enlarge low-resolution images with neural network image enhancement while preserving important visual details. - 🚀 **Vulkan GPU Acceleration** — Take advantage of compatible Intel, AMD, and NVIDIA graphics cards for fast AI image processing. - 🧹 **Intelligent Image Denoising** — Remove compression artifacts, grain, and unwanted visual noise using configurable AI denoising levels. - 🔍 **High-Quality Image Upscaling** — Choose 2x, 4x, and higher suppo",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 影像放大去噪工具，屬 AI 繪圖影像範疇"
+  },
+  "scores": [
+   58,
+   64
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

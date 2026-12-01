@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T04:25:12.786Z",
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T11:59:55.512Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,44 +9,17 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "Captae：本機媒體下載管理工具",
-   "summary": "Captae 是跨平台開源媒體下載庫，可下載 YouTube、B站、X 等影片並轉檔、轉字幕，附 MCP 供 AI 助手操作。",
-   "why": "想自動下載素材或做AI字幕工具，可參考MCP整合方式。",
-   "url": "https://github.com/sol1560/Captae",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 1264,
-   "score": 70,
-   "scores": [
-    58,
-    82
-   ],
-   "originalTitle": "sol1560/Captae",
-   "related": []
-  },
-  {
-   "title": "AI 桌面應用開機動畫工具",
-   "summary": "這個 repo 替 Claude、ChatGPT 等 AI 桌面應用加開屏動畫，不修改應用本體、可一鍵卸載，支援 Mac 和 Windows。",
-   "why": "想做桌面特效或開場動畫的人，可以看這個 C# 專案的做法。",
-   "url": "https://github.com/wynneceles/ai-boot-animations",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 170,
-   "score": 67,
-   "scores": [
-    65,
-    69
-   ],
-   "originalTitle": "wynneceles/ai-boot-animations",
-   "related": []
-  }
- ],
+ "items": [],
  "nearMiss": [
   {
    "title": "sybil-solutions/skill-distill",
    "url": "https://github.com/sybil-solutions/skill-distill",
+   "score": 65,
+   "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "duzhenxun/pop-agent",
+   "url": "https://github.com/duzhenxun/pop-agent",
    "score": 65,
    "source": "GitHub DSH 生態"
   },
@@ -57,22 +30,16 @@
    "source": "GitHub DSH 生態"
   },
   {
-   "title": "beautifulrem/tdl-next",
-   "url": "https://github.com/beautifulrem/tdl-next",
-   "score": 63,
-   "source": "GitHub 新專案"
-  },
-  {
    "title": "7wdn/7paws",
    "url": "https://github.com/7wdn/7paws",
    "score": 61,
    "source": "GitHub DSH 生態"
   },
   {
-   "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+   "title": "joeseesun/qiaomu-ui-learn-agy",
+   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
    "score": 61,
-   "source": "GitHub 新專案"
+   "source": "GitHub DSH 生態"
   }
  ],
  "stats": {
@@ -92,31 +59,31 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 12,
+    "count": 17,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 2,
+    "count": 1,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
@@ -128,30 +95,28 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 0,
+    "count": 3,
     "error": null
    }
   ],
-  "candidates": 49,
-  "prefilterPass": 32,
-  "scored": 32,
-  "picked": 2,
+  "candidates": 60,
+  "prefilterPass": 47,
+  "scored": 47,
+  "picked": 0,
   "llm": {
-   "calls": 65,
-   "failures": 13,
+   "calls": 114,
+   "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 36,
-    "owob:glm-5.3-flash": 13,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 2,
-    "avianjay:mrtoasterrr/claude-sonnet-5": 1
+    "owob:deepseek-v4.1-flash": 70,
+    "owob:glm-5.3-flash": 32
    },
-   "tokens": 68086
+   "tokens": 117380
   }
  }
 }
