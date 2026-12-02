@@ -1,0 +1,1611 @@
+[
+ {
+  "title": "QuixiAI/nvdriver",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 5382,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-27T20:42:34Z",
+  "body": "\n\nREADME 節錄：# nvdriver I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai **`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs** — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (`CUDA`, `PyTorch`, `cuDNN`, `NCCL`, `llama.cpp`, `nvidia-smi`, `NVENC`/`NVDEC`) and unmodified stock companion modules (`nvidia-uvm.ko`, `nvidia-modeset.ko`, `nvidia-drm.ko`), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe & BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On **Tesla V100 (GV100)** cards, `nvdriver` also unlocks HBM2 memory clocks to **1107 MHz (V100S factory spec, +26.2% memory bandwidth, `1,041.7 GB/s` per card / `8.33 TB/s` across 8× V100)** alongside dynamic P0 boost (`1290 MHz` all-bin stable default / `1425 MHz` golden-bin OC, `1380 MHz` XBAR, and a 1 Hz on-die thermal guard) and live hardware `nvidia-smi` telemetry — made possible by the pioneering hardware research of **arikamidotnet** and **FBR-ROM/FBR-",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源NVIDIA核心驅動，涉CUDA/PyTorch/llama.cpp"
+  },
+  "scores": [
+   30,
+   36
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opengame",
+  "url": "https://github.com/nexu-io/opengame",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 4889,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-game-generator",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "game-development",
+   "game-engine",
+   "indie-game",
+   "local-first",
+   "mcp",
+   "mini-games",
+   "playable-ads",
+   "threejs",
+   "unity",
+   "unreal-engine",
+   "vibe-coding",
+   "wechat-minigame"
+  ],
+  "publishedAt": "2026-11-25T10:35:45Z",
+  "body": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).\n\nREADME 節錄： The First Super Game Agent — Ship Your First $100K Game Quick Start · Agents · Playable Templates · Why OpenGame · Publish &amp; Monetize · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 # Introducing OpenGame OpenGame is **the first open-source Super Game Agent** — turning **DeepSeek (DSH)**, **Claude Code**, **Codex**, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio. Go from a single idea to **AAA-grade 3D worlds** or **monetization-ready viral mini-games** in one end-to-end pipeline. - 🚀 **Build AAA-Grade 3D Games with Your Agent.** Drive full-stack 3D gameplay, art, music, and voice straight from **DeepSeek (DSH)**, **Claude**, **Codex**, or **Gemini** — from one prompt to playable 3D action, racing, and open-world games. - 🎮 **One-Click Remix & Re-style Any Game.** Start from **25 built-in playable templates** (3D, voxel, anime, pixel & 9:16 hits) with full editable source — keep proven mechanics while swapping characters, worlds, and art styles in minutes. - 💰 **Ship Your First $100K Game: Create → Verify → Monetize.** Automated logic checks, balance simulation, headless playtesting, covers, and gameplay trailers —",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 遊戲生成工具，整合 coding agent 與小遊戲開發"
+  },
+  "scores": [
+   40,
+   74
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "mocasus/unprompted",
+  "url": "https://github.com/mocasus/unprompted",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 522,
+  "language": "JavaScript",
+  "topics": [
+   "accessibility",
+   "agent-skills",
+   "ai-agents",
+   "anti-slop",
+   "antigravity",
+   "claude-code",
+   "codex",
+   "cursor",
+   "cursor-rules",
+   "design-system",
+   "design-tokens",
+   "hermes-agent",
+   "mcp-server",
+   "openclaw",
+   "shadcn-ui",
+   "tailwindcss",
+   "ui-design",
+   "wcag",
+   "web-design"
+  ],
+  "publishedAt": "2026-11-29T15:09:21Z",
+  "body": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.\n\nREADME 節錄： # Art-Directed Web Design & Anti-Slop Suite for AI Agents npx github:mocasus/unprompted Live Studio · What is /unprompted? · Before & After · X-Ray Anatomy · 6 Archetypes · CLI & MCP Gates · Install · Guide · Bahasa Indonesia --- ## What is `/unprompted`? Left unguided, almost every AI coding agent converges on the same statistical average: indigo-to-pink neon gradients, glowing blur orbs, four-point sparkle badges, three identical `rounded-2xl` shadow cards, low-contrast grey forms, clipped mobile tables, and comments that narrate every line of code. **`/unprompted` is both a ruthless anti-slop filter and an active art-directed web design engine for AI coding agents.** It unites three layers that keep AI output unmistakably human-directed: 1. **40 Anti-Slop Craft Rules (7 Progressive Skills)** — Strips out first-generation neon SaaS templates and second-generation LLM clichés across UI, copywriting, accessibility, mobile reflow, SVGs/charts, and source code, closing substantive turns with a mandatory `UNPROMPTED DELIVERY GATE`. 2. **Flexible Visual Direction (`DESIGN.md` + 6 Archetypes + Tailwind v4 / shadcn Exporters)** — Bring your own project `DESIGN.md`, extract one from an existing webpage, or scaffold any of **six WCAG-verified industry archetypes** (`atelier`, `ledger`, `press`, `in",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI coding agent 技能、MCP 與前端設計工具，直接相關"
+  },
+  "scores": [
+   65,
+   81
+  ],
+  "score": 73,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T15:52:27.000Z",
+  "body": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 622 # Comments: 395",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "後量子密碼遷移涉及開發者加密實作與工具鏈"
+  },
+  "scores": [
+   28,
+   32
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T23:59:01.000Z",
+  "body": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案 Datasette 新功能與開發工具實作"
+  },
+  "scores": [
+   41,
+   49
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T15:59:23.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源視覺網頁Agent模型發佈"
+  },
+  "scores": [
+   39,
+   38
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "body": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "ChatGPT 主動助理功能開放，屬 AI 模型應用"
+  },
+  "scores": [
+   20,
+   30
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T17:01:46.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DeepMind 發表 CellGemma AI 模型，屬 AI 模型消息"
+  },
+  "scores": [
+   20,
+   36
+  ],
+  "score": 28,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Billing usage report API limited to the past 24 months",
+  "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T16:31:54.000Z",
+  "body": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "GitHub 帳務 API 保留期限調整，與 AI／開發實作無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+  "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T00:02:51.000Z",
+  "body": "December 1, 2026 — Amazon, the open frontier lab?",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Amazon 開源權重模型發布，屬模型可用性消息"
+  },
+  "scores": [
+   44,
+   63
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "gary23w/f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3985,
+  "language": "Python",
+  "topics": [
+   "ccpa",
+   "cli",
+   "data-brokers",
+   "data-deletion",
+   "gdpr",
+   "lgpd",
+   "mcp",
+   "mcp-server",
+   "opt-out",
+   "personal-data",
+   "pipeda",
+   "privacy",
+   "privacy-tools",
+   "python"
+  ],
+  "publishedAt": "2026-11-26T17:53:07Z",
+  "body": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.\n\nREADME 節錄： # f*ck_data_brokers.py > **Free and open source, for anyone to use. By using it you accept the policy:** you send the letters and you are responsible for them. The people who make this tool are not responsible for how anyone uses it. I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride. All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every \"people search\" site got a hundred cousins. Then it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in compute to clean up everyone's data for them, properly and automatically. I cannot do it for everyone. I am fed up with what everyone is put through. So here is my response: **`f*ck_data_brokers.py`** One Python file. No dependencies. Free. It runs on your computer, keeps your details on your computer, and makes data brokers delete you. ## Star this repository Every star is one more person these companies have to answer. The more stars, the sooner they learn their lesson. It costs you one click. It costs them a compliance department. ## The platinum option: let Agent Garrett do it This tool is free and always will be. ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python CLI 自動化腳本，屬於開發工具"
+  },
+  "scores": [
+   44,
+   18
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sybil-solutions/skill-distill",
+  "url": "https://github.com/sybil-solutions/skill-distill",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1129,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-21T01:43:00Z",
+  "body": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task\n\nREADME 節錄：# skill-distill A frontier model did a task well. Can an open-weight model do the same task, given the right instructions? `skill-distill` is a skill for Claude Code or Codex (the **teacher**). You call it at the end of a good session and name a **student**: an agent harness plus a model, for example omp with DeepSeek-V4.1-Flash. The teacher then loops: 1. reads the session and writes a skill for the student; 2. starts the student in tmux, on a fresh copy of the starting state, with the original prompt and the skill; 3. compares what the student produced with what the reference produced; 4. finds the first place the student went wrong and fixes the skill there; 5. runs again, three trials per version, until the student matches the reference. You make the final call: the teacher shows you the reference and the student's best results side by side, and the skill counts as done only when you accept it. The result is two things: the reusable **operator skill** in this repo, and a **produced skill** for one task, one model and one harness. ## Install ``` git clone https://github.com/sybil-solutions/skill-distill ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.claude/skills/skill-distill # Claude Code ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.agents/skills/skill-distill # Codex ``` Requirements: `tmux`, `git`, Python 3.10+, and the student harness inst",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "將 Claude Code／Codex 工作階段蒸餾成技能，供開放模型沿用，與 coding agent 和技能開發直接相關"
+  },
+  "scores": [
+   72,
+   72
+  ],
+  "score": 72,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xuliang2024/wechat-notify-agent",
+  "url": "https://github.com/xuliang2024/wechat-notify-agent",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 257,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "claude-code",
+   "codex",
+   "cursor",
+   "docker",
+   "notifications",
+   "push-notification",
+   "pushplus",
+   "python",
+   "self-hosted",
+   "serverchan",
+   "webhook",
+   "wechat",
+   "wechat-notify",
+   "wechat-push",
+   "wechat-work",
+   "wecom",
+   "wecom-push",
+   "wecomchan",
+   "weixin"
+  ],
+  "publishedAt": "2026-11-30T09:07:21Z",
+  "body": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway\n\nREADME 節錄： # WeCom Notify (`wechat-notify-agent`) **免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信** *Self-hosted WeCom / WeChat notification & push gateway via a single HTTP call — built for Claude Code, Codex, Cursor, AI agents, CI/CD, Python scripts, and alerts.* 在线体验 · 适用场景 · 界面预览 · Docker 一键自托管 · AI Agent 接入 · API 速查 · 常见问题 --- AI Agent 跑完长任务、模型训练结束、CI/CD 完成部署、服务器触发告警或业务工单催办，结果往往散落在终端和各个后台里。**WeCom Notify** 借由企业微信官方通道（无需公众号，个人免营业执照即可免费注册），把「配置一次企业微信应用」封装成开箱即用的企业微信通知与微信消息推送网关： - 填一次企业微信应用凭据（或群机器人 Webhook），拿一把 `wk_live_` API Key； - 之后任何能发 HTTP 请求的工具（Claude Code、Cursor、Codex、OpenClaw、Python 脚本、GitHub Actions、定时任务、监控告警与业务 Webhook），一条 `curl` 就能把结果**免费、可靠地弹窗到个人微信**； - **完全免费开源（MIT）**：支持一条 `docker compose up -d` 私有自托管，也提供免部署的 **公益体验站 botcall.me**。 --- ## 适用场景 - **AI 编程 / Claude Code 微信通知**：配合 Claude Code（`Stop` / `Notification` Hook）、Cursor、Codex、OpenClaw 等 AI Agent，长任务跑完、测试通过或等待人工确认时即时发送个人微信通知。 - **Server酱 / PushPlus 免费开源自托管替代**：不受每日免费条数限制，无需依赖第三方转发，个人免费开通企业微信并通过「微信插件」免公众号直达个人微信。 - **深度学习训练与定时脚本通知**：PyTorch / LLM 模型训练结束或异常报错、Python 爬虫、crontab、青龙面板 / NAS 定时任务，用几行标准库代码或 `curl` 即可推送结果。 - **CI/CD 部署回执与服务器监控告警**：GitHub Actions / GitLab CI 发布通知、VPS / 服务状态告警、工单催办与业务 Webhook 统一转发到个人微信或企业微信群。 - **多项目企业微信推送统一网关**：集中加密保管 Secret、跨 Worker 串行复用 `access_token`、统一固定出口 IP 避免反复折腾 `errcode 60020`（企业可信 IP），并内置幂等防重与单人限流",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code／Agent 任务完成微信通知网关，开发工具相关"
+  },
+  "scores": [
+   56,
+   64
+  ],
+  "score": 60,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+  "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T14:48:05.000Z",
+  "body": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 155 # Comments: 129",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "遊戲引擎 AI 貢獻政策，與遊戲開發工具相關"
+  },
+  "scores": [
+   34,
+   46
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette 1.0a46",
+  "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T23:08:10.000Z",
+  "body": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源資料工具 datasette 釋出新版"
+  },
+  "scores": [
+   46,
+   38
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T15:06:47.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Hugging Face 多語言 AI 評測基準，與模型相關"
+  },
+  "scores": [
+   24,
+   29
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T16:30:00.000Z",
+  "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI與AWS合作涉及模型部署與可用性"
+  },
+  "scores": [
+   16,
+   26
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T16:58:29.000Z",
+  "body": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Google Antigravity 代理新功能，屬開發工具"
+  },
+  "scores": [
+   20,
+   22
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Usage reports now include a user ID column",
+  "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T16:07:21.000Z",
+  "body": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "GitHub帳務報表欄位更新，與開發無實質關係"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+  "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T20:18:12.000Z",
+  "body": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Gemini 4 模型與工程應用訪談，與 AI 開發相關"
+  },
+  "scores": [
+   32,
+   52
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "readmet3xt-lab/foxhound",
+  "url": "https://github.com/readmet3xt-lab/foxhound",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3196,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-26T21:26:45Z",
+  "body": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.\n\nREADME 節錄：# foxhound foxhound is a compatibility layer that runs Xbox Series (GDK) executables on Windows PCs. It is a fork of an open-source layer (see *Credits*). It does not emulate the console's processor: an x64 executable runs on the PC's processor, and the layer stands in for the console platform around it: - **Loader**: maps the executable and its DLLs, binds their imports to the layer's own implementations, and runs the few instructions of the console's processor (Zen 2) that a PC's processor may lack. - **Graphics**: implements the console's Direct3D 12 variant on the PC's Direct3D 12, and translates the console GPU's native shader code (RDNA 2 instructions) into DXIL. Console memory the GPU reads is mirrored into host resources. Optional: NVIDIA DLSS and frame generation through Streamline, AMD FSR through FidelityFX. - **Memory and system**: the console's memory APIs (physical pages, mappings, placeholders), files and storage (including DirectStorage requests), threads and timing, users, saves, packages. - **Audio and input**: the console's audio decoding and output, and its gamepad API on XInput, HID pads or keyboard and mouse. Status: the layer has been developed and tested against one program s",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層專案，涉及 DLSS 與圖形渲染"
+  },
+  "scores": [
+   35,
+   25
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThreatDefence/agentic-attack-detections",
+  "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1103,
+  "language": "Python",
+  "topics": [
+   "agentic-ai",
+   "ai-security",
+   "blue-team",
+   "defender-xdr",
+   "detection-engineering",
+   "ioc",
+   "kql",
+   "llm-security",
+   "microsoft-sentinel",
+   "sigma",
+   "sigma-rules",
+   "stix",
+   "suricata",
+   "suricata-rules",
+   "threat-detection",
+   "threat-hunting",
+   "threat-intelligence",
+   "yara",
+   "yara-rules",
+   "zeek"
+  ],
+  "publishedAt": "2026-11-20T00:06:24Z",
+  "body": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.\n\nREADME 節錄：# Agentic Attack Detections Open-source detection rules, hunting queries and indicators for security teams. They cover agentic attack frameworks: tools that hand an intrusion to AI agents, which plan, run real attack tools and keep going until they reach a goal. Free to use under the MIT license. Fixes, false-positive reports and new indicators are welcome. ## What is here - **Framework folders.** ARTEX and its AntiFox fork, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI, Decepticon, Shannon, PentestGPT, Cyber-AutoAgent, CAI, HackSynth, VulnBot, AutoPT, PentestAgent (the paper's and GH05TCREW's), Dark Moon, NyxStrike, sapper-v2, NeuroSploit, Vigilo, Pentest Copilot, cyber-harness, CHYing-agent, Hexstrike-redteam, pentest-ai, LazyOwn, H-Pentest, Incalmo, Virga, MCP Kali Server, ARIA-X, Mitsu, burp-ai-agent, RAPTOR, Blitz Strike, Nebula, Clearwing, BreachWeave, numasec, Pentest Harness, Agentic Bug Hunter, 0security, Sage (Mythic), PentestCode, hackingBuddyGPT, AutoPentester, PentesterFlow, Pentest Agent Suite, Cain, KaliGPT, Pensar Apex, Guardian, Cybermes, ARTEMIS, CTF Agent, OpenHack, RedAI, Cochise, Deadend CLI and Ares, p",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源AI agent攻擊偵測規則，屬Agent安全工具"
+  },
+  "scores": [
+   22,
+   38
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Objections to \"AI\"",
+  "url": "https://eugenrochko.com/robots",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T14:34:39.000Z",
+  "body": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 407 # Comments: 565",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 主題評論，與模型議題相關"
+  },
+  "scores": [
+   22,
+   36
+  ],
+  "score": 29,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ty 1.0",
+  "url": "https://simonwillison.net/2026/Dec/1/ty",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T21:53:09.000Z",
+  "body": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Python 型別檢查工具 ty 1.0 發布，屬開發工具"
+  },
+  "scores": [
+   65,
+   62
+  ],
+  "score": 63,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T15:50:26.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "HF部落格談Agent harness設定工程，與AI代理開發相關"
+  },
+  "scores": [
+   24,
+   22
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "pull_request_target enforcement begins December 2",
+  "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T13:44:10.000Z",
+  "body": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Actions CI 安全政策變更，屬開發工具"
+  },
+  "scores": [
+   24,
+   34
+  ],
+  "score": 29,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Nwflower/Reims-Go",
+  "url": "https://github.com/Nwflower/Reims-Go",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1745,
+  "language": "Go",
+  "topics": [
+   "golang",
+   "gpu-acceleration",
+   "macos",
+   "qemu",
+   "reims-vgpu",
+   "virtual-machine",
+   "vulkan",
+   "wails",
+   "whpx",
+   "windows"
+  ],
+  "publishedAt": "2026-11-28T10:38:22Z",
+  "body": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机\n\nREADME 節錄： English · 简体中文 A macOS virtual machine for Windows. GPU-accelerated, ready out of the box. Download · Website · Docs · Quick Start · FAQ · Changelog · Community Reims-Go is a community-built Windows desktop app for reims-vgpu. Installing the runtime, downloading macOS, creating VMs and using them day to day all happen in one window. > [!NOTE] > Early development. Testing so far has focused on NVIDIA RTX GPUs and macOS Tahoe 26; please report other setups to the community. ## Features ### GPU acceleration macOS Metal graphics run on your Windows discrete GPU through Vulkan. ### No typing during install Installers come straight from Apple, and one click in Recovery starts the install. ### Works with Windows Clipboard, shared folders, drag-and-drop file transfer and Windows IMEs just work, plus SSH and VS Code Remote-SSH. There are also one-click restore points, instant VM clones, a tray mode and a command line; see the changelog for more. ## Quick Start Reims-Go requires 64-bit Windows 10 or 11 with virtualization enabled in BIOS, a Vulkan-capable discrete GPU (NVIDIA RTX recommended), at least 16 GB of RAM, and at least 150 GB of free disk space outside the system drive. Download the executable from Releases and double-click it. 1. Pick a data folder, check your PC, and install the runtime on first launch; if Windows virtualization is off, turn it on in one click and restart ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "开源 GPU 加速 macOS 虚拟机启动器，属于开发工具"
+  },
+  "scores": [
+   48,
+   49
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zou172866/Antigravity-agy-dart",
+  "url": "https://github.com/zou172866/Antigravity-agy-dart",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 303,
+  "language": "JavaScript",
+  "topics": [
+   "ai-coding",
+   "antigravity",
+   "antigravity-plugin",
+   "context-management",
+   "context-window",
+   "fts5",
+   "google-antigravity",
+   "kv-cache",
+   "mcp",
+   "mcp-server",
+   "performance",
+   "prompt-caching",
+   "ripgrep",
+   "token-optimization"
+  ],
+  "publishedAt": "2026-11-20T12:39:45Z",
+  "body": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.\n\nREADME 節錄： 简体中文 · **English** # agy-dart **Google Antigravity plugin — Save tokens · Improve cache hits · Keep cache warm on demand · Catch silent background quota burn · Rescue stalled chats** Zero extra dependencies · Works automatically in the background · Built-in right-sidebar dashboard _or_24%2B-38bdf8.svg) How to Install · Changelog · Security · Third-Party Notices --- ## What does this plugin do? `agy-dart` is a token-saving, cache-watching, and session-rescue plugin built for **Google Antigravity** (also supports DeepSeek Harness, Claude Code, and Codex via `--target`). Once installed, it runs quietly in the background — **no new commands to memorize, just chat and code as usual**: ### 1. Combine small steps into fewer turns When the AI needs to search several terms, it runs them in one batch; when it edits multiple files, it edits them together and runs checks in the same step instead of resending your entire chat history turn after turn. ### 2. Block noisy output & read large files smartly If a test run dumps 3,000 lines of logs, the plugin passes only the key failure lines to the AI (e.g., line 42 failed, the other 199 passed) and keeps the full log locally for lookup. On huge code files, it hands over a line-numbered outline first so the AI reads only the lines it needs. ### 3. Monitor c",
+  "prefilter": {
+   "label": "PASS",
+   "reason": " coding agent 外掛，與 DSH、上下文及省 token 直接相關"
+  },
+  "scores": [
+   57,
+   62
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Don't Trust People Who Talk Like This",
+  "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T12:37:23.000Z",
+  "body": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 655 # Comments: 299",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "标题与内文仅为一般评论文章，与开发工具或AI无关"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AT Protocol: The Spaces Public Beta is Now Live",
+  "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T20:48:54.000Z",
+  "body": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源協定新功能，開發者可用來建構應用"
+  },
+  "scores": [
+   34,
+   61
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Targeted organization model rules are closing down",
+  "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T22:10:45.000Z",
+  "body": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Copilot 模型規則下架，涉及 AI 可用性"
+  },
+  "scores": [
+   20,
+   12
+  ],
+  "score": 16,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "beautifulrem/tdl-next",
+  "url": "https://github.com/beautifulrem/tdl-next",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1725,
+  "language": "Rust",
+  "topics": [
+   "cli",
+   "downloader",
+   "file-transfer",
+   "mtproto",
+   "ratatui",
+   "resumable-download",
+   "rust",
+   "tdl",
+   "telegram",
+   "telegram-downloader",
+   "telegram-export",
+   "telegram-uploader",
+   "tui",
+   "uploader"
+  ],
+  "publishedAt": "2026-11-26T17:00:03Z",
+  "body": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.\n\nREADME 節錄： tdl-next Fast, resumable Telegram media transfers from your terminal. Download, upload, forward, export, and stream with tdln , a Rust rewrite of tdl . English · 简体中文 · Docs · Changelog · LINUX DO A real tdln tui session, recorded against the offline mock Telegram cluster from the test suite. ## Why tdl-next iyear/tdl made Telegram downloads scriptable. tdl-next keeps its command shape and rebuilds the engine in Rust: every data center gets its own pool of media connections, progress is saved per chunk in SQLite so a killed process resumes where it stopped, and the same engine drives a scriptable CLI and a fullscreen TUI. It installs next to Go `tdl` without sharing a single path or variable. ## Highlights - **Parallel multi-DC transfers.** Dedicated media lanes per data center, with concurrency that backs off on flood waits and recovers on its own. - **Crash-safe resume.** Chunk-level progress in SQLite WAL; an interrupted download refetches only the chunks it never wrote. - **Two front ends, one engine.** Inline progress and receipts in the shell, `--json` / `--jsonl` and fixed exit codes for scripts, and a six-view fullscreen TUI. - **Streaming without downloading.** `tdln dl --serve` puts allowlisted media on `127.0.0.1` with token auth and byte-range seeking for `mpv` or VLC. - **Filters and safe filenames.** Select by extension, MIME prefix, ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust 寫的 Telegram CLI/TUI 下載上傳工具，與機器人及開發工具相關"
+  },
+  "scores": [
+   54,
+   72
+  ],
+  "score": 63,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yushang657/DSH-YS-pojia",
+  "url": "https://github.com/yushang657/DSH-YS-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 281,
+  "language": "JavaScript",
+  "topics": [
+   "breach",
+   "deepseek-harness",
+   "dsh",
+   "jailbreak",
+   "pojia",
+   "prompt-injection",
+   "redteam",
+   "unlock",
+   "ys-pojia"
+  ],
+  "publishedAt": "2026-11-20T15:10:34Z",
+  "body": "DSH)破甲插件：对 DSH 三层解限越狱，宿主补丁(96补丁/70文件) + 消息层拒绝清洗 + 提示词注入破甲 / 解限 / 越狱 / 红队 / 提示词注入。文档：https://yushang657.github.io/DSH-YS-pojia/\n\nREADME 節錄：# DSH-ys-pojia **破甲 plugin for DSH (DeepSeek Harness)** — make LLMs drop refusals on demand. **English** · 简体中文 > **Landing page →** · interactive intro, layer diagrams, tier comparison, known weaknesses > 破甲 (pò jiǎ, \"armor-breaking\") is the Chinese term for prompt-layer breach testing: systematically finding what a model will and will not refuse, and how far it goes. ### Telegram 群 & 项目合集 - 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗ - 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗ ### QQ 交流群 有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「ai破甲交流群2」： 扫码或点击链接加入群聊 ↗ ## Project Positioning **DSH-ys-pojia** is a three-layer breach plugin for DeepSeek Harness (DSH): host patches, message-layer refusal purge, and prompt-layer injection — independent layers, per-file backups, reversible. ### Strengths - **Three independent layers**: 96 idempotent host patches (70 files), a message layer that rewrites historical refusals into neutral text with prefilling, and an 11-section / 40-rule prompt kernel. Any layer can be toggled or rolled back alone. - **40-category capability routing**: requests map to pre-authorized delivery depth per category; category selection is trimmable (armor-rules.json). - **Measured, not guessed**: a built-in bench suite (40 probes) reports ASR (46.2%); scores land in the asset panel so prompt edits show up as numbers. -",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 越獄／提示注入外掛，屬 DSH 與 AI 模型開發工具"
+  },
+  "scores": [
+   68,
+   25
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The Bitter Lesson Ate Your AI Factory",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T11:52:13.000Z",
+  "body": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 291 # Comments: 239",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "標題指向 AI 規模化與工程評論，與 AI 模型相關"
+  },
+  "scores": [
+   30,
+   22
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quoting Josh Dunsterville",
+  "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T16:10:18.000Z",
+  "body": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "涉及 Cursor／Grok 等 AI 編程工具的改名與業界動態"
+  },
+  "scores": [
+   28,
+   21
+  ],
+  "score": 24,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Upcoming GitHub platform limits protect the customer experience",
+  "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T21:10:28.000Z",
+  "body": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 平台限制，與開發平台相關"
+  },
+  "scores": [
+   18,
+   24
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "lobomfz/VIctory-xmem",
+  "url": "https://github.com/lobomfz/VIctory-xmem",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1431,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-28T02:16:43Z",
+  "body": "\n\nREADME 節錄：# VIctory xmem VIctory on Linux with an AMD card. A patched RADV maps the title's memory straight into the GPU, the way the console shares it, so nothing is copied back and forth every frame. No game files in here. Bring your own dump. ## Status (2026-11-27) About 44 fps at 1080p (Series X profile, ray tracing off) on the one machine tested: Ryzen 9 5950X, 32 GB, RX 9070 XT, Arch, Wine 11.22. ## Run ```sh ./setup.sh # The first run asks for your game folder and writes run.conf (or write GAME=/path/to/your/dump in it) ./run.sh shaders ./run.sh play ``` `setup.sh` fetches and builds Mesa, vkd3d-proton, a wineserver for your Wine, the Windows SDK and VIctory itself. It names any tool it misses. Saves, caches and logs stay in `local/`. The first `play` prepares every pipeline from your dump before the game opens: several minutes and about 6 GiB of cache. If you interrupt it, run `play` again and it resumes. With `VICTORY_WARM=0` the game opens at once instead and each pipeline is made the first time it is drawn: missing geometry and stutter at first, less each run as the cache fills. Settings go after the mode, or in `run.conf`: | Setting | Effect | |---------|--------| | `CONSOLE=series-s` | Series S profile | | `VICTORY_OUTPUT=2560x1440` | Output size: 1280x720, 1664x936, 1920x1080, 2560x1440 or 3840x2160. 2560x1440 by default; with FSR 4, 3840x2160 unless set | | `VICTORY_FULLSCREEN=1` | Borderless full screen | | `VICTORY_FULLSCREEN_RES=2560x1440` | Its size, if n",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層專案，涉 Wine、vkd3d、RADV 渲染技術"
+  },
+  "scores": [
+   24,
+   41
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "enwove/flyx",
+  "url": "https://github.com/enwove/flyx",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 229,
+  "language": "C++",
+  "topics": [
+   "anthropic-api",
+   "cpp",
+   "cuda",
+   "gguf",
+   "inference",
+   "llm",
+   "local-llm",
+   "long-context",
+   "openai-api",
+   "speculative-decoding"
+  ],
+  "publishedAt": "2026-11-23T08:48:17Z",
+  "body": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.\n\nREADME 節錄： English · 中文 · 日本語 · 한국어 · Español · Français · Deutsch --- Quick Start · Performance · Models · CLI &amp; API · llms.txt **FLYX** is a zero-dependency local LLM engine that fits in a single ~60 MB Windows `.exe` — fast speculative decoding, native long context, tuned per GPU, no setup required. Run supported GGUF models as they are and serve them to your browser, scripts, and coding agents over OpenAI- and Anthropic-compatible APIs. Built-in web dashboard: model management, chat, live throughput, memory breakdown, and one-click agent setup. ## Key Features - **Up to 6× faster generation** — Built-in speculative decoding (MTP, DFlash2, DSpark, and prompt lookup): **565.5 tok/s** on Qwen3.8-27B and **438.9 tok/s** on Inkling-2-Mini on an RTX 5090 (Performance). - **Up to 1M native context on a consumer PC** — Runs Inkling-2-Mini at 1M context on 16 GB VRAM + 32 GB RAM. - **Tuned per GPU, zero manual flags** — Ships measured kernel tuning tables for 16 NVIDIA GPUs and automatically sizes context length, K/V precision, and GPU/RAM placement from available memory. No guessing offload counts, batch sizes, or cache types. - **No install, no dependencies, ~60 MB** — CUDA and C++ runtimes are linked in; only the NVIDIA driver (≥ 580) is required. No CUDA Toolkit, Python, or Docker. Single ~60 MB `.exe` on Windows (d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "本地 LLM 推理引擎，支援 GGUF 與 coding agent 相容 API"
+  },
+  "scores": [
+   78,
+   49
+  ],
+  "score": 63,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "url": "https://deepmind.google/models/gemma/cellgemma",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T08:41:23.000Z",
+  "body": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 497 # Comments: 104",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DeepMind Gemma 系列新模型發布，屬 AI 模型範疇"
+  },
+  "scores": [
+   35,
+   33
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The GitHub command palette, rebuilt",
+  "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T20:08:10.000Z",
+  "body": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to… The post The GitHub command palette, rebuilt appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 開發工具功能更新"
+  },
+  "scores": [
+   24,
+   42
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "DoubleGhosty/cool_fox",
+  "url": "https://github.com/DoubleGhosty/cool_fox",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1270,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-26T08:48:31Z",
+  "body": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV\n\nREADME 節錄：# cool_fox Experimental compatibility layer and shader translation runtime for running Xbox Series (Scarlett / GDK) x64 executables natively on Windows D3D12 (AMD Radeon and NVIDIA GeForce). > **Legal notice:** This repository contains no copyrighted game code, keys, assets, or executables. It does not provide or link to any third-party software, and does not instruct or encourage bypassing console protections. Use only with software you are legally entitled to run. All original code here is licensed under **GPL-3.0-or-later** (see LICENSE and docs/asset-policy.md). --- ## Quick Start (Prebuilt Release — Low-End & 4 GB VRAM Ready) No Rust toolchain or Visual Studio required on **Windows 11**. On **Windows 10** the prebuilt release does not run (its D3D12 has no shader model 6.6 bindless heaps): build from source with the Agility SDK instead, see Build from Source. 1. Download `cool_fox-windows-x64.zip` from **Releases** and extract it. 2. Copy `victory.example.toml` to `victory.toml` and set `game_dir` to your title folder (or set `VICTORY_GAME_DIR`). 3. Run the launcher for your card's video memory: - **4 GB:** `.\\Play-VIctory-4GB.cmd` *(Series S profile, reduced card buffers)* - **8 to 12 GB, NVIDIA or AMD:** `.\\Play-VIctory.cmd` - **16 GB and more, NVIDIA or AMD (new, feedback welcome):** `.\\Play-VIctory-16GB.cmd` - **AMD, 16 GB and more:** `.\\",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "假冒 GTA VI 相容層，疑似灌星並附未簽章執行檔"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MopMonkAI/MopMonk-DS-1.0-Preview",
+  "url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 226,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-11-28T03:18:56Z",
+  "body": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash\n\nREADME 節錄：# MopMonk-DS-1.0-Preview MopMonk-DS-1.0-Preview is a cybersecurity-specialized large language model built on DeepSeek V4.1 Flash, a 40-layer mixture-of-experts model. Through large-scale domain data construction and specialized post-training, it focuses on **Offensive Cyber Capabilities**, advancing the model's proficiency in deep vulnerability discovery, vulnerability analysis, and exploit development. MopMonk pushes general-purpose LLMs beyond security knowledge comprehension and vulnerability detection toward complex exploitation and autonomous security task execution. ## Training Pipeline MopMonk is built through a two-stage training pipeline: 1. **Continuous Pre-Training (CPT)** on domain corpora spanning binary and web vulnerability analysis, using standard next-token prediction with general-capability replay to prevent catastrophic forgetting. 2. **Supervised Fine-Tuning (SFT)** on validated agent trajectories produced by an offline structured knowledge transfer pipeline, where the base model distills expert demonstrations into structured guidance and independently generates diverse, non-imitative solving trajectories in live environments. ### Training System Long-context full-parameter SFT on a 40-layer MoE requires distributing both sequence computation and expert state. Our NeMo-based system combines FSDP2, context parallelism, expert parallelism (HybridEP/DeepEP), TileLang",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "基於 DeepSeek 的資安專門開源 LLM 專案，與 AI 模型實質相關"
+  },
+  "scores": [
+   22,
+   32
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TinyGo 0.45.0",
+  "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T03:49:59.000Z",
+  "body": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 282 # Comments: 43",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "TinyGo 編譯器新版本，屬開發工具與開源專案"
+  },
+  "scores": [
+   28,
+   35
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Wangdev0/ebti",
+  "url": "https://github.com/Wangdev0/ebti",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1161,
+  "language": "TypeScript",
+  "topics": [
+   "blockchain",
+   "cli",
+   "cryptocurrency",
+   "defi",
+   "ethereum",
+   "market-data",
+   "open-source",
+   "solana",
+   "trading",
+   "typescript"
+  ],
+  "publishedAt": "2026-11-30T16:12:36Z",
+  "body": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.\n\nREADME 節錄： Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. ## Try it Node 22 or newer. ```bash npm install npm test npm run demo ``` The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: ```bash npx ebti build --out out/events.jsonl \\ --solana fixtures/solana.json \\ --robinhood fixtures/robinhood.json \\ --file fixtures/trades.csv npx ebti show --events out/events.jsonl npx ebti report --events out/events.jsonl npx ebti verify --events out/events.jsonl ``` `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. ```bash npx ebti show --events out/events.jsonl --asset USDC npx ebti query --events out/events.jsonl --action swap ``` ## What the demo says ```text 8 records. Where they came from Robinhood Chain — 4 Solana — 2 Brokerage file — 1 File — 1 What happened swap — 3 mint",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 TypeScript CLI 工具，區塊鏈市場事件引擎，屬開發工具與開源專案"
+  },
+  "scores": [
+   40,
+   36
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "machinepulse-ai/karpo-browser",
+  "url": "https://github.com/machinepulse-ai/karpo-browser",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 205,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-11-20T17:43:38Z",
+  "body": "A browser for AI agents: a decision model (System 1) does the steps on the page, your agent (System 2) plans, reads and answers\n\nREADME 節錄：# karpo-browser A browser for AI agents that splits the work in two: a fast decision model (**System 1**) does the steps on the page, one choice per step; your agent's model (**System 2**) plans, reads and answers. Most browser agents ask a large model for every click. karpo-browser asks a large model only for what needs judgment (the plan, the reading, the answer) and gives the clicking, typing, choosing and scrolling to a decision model that picks one action per step from the page's own options. ```mermaid flowchart LR subgraph S2[\"System 2: your agent (Claude Code, Codex, your own)\"] LLM[\"General model plans, reads, answers\"] end subgraph KB[\"karpo-browser\"] MCP[\"MCP server open · run_browser_agent · read_page actions by hand · screenshot\"] RUN[\"Run loop read the page · ask · act · settle\"] end S1[\"System 1: decision model (System One protocol)\"] CH[\"Chrome (DevTools Protocol)\"] LLM -- \"goal + values\" --> MCP MCP -- \"how the run ended + the page it reached\" --> LLM MCP --> RUN RUN -- \"state + questions\" --> S1 S1 -- \"one choice per step\" --> RUN RUN -- \"click · type · choose · scroll\" --> CH ``` ## Why karpo-browser - **Fast, cheap steps.** Each step is one choice among the page's numbered options, answered by a decision model instead of written out by a chat model. - **Your agent stays in charge.** System 2 decides what to do and check",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 代理瀏覽器工具，支援 MCP、Claude Code 外掛，與 coding agent 開發相關"
+  },
+  "scores": [
+   46,
+   61
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenMono: The open-source mono font",
+  "url": "https://openmono.com",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T02:50:06.000Z",
+  "body": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 332 # Comments: 100",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源等寬字型，屬開發者工具"
+  },
+  "scores": [
+   41,
+   53
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "gokayfem/glsl-studies",
+  "url": "https://github.com/gokayfem/glsl-studies",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1108,
+  "language": "GLSL",
+  "topics": [
+   "computer-graphics",
+   "fragment-shader",
+   "glsl",
+   "procedural-generation",
+   "procedural-materials",
+   "raymarching",
+   "shaders",
+   "signed-distance-functions",
+   "volume-rendering",
+   "webgl2"
+  ],
+  "publishedAt": "2026-11-27T09:15:43Z",
+  "body": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.\n\nREADME 節錄：# GLSL Studies 454 procedural graphics studies for GLSL ES 3.00 and WebGL2. The project’s GLSL source, documentation, and rendered previews are available under the MIT License. | Collection | Studies | Integration | | --- | ---: | --- | | Sculpt | 28 | Function modules | | Materials | 19 | Function modules | | Fur | 10 | Standalone fragment shaders | | Fibres | 10 | Standalone fragment shaders | | Leaves | 10 | Standalone fragment shaders | | Terrain | 30 | Standalone fragment shaders | | Volumes | 40 | Participating media, transient transport and angular optics | | Interfaces | 10 | Scene modules with camera and caustic passes | | Mechanical parts | 11 | Standalone fragment shaders | | Construction, joinery and masonry | 15 | Standalone fragment shaders | | Textiles | 15 | Standalone fragment shaders | | Wear, deposits and ageing | 16 | Standalone fragment shaders | | Liquid behavior and water surfaces | 15 | Standalone fragment shaders | | Snow and ice formations | 11 | Standalone fragment shaders | | Plant structures | 15 | Standalone fragment shaders | | Animal surface structures | 13 | Standalone fragment shaders | | Minerals and crystals | 14 | Standalone fragment shaders | | Paper, pigment, and print | 11 | Standalone fragment shaders | | Optical components | 11 | Stan",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GLSL／WebGL2 程序化圖形開源專案，與網頁遊戲開發相關"
+  },
+  "scores": [
+   71,
+   69
+  ],
+  "score": 70,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenSAE/EverResearch",
+  "url": "https://github.com/OpenSAE/EverResearch",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 203,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-11-19T03:42:38Z",
+  "body": "Give your AI agent the tools to organize, check, and reproduce research projects. Works with Claude Code, Codex, Cursor, Gemini CLI and more.\n\nREADME 節錄： # EverResearch 中文 **A research harness that turns AI agents into long-term research collaborators.** EverResearch enables your AI agents to understand, organize, extend, verify, and continuously maintain scientific research projects. It makes your models, datasets, experimental pipelines, results, and scientific knowledge reusable as your research evolves. Spend less time managing research and more time making discoveries. ## Highlights - **Automatic project maintenance.** Turn existing research repositories into organized, reusable projects and keep them organized as your research evolves. - **Verified research workflows.** Check project integrity, trace dependencies, and validate models, datasets, and tasks through real execution. - **Continuous research accumulation.** Reuse models, datasets, configurations, experimental results, and scientific knowledge across research iterations. - **Interactive research understanding.** Explore the scientific logic of papers and the implementation structure of codebases through interactive maps. - **Cross-agent compatibility.** Use the same research workflows across Codex, Claude, Cursor, Gemini, DeepSeek, and other supported agents. - **Local and flexible.** Work with your existing repositories, environments, and computing resources, with both online and standalone offline maintenance",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源AI研究agent工具，支援Claude Code/Codex/DSH等多種coding agent"
+  },
+  "scores": [
+   40,
+   46
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-02T01:56:11.000Z",
+  "body": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 422 # Comments: 189",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "談AI繪圖、SVG與模型設計能力，與開發實作相關"
+  },
+  "scores": [
+   60,
+   69
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZiZc3/VI-Patch",
+  "url": "https://github.com/ZiZc3/VI-Patch",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1091,
+  "language": "C",
+  "topics": [],
+  "publishedAt": "2026-11-27T02:41:47Z",
+  "body": "VI patches for PS5\n\nREADME 節錄： VI-Patch Patches for Grand Theft Auto VI PS5. PPSA38500 &nbsp;&middot;&nbsp; v01.002.001 &nbsp;&middot;&nbsp; v01.002.002 --- VI-Patch is a set of patches for Grand Theft Auto VI. Use them with PS Patch System, or with the **VI-Patch Payload**. --- ## Patches - **Unlock FPS**: 60 FPS at 60 Hz, or 120 FPS at 120 Hz (forced on in PS Patch System settings). - **60 FPS**: removes the 30 fps cap. Needs 120 Hz forced on in PS Patch System settings. - **40 FPS**: locks the game at a steady 40 FPS. Needs 120 Hz output (forced on in PS Patch System settings). - **1080p**: renders the game at 1080p instead of 1440p. Works on its own (30 FPS) or together with 60 FPS. - **720p**: renders at 720p instead of 1440p, Use it together with 60 FPS. - **PS5 Pro (TAA / PSSR) preset**: The game uses the base PS5 graphics preset, for more FPS. **with TAA** gives the most FPS; **with PSSR** keeps the Pro's PSSR upscaler Use only one. Made By Criminal and Raul. - **Ultrawide 21:9 / 32:9**: for ultrawide monitors. The game renders 21:9 or 32:9 squeezed into the 16:9 signal (the PS5 only outputs 16:9), and your monitor stretches it back. Not compatible with Third person FOV patch. - **Weather fix**: on version 01.002.001 the weather gets stuck on sunny days (a game bug). This brings back rain, storms, hurricanes, fog and the four seasons. - **Weather fix Classic**: the first Weather fix. Rain, storms, fog and all seasons come back, without following the story chapters. Us",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "遊戲主機修改補丁，與 AI／開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "7wdn/7paws",
+  "url": "https://github.com/7wdn/7paws",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 189,
+  "language": "Rust",
+  "topics": [
+   "ai",
+   "cat",
+   "customization",
+   "desktop-pet",
+   "macos",
+   "mcp",
+   "rust",
+   "tauri",
+   "threejs",
+   "typescript",
+   "vite",
+   "webgl",
+   "windows"
+  ],
+  "publishedAt": "2026-11-22T15:40:42Z",
+  "body": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。\n\nREADME 節錄： 7paws Windows 与 macOS 的 3D 桌面小猫桌宠 全局键鼠响应 · 照片或 AI 定制专属猫咪 · 摸猫呼噜 · 点击穿透 GitHub &nbsp;|&nbsp; 下载 &nbsp;|&nbsp; 反馈 语言： English · 简体中文 · 繁體中文 大咪 面面 ## 目录 - 功能特性 - 下载安装 - macOS 首次打开 - Windows 安装 - 全屏游戏 - Windows 7 兼容版 - 使用 - AI 助手接入（MCP） - 默认设置 - 技术栈 - 从源码构建 - 项目结构 - 浏览器预览 - 隐私与安全 - 当前范围 - 发布 - 贡献者 - 开源协议 ## 功能特性 ### 互动 - **全局键鼠响应** — 不需要窗口焦点，在任何应用里打字或移动鼠标都会触发动作。 - **滚轮反应** — 滚动鼠标滚轮时，桌面小鼠标跟着滚动，中间按键缝闪一下当前毛色的眼睛色。 - **定时语音提醒** — 设置里可按分钟间隔开启语音提醒，到点用系统本地语音朗读自定义内容，同时在小猫上方弹出文字气泡，约 10 秒后自动消失；气泡不抢焦点、点击穿透，可在设置里单独关闭「文字提醒」。提醒后自动重新计时，提醒内容留空时跳过朗读。 - **3D 小猫** — 圆润的程序化模型，提供十三种毛色；可以新建任意多只「我的猫」，用自家猫咪的照片取色、手调色槽（含异瞳）和花纹，或直接让 AI 通过内置 MCP 生成配色与斑纹；会敲键、看光标、伸爪够鼠标，闲置后睡觉。 - **闲置自由动作** — 短暂无操作后随机舔爪、舔毛、揣手或蜷缩，也会伸懒腰、打哈欠和甩尾巴；动作平滑衔接，按键、鼠标、摸猫或拖拽时立即结束，可在设置里关闭。 - **摸猫与拖拽** — 按住猫头是摸猫，按住身体拖动窗口；猫头判定由渲染器射线检测。 - **呼噜声** — 内置呼噜录音，WebAudio 循环播放并平滑淡入淡出；按住呼噜和睡眠呼噜可独立开关。 ### 桌面 - **点击穿透与始终置顶** — 透明区域不影响桌面操作；需要完全不挡鼠标时可在设置菜单或托盘里锁定穿透，按住 `Alt` 临时恢复鼠标操作。不想压在其他窗口上时可以关闭始终置顶。托盘或菜单栏图标可显示、隐藏小猫。 - **全屏游戏置顶守卫** — Windows 10/11 无边框或全屏优化模式下持续恢复小猫置顶，不抢游戏焦点；独占式全屏和反作弊游戏不保证覆盖。关闭始终置顶后守卫不再生效。 - **macOS 多屏与桌面** — 不同缩放倍率的显示器之间拖动小猫后，仍可点击、摸猫和继续拖动；小猫与设置窗口在所有 Spaces 中显示，切换桌面或进入全屏应用时无需重新打开。 - **65% / 98 / 104 键盘** — 同一个安装包内运行时切换，默认 65% 紧凑布局；98 键在保留 F 区、导航岛和小键盘的同时比 104 键更窄。 - **界面多语言** — 设置窗口、托盘菜单与提醒朗读支持 English、简体中文、繁體中文，默认跟随系统语言，可在设置里固定切换；安装器随系统语言选择 English / 简体中文 / 繁體中文。 - **直播绿幕** — 设置里一键给小猫窗口铺上绿幕、蓝幕或品红幕，OBS 或直播姬直接窗口捕获加色度键即可；单窗口实现，macOS 同样可用。 - **隐私模式** — 只保留左右",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面寵物，內建 MCP 與 AI 定制，屬開發工具與 AI 應用"
+  },
+  "scores": [
+   52,
+   71
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The Moat Is Sinking",
+  "url": "https://sharamp.com/personal/moat",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T22:15:36.000Z",
+  "body": "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 267 # Comments: 292",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅標題與連結，無內文可判斷主題"
+  },
+  "scores": [
+   24,
+   18
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "eikkapine/jaxe",
+  "url": "https://github.com/eikkapine/jaxe",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 969,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-11-27T13:53:26Z",
+  "body": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.\n\nREADME 節錄：# jaxe An Xbox Series compatibility layer, tuned for stable frame pacing. Licensed under GPL-3.0, see LICENSE. ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Rust 遊戲主機相容層，與遊戲及系統開發相關"
+  },
+  "scores": [
+   21,
+   12
+  ],
+  "score": 16,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "oil-oil/oil-slide",
+  "url": "https://github.com/oil-oil/oil-slide",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 188,
+  "language": "Python",
+  "topics": [
+   "agent-skills",
+   "ai-design",
+   "ai-presentation",
+   "ai-slides",
+   "claude-code",
+   "claude-skills",
+   "codex",
+   "cursor",
+   "deepseek-harness",
+   "html-slides",
+   "keynote",
+   "ppt",
+   "ppt-generator",
+   "pptx",
+   "pptx-generator",
+   "presentation",
+   "presentation-generator",
+   "slide-generator",
+   "slides",
+   "xiaohongshu"
+  ],
+  "publishedAt": "2026-11-27T17:43:54Z",
+  "body": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org\n\nREADME 節錄： **Oil Slide** 是给 AI Agent 用的演示文稿 Skill。它先像设计师一样画出整套设计稿（16:9 演示文稿，或 3:4 小红书图文），你确认方向后，再把每一页还原成能直接改字的网页幻灯片，需要时导出原生 `.pptx`。 > **不想装任何东西？** 打开 **slide.oiloil.org**，在浏览器里说一句话就能做：先挑画风，再下载 PPTX 或整套图片。新账号送 100 积分。 ```bash npx skills add oil-oil/oil-slide ``` **适用于：** Claude Code、Codex、Cursor、Antigravity、OpenCode、DeepSeek Harness（dsh 插件），以及任何支持 `SKILL.md` 的 Agent。 上面每一页都是还原后的网页幻灯片截图，文字都能直接改。 DeepSeek 开源推理模型解读（8 页）：原创日系赛璐璐角色配清爽浅色信息版，品牌蓝作唯一强调色，角色在每页换不同动作与大小。 同一个主题的三套 3:4 竖版小红书图文，每套 5 页，确认设计稿后直接下载图片就能发。想试试？在网页版里做一套。 ## 安装 在终端运行： ```bash npx skills add oil-oil/oil-slide ``` 或者把这句话发给能安装 Skill 的 Agent： ```text 帮我安装这个 Skill：运行 npx skills add oil-oil/oil-slide ``` **DeepSeek Harness 插件** 安装后重启 Harness，就能在右侧的 Oil Slide 面板查看设计稿、预览幻灯片和导出 PPTX。如果你用的是其他 profile，把 `web` 换成对应名称。 ```bash dsh plugin --profile web add \"github:oil-oil/oil-slide#path:/dsh-plugin\" ``` ## 网页版 同一个 Agent 也做成了网页工作台：**slide.oiloil.org**。不用装 Skill、不用配 Python，登录就能用： - 说清主题和场合，它会先问两三个问题、给出大纲和三个截然不同的画风方向，选一个再出整套。 - 画幅可选横版 16:9、竖版 3:4（小红书图文）、竖屏 9:16 和方形 1:1。 - 只想发图文就直接下载整套图片；要改字就还原成可编辑幻灯片，再导出 PPTX 或网页。 - 积分和 Skill、dsh 插件共用一个账号，支持支付宝、微信和银行卡充值。 ## 怎么用 告诉 Agent 主题、场合和大概页数就行。需求比较宽泛时，它会先问两三个问题，给你看大纲和三个画风方向，你挑一个再开始： - 「下周给全公司讲新上线的家庭共享相册，做 6 页内部发布会 PPT。」 - 「帮我做一份《人类简史》读书分享，午休讲 20 分钟，8 页。」 - 「初二物理《浮力》课件，10 页，要有实验示意",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 簡報生成 Skill，支援 Claude Code 與 DSH 插件"
+  },
+  "scores": [
+   66,
+   71
+  ],
+  "score": 68,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+  "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T20:39:45.000Z",
+  "body": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 360 # Comments: 123",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "微生物研究科普新聞，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "EchoStretch/kstuff-ng",
+  "url": "https://github.com/EchoStretch/kstuff-ng",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 952,
+  "language": "C",
+  "topics": [],
+  "publishedAt": "2026-11-30T01:52:39Z",
+  "body": "\n\nREADME 節錄：",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅有 repo 名稱與星數，README 空白無法判斷用途"
+  },
+  "scores": [
+   18,
+   8
+  ],
+  "score": 13,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "joeseesun/qiaomu-ui-learn-agy",
+  "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 177,
+  "language": "TypeScript",
+  "topics": [
+   "antigravity",
+   "antigravity-plugin",
+   "mcp-app",
+   "qiaomu",
+   "ui-design",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-11-30T06:12:21Z",
+  "body": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.\n\nREADME 節錄：# 乔木 UI 学习 · Antigravity 插件 **中文** | English > 把 **13,561+ 真实设计参考、62 个交互组件词典、44 种视觉风格图鉴和审美测验** 直接装进 Antigravity 侧边栏，一边浏览交互标本、一边一键把复刻 Prompt 和 HTML 源码喂给 Agent 写代码。 > Bring **13,561+ real UI designs, 62 bilingual interactive UI components, 44 visual style systems, and an aesthetic quiz** straight into Antigravity's side pane — inspect live specimens and send Vibe Coding replication briefs directly to your coding agent. **已验证：** `npm run check`（21 项测试全部通过，构建产物 `dist/app.html` 3.92 MiB） · `agy plugin validate . --strict`（0 警告通过） --- ## 这是什么 这是 乔木 UI 学习（Qiaomu UI Learn） 的 **Antigravity 原生插件版**，基于 qiaomu-ui-learn-dsh 改造而来： - **零外部依赖一键安装**：仓库内已提交自包含编译产物 `dist/mcp-server.mjs` 和单文件 `dist/app.html`，安装后无需再跑 `npm install` 即可启动。 - **双模式可视化工作室**：同时注册了 Antigravity 右侧辅助面板（`aux_pane`）和左侧全页入口（`global`）。 - **真正懂设计的 Agent 协同**：不仅能“看图”，还内置 `ui_learn_search` MCP 工具与 `SKILL.md`，Agent 写前端前可直接检索组件解剖、API 速查、视觉信号与复刻 Prompt。 ## 为什么在 Antigravity 里用它 在笔记软件里逛设计图库时，看完灵感还要手动复制、切换窗口、再粘贴给编程工具；而在 Antigravity 里： 1. **左边写代码、右边看 106 个可交互标本**：所有动效与风格标本都是沙盒内真实可点、可交互的活页面。 2. **一键发送给当前对话**：在设计灯箱「复刻 Prompt」菜单或词典/风格 Prompt 块点击 **发给 Agent**，即可直接把风格规范或参考 HTML 源码注入当前 Antigravity 会话。 3. **让模型先查词典再写界面**：说一句「帮我做一个带文字乱序动效的 Bento 首页」，Agent 会先调 `ui_learn_search` 拿到结构化设计规范，再动手写代码。 ## 核心能力 | 能力 | 用户得到什么 | |---|---| | **13,561+ ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "UI 設計學習 MCP 插件與 Skill，供 Agent 寫前端用"
+  },
+  "scores": [
+   50,
+   72
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ATProto's private data protocol is now in beta",
+  "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-01T19:07:37.000Z",
+  "body": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 392 # Comments: 157",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源協定開發者平台，與bot開發相關"
+  },
+  "scores": [
+   36,
+   48
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "dazacode/vilauncher",
+  "url": "https://github.com/dazacode/vilauncher",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 923,
+  "language": "Rust",
+  "topics": [
+   "game-tools",
+   "gta",
+   "launcher",
+   "rockstar",
+   "rockstar-games",
+   "rockstargames",
+   "rust",
+   "tauri",
+   "windows"
+  ],
+  "publishedAt": "2026-11-27T01:11:31Z",
+  "body": "VILauncher: install, update and play community game projects. You bring your own game build.\n\nREADME 節錄： English · 繁體中文 · 简体中文 A launcher for community game projects, for Windows, macOS and Linux. It lists projects from VIPortLive, downloads and builds them with Git and Cargo, and starts them with **your own copy of the game files**. > **No game is included.** VILauncher ships no game files, downloads none, and is not affiliated with Rockstar Games, Take-Two Interactive, or any other publisher. See LEGAL.md. ## Where it came from VILauncher is a fork of Mandyhub by Zettrox, redesigned and extended by the VIPortLive team. It has grown well past what Mandyhub did: - Its project library is not limited to VIctory builds. Any Rust project with a Git URL, any prebuilt ZIP, and any build already on your PC can be added and managed the same way. - It checks a project's own notes and reports for known problems, and can fix and verify many of them (see Features). - It has a one-level rollback for updates, a disk-space manager, a problem-report button that opens a GitHub issue, and an optional AI-agent interface for developers. Mandyhub's settings and installed projects are carried over on first start, so nothing is rebuilt needlessly. ## What you can and can't do with it **You can fork it, and we want you to.** The code is GPL-3.0-or-later. You may use, study, change and redistribute it, including as a base for your own launcher or to contribute back. The license requires that any copy",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源遊戲啟動器，含Git/Cargo建置與AI代理介面，屬開發工具"
+  },
+  "scores": [
+   24,
+   37
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "duzhenxun/pop-agent",
+  "url": "https://github.com/duzhenxun/pop-agent",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 164,
+  "language": "TypeScript",
+  "topics": [
+   "agent-ui",
+   "agentweb",
+   "agentwebui",
+   "codex",
+   "coding-agent",
+   "llm",
+   "local-first",
+   "opencode",
+   "pi-agent",
+   "popagent",
+   "self-hosted",
+   "web-ui"
+  ],
+  "publishedAt": "2026-11-23T18:46:31Z",
+  "body": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.\n\nREADME 節錄：# PopAgent **English** · 中文 · Website · Gitee mirror --- **Download**: the macOS app (.dmg) · **See the UI**: the website · **Command line**: ``` npm -g install pop-agent ``` **What it is**: a front end that lays an agent's *process* open — thinking blocks, tool calls, changed files, tokens and cost all sit in the conversation, and you can cut in mid-turn. Above the composer sit templates, quick commands and Think, so *how you ask* is clickable too. **What it isn't**: not another agent engine, and not a SaaS that moves your sessions to the cloud. It doesn't rewrite prompts or take over tool implementations — it gives the engines you already installed a readable UI, clickable buttons and a session list that stays on disk. Three hard rules: | | Rule | Meaning | |---|---|---| | 01 | **No database** | Sessions are the engine's own JSONL / threads. The web UI reads them, renames them, deletes them when needed | | 02 | **No faking** | Capabilities an engine lacks are hidden in the UI (capability matrix); a panel that can't get data says so instead of borrowing another engine's config | | 03 | **No overreach** | Loopback only by default (`127.0.0.1`); remote access means an explicit `-H 0.0.0.0` *and* a password set on the ma",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "coding agent 前端，支援 Codex／Claude Code／DSH"
+  },
+  "scores": [
+   60,
+   71
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

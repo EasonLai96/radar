@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "generatedAt": "2026-12-01T11:59:55.512Z",
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-02T18:23:04.456Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,14 +9,73 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
- "nearMiss": [
+ "items": [
   {
-   "title": "sybil-solutions/skill-distill",
-   "url": "https://github.com/sybil-solutions/skill-distill",
-   "score": 65,
-   "source": "GitHub DSH 生態"
+   "title": "unprompted：讓 AI 寫網頁不再套路化",
+   "summary": "mocasus/unprompted 是給 AI coding agent 用的防套路設計引擎，內含40條規則、6種WCAG風格樣板，可輸出成Tailwind v4或shadcn主題。",
+   "why": "想用AI生成網頁但討厭千篇一律的漸層卡片風，可以拿這工具來把關。",
+   "url": "https://github.com/mocasus/unprompted",
+   "source": "GitHub Agent 技能",
+   "alsoFrom": [],
+   "stars": 522,
+   "score": 73,
+   "scores": [
+    65,
+    81
+   ],
+   "originalTitle": "mocasus/unprompted",
+   "related": []
   },
+  {
+   "title": "Claude 技能蒸餾給開源模型",
+   "summary": "skill-distill 能把 Claude Code 或 Codex 的成功 session 整理成技能，讓開源模型照著重現任務；老師會反覆試跑修正，最後由你驗收。",
+   "why": "想改用開源模型做同樣的事時，可以參考它怎麼把做法寫成指引。",
+   "url": "https://github.com/sybil-solutions/skill-distill",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 1129,
+   "score": 72,
+   "scores": [
+    72,
+    72
+   ],
+   "originalTitle": "sybil-solutions/skill-distill",
+   "related": []
+  },
+  {
+   "title": "454 個 GLSL 程序式繪圖範例",
+   "summary": "454 個 GLSL ES 3.00 程序式圖形範例，從織布、毛皮到冰河地形，每個附 shader 原始碼與預覽圖，MIT 授權。",
+   "why": "想在 WebGL2 做布料、地形或水面效果，可直接讀 shader 學寫法。",
+   "url": "https://github.com/gokayfem/glsl-studies",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 1108,
+   "score": 70,
+   "scores": [
+    71,
+    69
+   ],
+   "originalTitle": "gokayfem/glsl-studies",
+   "related": []
+  },
+  {
+   "title": "AI 先畫設計稿再生可改 PPT",
+   "summary": "oil-slide 是 AI Agent 的 Skill，先畫整套設計稿，確認後再還原成可改字的網頁投影片與原生 PPTX。",
+   "why": "有 DSH 外掛，可以直接叫 AI 做報告 PPT 或 3:4 圖文。",
+   "url": "https://github.com/oil-oil/oil-slide",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 188,
+   "score": 68,
+   "scores": [
+    66,
+    71
+   ],
+   "originalTitle": "oil-oil/oil-slide",
+   "related": []
+  }
+ ],
+ "nearMiss": [
   {
    "title": "duzhenxun/pop-agent",
    "url": "https://github.com/duzhenxun/pop-agent",
@@ -24,21 +83,27 @@
    "source": "GitHub DSH 生態"
   },
   {
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "score": 64,
+   "source": "Hacker News"
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty",
+   "score": 63,
+   "source": "Simon Willison"
+  },
+  {
+   "title": "beautifulrem/tdl-next",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "score": 63,
+   "source": "GitHub 新專案"
+  },
+  {
    "title": "enwove/flyx",
    "url": "https://github.com/enwove/flyx",
    "score": 63,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "7wdn/7paws",
-   "url": "https://github.com/7wdn/7paws",
-   "score": 61,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "joeseesun/qiaomu-ui-learn-agy",
-   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
-   "score": 61,
    "source": "GitHub DSH 生態"
   }
  ],
@@ -59,64 +124,66 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 1,
+    "count": 2,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 17,
+    "count": 16,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 1,
+    "count": 5,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 5,
+    "count": 3,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 1,
+    "count": 2,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 2,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 5,
+    "count": 6,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 2,
     "error": null
    }
   ],
   "candidates": 60,
-  "prefilterPass": 47,
-  "scored": 47,
-  "picked": 0,
+  "prefilterPass": 54,
+  "scored": 54,
+  "picked": 4,
   "llm": {
-   "calls": 114,
-   "failures": 12,
+   "calls": 134,
+   "failures": 13,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 70,
-    "owob:glm-5.3-flash": 32
+    "owob:deepseek-v4.1-flash": 79,
+    "owob:glm-5.3-flash": 37,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4,
+    "avianjay:mrtoasterrr/claude-sonnet-5": 1
    },
-   "tokens": 117380
+   "tokens": 148038
   }
  }
 }
