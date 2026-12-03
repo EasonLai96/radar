@@ -1,204 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": {
-  "v": {
-   "label": "PASS",
-   "reason": "本地 AI 模型與 Unsloth 工具教學"
-  },
-  "at": "2026-11-23T03:52:29.237Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/22/select-styling": {
-  "v": {
-   "label": "PASS",
-   "reason": "用 Claude 建置 HTML select 樣式頁，涉前端 CSS 與開發工具"
-  },
-  "at": "2026-11-23T03:52:29.319Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/EL4CTEO/fast-anything": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源開發工具，用 coding agent 把熱點函式改寫成 Rust，支援 claude/codex，與 Agent 開發實質相關"
-  },
-  "at": "2026-11-23T03:52:30.025Z"
- },
- "prefilter:d2932bff:deepseek:https://www.oreilly.com/radar/what-happened-to-silicon-valley": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "僅產業文化評論，無AI或開發工具實質內容"
-  },
-  "at": "2026-11-23T03:52:34.218Z"
- },
- "prefilter:d2932bff:deepseek:https://smallsf.com": {
-  "v": {
-   "label": "PASS",
-   "reason": "互動城市模擬網頁，屬前端創作"
-  },
-  "at": "2026-11-23T03:52:36.771Z"
- },
- "prefilter:d2932bff:deepseek:https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "遊戲內容介紹，與開發無關"
-  },
-  "at": "2026-11-23T03:52:37.130Z"
- },
- "prefilter:d2932bff:deepseek:https://spelunkr.tv": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "仅标题与网址，无法判断是否与开发相关"
-  },
-  "at": "2026-11-23T03:52:37.429Z"
- },
- "prefilter:d2932bff:deepseek:https://openai.com/index/perplexity-and-intelligence": {
-  "v": {
-   "label": "PASS",
-   "reason": "OpenAI 官方文章，主題為 AI 模型與智慧，與讀者關注的 AI 模型相關"
-  },
-  "at": "2026-11-23T03:52:37.715Z"
- },
- "prefilter:d2932bff:deepseek:https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "汽車零件標準化，與AI或開發工具無關"
-  },
-  "at": "2026-11-23T03:52:41.632Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/INK-Q/agy-fast": {
-  "v": {
-   "label": "PASS",
-   "reason": "Antigravity 的 MCP 加速外掛，與 coding agent 開發直接相關"
-  },
-  "at": "2026-11-23T03:52:42.325Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/RMvdesi/obsidian-prism": {
-  "v": {
-   "label": "PASS",
-   "reason": "為 Antigravity  coding agent 開發的原生 UI 套件與開發工具"
-  },
-  "at": "2026-11-23T03:52:42.418Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/gulivan/worker755": {
-  "v": {
-   "label": "PASS",
-   "reason": "以 LLM 子代理為主題的遊戲，與 Agent 直接相關"
-  },
-  "at": "2026-11-23T03:52:43.219Z"
- },
- "prefilter:d2932bff:deepseek:https://osw-alliance.net/en": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "僅有標題與連結，無內容細節可判斷是否與開發工具相關"
-  },
-  "at": "2026-11-23T03:52:45.617Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/realdody/americas-recomp": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "README 空白、語言未知，僅有 repo 名稱難以判斷"
-  },
-  "at": "2026-11-23T03:52:47.934Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/ThreatDefence/agentic-attack-detections": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源AI agent攻擊偵測規則，屬Agent安全工具"
-  },
-  "at": "2026-11-23T03:52:49.124Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/w01fb0ss/PiBot": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源本地 AI agent 團隊，含 MCP、技能、電腦操作，與 Agent 開發高度相關"
-  },
-  "at": "2026-11-23T03:52:50.118Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/os6/nospeaker": {
-  "v": {
-   "label": "PASS",
-   "reason": "macOS 觸覺回饋開源專案，屬開發工具"
-  },
-  "at": "2026-11-23T03:52:50.329Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/ItsNotRexed/Hookshot": {
-  "v": {
-   "label": "PASS",
-   "reason": "开源游戏重编译，属游戏与图形开发"
-  },
-  "at": "2026-11-23T03:52:52.919Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/Nilespand/tableau-desktop-win": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "Tableau安裝指南，疑似SEO垃圾repo，非開發工具"
-  },
-  "at": "2026-11-23T03:52:56.225Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/fernandeslokesh10/figma-desktop-win": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "僅Figma介紹、無程式碼，疑SEO灌星樣板repo"
-  },
-  "at": "2026-11-23T03:52:57.032Z"
- },
- "scoreB:118d0780:glm:https://spelunkr.tv": {
-  "v": 58,
-  "at": "2026-11-23T03:53:01.733Z"
- },
- "scoreB:118d0780:glm:https://smallsf.com": {
-  "v": 54,
-  "at": "2026-11-23T03:53:02.384Z"
- },
- "scoreB:118d0780:glm:https://github.com/EL4CTEO/fast-anything": {
-  "v": 70,
-  "at": "2026-11-23T03:53:02.522Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Nov/22/select-styling": {
-  "v": 52,
-  "at": "2026-11-23T03:53:03.898Z"
- },
- "scoreB:118d0780:glm:https://osw-alliance.net/en": {
-  "v": 18,
-  "at": "2026-11-23T03:53:04.543Z"
- },
- "scoreB:118d0780:glm:https://openai.com/index/perplexity-and-intelligence": {
-  "v": 28,
-  "at": "2026-11-23T03:53:05.913Z"
- },
- "scoreB:118d0780:glm:https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": {
-  "v": 42,
-  "at": "2026-11-23T03:53:06.227Z"
- },
- "scoreB:118d0780:glm:https://github.com/gulivan/worker755": {
-  "v": 62,
-  "at": "2026-11-23T03:53:06.447Z"
- },
- "scoreB:118d0780:glm:https://github.com/realdody/americas-recomp": {
-  "v": 8,
-  "at": "2026-11-23T03:53:08.681Z"
- },
- "scoreB:118d0780:glm:https://github.com/RMvdesi/obsidian-prism": {
-  "v": 24,
-  "at": "2026-11-23T03:53:09.065Z"
- },
- "scoreB:118d0780:glm:https://github.com/INK-Q/agy-fast": {
-  "v": 50,
-  "at": "2026-11-23T03:53:10.878Z"
- },
- "scoreB:118d0780:glm:https://github.com/os6/nospeaker": {
-  "v": 60,
-  "at": "2026-11-23T03:53:10.979Z"
- },
- "scoreB:118d0780:glm:https://github.com/ItsNotRexed/Hookshot": {
-  "v": 58,
-  "at": "2026-11-23T03:53:12.041Z"
- },
- "scoreB:118d0780:glm:https://github.com/ThreatDefence/agentic-attack-detections": {
-  "v": 38,
-  "at": "2026-11-23T03:53:15.253Z"
- },
- "scoreB:118d0780:glm:https://github.com/w01fb0ss/PiBot": {
-  "v": 52,
-  "at": "2026-11-23T03:53:16.124Z"
- },
  "prefilter:d2932bff:deepseek:https://huggingface.co/blog/allenai/robotrack": {
   "v": {
    "label": "PASS",
@@ -3673,5 +3473,583 @@
    "why": "想用AI生成網頁但討厭千篇一律的漸層卡片風，可以拿這工具來把關。"
   },
   "at": "2026-12-02T18:23:04.456Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 議題時間軸功能，屬開發工具"
+  },
+  "at": "2026-12-03T22:11:51.812Z"
+ },
+ "prefilter:d2932bff:deepseek:https://nixos.org/blog/announcements/2026/nixos-2611": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源作業系統版本發布，與開發環境相關"
+  },
+  "at": "2026-12-03T22:11:53.899Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "量子加密政策新聞，與開發工具無實質關係"
+  },
+  "at": "2026-12-03T22:11:54.661Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/allenai/molmo3": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源視覺語言模型，與 AI 模型及開發相關"
+  },
+  "at": "2026-12-03T22:11:55.750Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/kasonye/browser-pilot": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 CDP 瀏覽器自動化 MCP 伺服器，供 AI coding agent 使用"
+  },
+  "at": "2026-12-03T22:11:57.108Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/ThreatDefence/agentic-attack-detections": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 AI agent 偵測規則專案，屬 agent 開發工具範疇"
+  },
+  "at": "2026-12-03T22:11:57.505Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/3/matthew-prince": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI公司後量子加密安全聯合聲明"
+  },
+  "at": "2026-12-03T22:11:57.601Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/2/datasette-charts": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 Datasette 圖表外掛，屬開發工具與視覺化"
+  },
+  "at": "2026-12-03T22:11:58.981Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/qvac/visionpsy2-blog": {
+  "v": {
+   "label": "PASS",
+   "reason": "On-device 1B 以下視覺語言模型，與 AI 模型相關"
+  },
+  "at": "2026-12-03T22:11:59.206Z"
+ },
+ "prefilter:d2932bff:deepseek:https://tailscale.com/blog/pqc-key-exchange": {
+  "v": {
+   "label": "PASS",
+   "reason": "Tailscale 開發工具功能更新"
+  },
+  "at": "2026-12-03T22:12:00.234Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
+  "v": {
+   "label": "PASS",
+   "reason": "討論 LLM 實驗能力，屬 AI 模型"
+  },
+  "at": "2026-12-03T22:12:01.187Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 新增 MCP 連接器，屬 coding agent 開發工具"
+  },
+  "at": "2026-12-03T22:12:01.692Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/intuit": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenAI 與 Intuit 的資安自動化 Agent 工作流案例"
+  },
+  "at": "2026-12-03T22:12:02.721Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/mxhm11cr/WSM": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源開發工具，Windows 跑 macOS 應用的虛擬化專案"
+  },
+  "at": "2026-12-03T22:12:03.418Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/how-we-measure-alignment": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenAI 說明對齊評估方法，屬 AI 模型安全與評測實質內容"
+  },
+  "at": "2026-12-03T22:12:03.746Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "虛擬卡廣告灌水repo，借MCP關鍵字行銷非實質開發"
+  },
+  "at": "2026-12-03T22:12:04.345Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openeurollm.eu/blog/prelude-announcement": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源歐洲 9B 語言模型發布，與 AI 模型相關"
+  },
+  "at": "2026-12-03T22:12:04.554Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/2/datasette": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源資料工具新版本與開發相關"
+  },
+  "at": "2026-12-03T22:12:05.370Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/wrong-nebula/forma": {
+  "v": {
+   "label": "PASS",
+   "reason": "純Rust 3D建模引擎含CLI與MCP server，供AI agent使用"
+  },
+  "at": "2026-12-03T22:12:05.720Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/pillsbury": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "企業法律AI客戶案例，與開發工具無關"
+  },
+  "at": "2026-12-03T22:12:06.667Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 支援 SHA-256 Git 儲存庫，屬開發工具平台更新"
+  },
+  "at": "2026-12-03T22:12:06.815Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub AI 用量 API 提供各模型 token 明細，與模型用量和價格相關"
+  },
+  "at": "2026-12-03T22:12:07.993Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.superlogical.com/updates/rex-available-to-everyone": {
+  "v": {
+   "label": "UNKNOWN",
+   "reason": "僅標題，無法判斷 Rex 是否為 AI 開發工具"
+  },
+  "at": "2026-12-03T22:12:08.161Z"
+ },
+ "prefilter:d2932bff:deepseek:https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源權重模型與閉源模型能力差距分析，與 AI 模型選用相關"
+  },
+  "at": "2026-12-03T22:12:09.020Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/pihedy/laravel-cobol": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源開發工具專案，與Web開發相關"
+  },
+  "at": "2026-12-03T22:12:09.502Z"
+ },
+ "prefilter:d2932bff:deepseek:https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "Adobe 授權政策商業新聞，與 AI 開發工具無關"
+  },
+  "at": "2026-12-03T22:12:10.257Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/MiniMax-AI/MiniMax-M4": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源權重多模態 MoE 模型發布，與 AI 模型實質相關"
+  },
+  "at": "2026-12-03T22:12:10.796Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/leave-a-nest": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "企業客戶案例，談硬體小裝置與Slack，非開發工具"
+  },
+  "at": "2026-12-03T22:12:11.124Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.grilled.media/feed-a-bee": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "蜜蜂保育與企業公關政治新聞，與開發無關"
+  },
+  "at": "2026-12-03T22:12:11.566Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/meka-im/google-trends-for-agent": {
+  "v": {
+   "label": "PASS",
+   "reason": "Google Trends 查詢 CLI／MCP 工具，供 AI agent 開發使用"
+  },
+  "at": "2026-12-03T22:12:11.966Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/bekov001/dsh-android": {
+  "v": {
+   "label": "PASS",
+   "reason": "DSH 的 Android 原生客戶端開源專案，與 coding agent 直接相關"
+  },
+  "at": "2026-12-03T22:12:12.841Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/antfu/img-auto-parallax": {
+  "v": {
+   "label": "PASS",
+   "reason": "WebGPU 深度估計網頁組件，與前端開發相關"
+  },
+  "at": "2026-12-03T22:12:12.934Z"
+ },
+ "prefilter:d2932bff:deepseek:https://harmful.cat-v.org/software": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "2007年軟體評論隨筆，無AI或開發工具實質內容"
+  },
+  "at": "2026-12-03T22:12:13.630Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/wespreadjam/openaeo": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 coding agent skill，可實際執行稽核"
+  },
+  "at": "2026-12-03T22:12:14.289Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/zellige-ai/basinkv": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 LLM 推論 KV-cache 卸載工具，與模型部署開發實質相關"
+  },
+  "at": "2026-12-03T22:12:14.628Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.cloudflare.com/project-quantum-leap": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "一般資安基礎設施新聞，與開發工具無直接關係"
+  },
+  "at": "2026-12-03T22:12:15.713Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/welcome-to-the-sunny-side/misa77/tree/main": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源壓縮函式庫，屬開發工具與開源專案"
+  },
+  "at": "2026-12-03T22:12:16.917Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/finiteloop/truss": {
+  "v": {
+   "label": "PASS",
+   "reason": "為 AI agent 設計的新程式語言，與 coding agent 開發工具實質相關"
+  },
+  "at": "2026-12-03T22:12:17.131Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.science.org/content/blog-post/stop-it-just-stop-it": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "癌症政策評論，與AI或開發工具無關"
+  },
+  "at": "2026-12-03T22:12:18.402Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Futureppo/fuck_baidunetdisk": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源下載加速工具，屬開源專案"
+  },
+  "at": "2026-12-03T22:12:18.980Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenAI 前沿推理模型企業使用趨勢，與 AI 模型相關"
+  },
+  "at": "2026-12-03T22:12:19.371Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/ReTerryDavis/ReVIctory": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源遊戲相容層，涉FSR/DLSS與Rust圖形技術"
+  },
+  "at": "2026-12-03T22:12:21.140Z"
+ },
+ "scoreA:118d0780:deepseek:https://nixos.org/blog/announcements/2026/nixos-2611": {
+  "v": 23,
+  "at": "2026-12-03T22:12:24.390Z"
+ },
+ "scoreB:118d0780:glm:https://nixos.org/blog/announcements/2026/nixos-2611": {
+  "v": 28,
+  "at": "2026-12-03T22:12:24.631Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/allenai/molmo3": {
+  "v": 52,
+  "at": "2026-12-03T22:12:24.707Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/3/matthew-prince": {
+  "v": 28,
+  "at": "2026-12-03T22:12:24.917Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
+  "v": 18,
+  "at": "2026-12-03T22:12:25.505Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/index/how-we-measure-alignment": {
+  "v": 18,
+  "at": "2026-12-03T22:12:26.166Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/3/matthew-prince": {
+  "v": 30,
+  "at": "2026-12-03T22:12:26.406Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/index/how-we-measure-alignment": {
+  "v": 18,
+  "at": "2026-12-03T22:12:26.774Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/wrong-nebula/forma": {
+  "v": 71,
+  "at": "2026-12-03T22:12:27.883Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/allenai/molmo3": {
+  "v": 42,
+  "at": "2026-12-03T22:12:27.910Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
+  "v": 20,
+  "at": "2026-12-03T22:12:28.328Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/kasonye/browser-pilot": {
+  "v": 61,
+  "at": "2026-12-03T22:12:29.943Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/ThreatDefence/agentic-attack-detections": {
+  "v": 34,
+  "at": "2026-12-03T22:12:30.076Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/wrong-nebula/forma": {
+  "v": 72,
+  "at": "2026-12-03T22:12:30.596Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/kasonye/browser-pilot": {
+  "v": 53,
+  "at": "2026-12-03T22:12:30.953Z"
+ },
+ "scoreA:118d0780:deepseek:https://tailscale.com/blog/pqc-key-exchange": {
+  "v": 28,
+  "at": "2026-12-03T22:12:30.989Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/2/datasette-charts": {
+  "v": 47,
+  "at": "2026-12-03T22:12:31.389Z"
+ },
+ "scoreB:118d0780:glm:https://tailscale.com/blog/pqc-key-exchange": {
+  "v": 27,
+  "at": "2026-12-03T22:12:32.708Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/qvac/visionpsy2-blog": {
+  "v": 32,
+  "at": "2026-12-03T22:12:32.757Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/business/customer-stories/intuit": {
+  "v": 13,
+  "at": "2026-12-03T22:12:32.873Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/2/datasette-charts": {
+  "v": 44,
+  "at": "2026-12-03T22:12:32.914Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/business/customer-stories/intuit": {
+  "v": 14,
+  "at": "2026-12-03T22:12:33.029Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
+  "v": 18,
+  "at": "2026-12-03T22:12:33.778Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/qvac/visionpsy2-blog": {
+  "v": 37,
+  "at": "2026-12-03T22:12:34.248Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
+  "v": 18,
+  "at": "2026-12-03T22:12:34.744Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
+  "v": 24,
+  "at": "2026-12-03T22:12:35.479Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/mxhm11cr/WSM": {
+  "v": 64,
+  "at": "2026-12-03T22:12:36.278Z"
+ },
+ "scoreB:118d0780:glm:https://openeurollm.eu/blog/prelude-announcement": {
+  "v": 48,
+  "at": "2026-12-03T22:12:36.688Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
+  "v": 24,
+  "at": "2026-12-03T22:12:37.402Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/2/datasette": {
+  "v": 33,
+  "at": "2026-12-03T22:12:37.455Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/mxhm11cr/WSM": {
+  "v": 48,
+  "at": "2026-12-03T22:12:38.083Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/2/datasette": {
+  "v": 32,
+  "at": "2026-12-03T22:12:38.089Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
+  "v": 39,
+  "at": "2026-12-03T22:12:38.641Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "v": 18,
+  "at": "2026-12-03T22:12:40.031Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.superlogical.com/updates/rex-available-to-everyone": {
+  "v": 38,
+  "at": "2026-12-03T22:12:40.781Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
+  "v": 20,
+  "at": "2026-12-03T22:12:41.027Z"
+ },
+ "scoreB:118d0780:glm:https://www.superlogical.com/updates/rex-available-to-everyone": {
+  "v": 32,
+  "at": "2026-12-03T22:12:41.316Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
+  "v": 21,
+  "at": "2026-12-03T22:12:42.771Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "v": 18,
+  "at": "2026-12-03T22:12:43.070Z"
+ },
+ "scoreA:118d0780:deepseek:https://openeurollm.eu/blog/prelude-announcement": {
+  "v": 40,
+  "at": "2026-12-03T22:12:43.580Z"
+ },
+ "scoreB:118d0780:glm:https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+  "v": 54,
+  "at": "2026-12-03T22:12:44.826Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
+  "v": 18,
+  "at": "2026-12-03T22:12:44.896Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/MiniMax-AI/MiniMax-M4": {
+  "v": 64,
+  "at": "2026-12-03T22:12:45.617Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/pihedy/laravel-cobol": {
+  "v": 45,
+  "at": "2026-12-03T22:12:45.682Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/MiniMax-AI/MiniMax-M4": {
+  "v": 65,
+  "at": "2026-12-03T22:12:46.074Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/bekov001/dsh-android": {
+  "v": 69,
+  "at": "2026-12-03T22:12:46.873Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/pihedy/laravel-cobol": {
+  "v": 28,
+  "at": "2026-12-03T22:12:47.026Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/meka-im/google-trends-for-agent": {
+  "v": 62,
+  "at": "2026-12-03T22:12:47.624Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/bekov001/dsh-android": {
+  "v": 70,
+  "at": "2026-12-03T22:12:47.629Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/antfu/img-auto-parallax": {
+  "v": 79,
+  "at": "2026-12-03T22:12:48.860Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/meka-im/google-trends-for-agent": {
+  "v": 62,
+  "at": "2026-12-03T22:12:49.068Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/antfu/img-auto-parallax": {
+  "v": 70,
+  "at": "2026-12-03T22:12:49.654Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/zellige-ai/basinkv": {
+  "v": 47,
+  "at": "2026-12-03T22:12:51.163Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/wespreadjam/openaeo": {
+  "v": 45,
+  "at": "2026-12-03T22:12:51.965Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/wespreadjam/openaeo": {
+  "v": 24,
+  "at": "2026-12-03T22:12:52.381Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/zellige-ai/basinkv": {
+  "v": 51,
+  "at": "2026-12-03T22:12:52.479Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/welcome-to-the-sunny-side/misa77/tree/main": {
+  "v": 32,
+  "at": "2026-12-03T22:12:53.416Z"
+ },
+ "scoreA:118d0780:deepseek:https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+  "v": 37,
+  "at": "2026-12-03T22:12:53.599Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Futureppo/fuck_baidunetdisk": {
+  "v": 58,
+  "at": "2026-12-03T22:12:54.124Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/welcome-to-the-sunny-side/misa77/tree/main": {
+  "v": 39,
+  "at": "2026-12-03T22:12:55.645Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/finiteloop/truss": {
+  "v": 37,
+  "at": "2026-12-03T22:12:55.852Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/ReTerryDavis/ReVIctory": {
+  "v": 30,
+  "at": "2026-12-03T22:12:56.358Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Futureppo/fuck_baidunetdisk": {
+  "v": 30,
+  "at": "2026-12-03T22:12:56.426Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/ReTerryDavis/ReVIctory": {
+  "v": 56,
+  "at": "2026-12-03T22:12:56.836Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/finiteloop/truss": {
+  "v": 34,
+  "at": "2026-12-03T22:12:58.938Z"
+ },
+ "write:2d964375:claude:https://github.com/antfu/img-auto-parallax": {
+  "v": {
+   "title": "antfu 做出照片景深視差元件",
+   "summary": "img-auto-parallax 是可直接取代 <img> 的 WebComponent，在裝置上估算景深，讓照片產生視差效果。",
+   "why": "幫作品集或小遊戲的圖片加 3D 動感，但需要 HTTPS。"
+  },
+  "at": "2026-12-03T22:13:06.853Z"
+ },
+ "write:2d964375:claude:https://github.com/bekov001/dsh-android": {
+  "v": {
+   "title": "DSH 出手機版客戶端，2.8MB 不吃 WebView",
+   "summary": "dsh-android 用 Kotlin + Compose 打造原生 DSH 客戶端，把電腦上的 DSH session 釘選成像訊息App的聊天清單，APK 只有 2.8 MB，可直接下載體驗 Demo。",
+   "why": "手機上也能管理你跑在電腦上的多個 AI 代理，不用開瀏覽器就能回覆問題。"
+  },
+  "at": "2026-12-03T22:13:16.193Z"
+ },
+ "write:2d964375:claude:https://github.com/wrong-nebula/forma": {
+  "v": {
+   "title": "forma：超輕量AI3D建模引擎",
+   "summary": "Forma是用純Rust寫成的3D多面體建模引擎，體積僅約1.7MB（WASM版0.8MB），取代headless Blender的bpy工作流程，提供CLI、WASM與MCP伺服器。",
+   "why": "想讓AI代理做3D建模又嫌Blender太肥，可直接換成這個輕量引擎。"
+  },
+  "at": "2026-12-03T22:13:25.606Z"
  }
 }

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-02T18:23:04.456Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-03T22:13:25.606Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,99 +11,85 @@
  },
  "items": [
   {
-   "title": "unprompted：讓 AI 寫網頁不再套路化",
-   "summary": "mocasus/unprompted 是給 AI coding agent 用的防套路設計引擎，內含40條規則、6種WCAG風格樣板，可輸出成Tailwind v4或shadcn主題。",
-   "why": "想用AI生成網頁但討厭千篇一律的漸層卡片風，可以拿這工具來把關。",
-   "url": "https://github.com/mocasus/unprompted",
-   "source": "GitHub Agent 技能",
-   "alsoFrom": [],
-   "stars": 522,
-   "score": 73,
-   "scores": [
-    65,
-    81
-   ],
-   "originalTitle": "mocasus/unprompted",
-   "related": []
-  },
-  {
-   "title": "Claude 技能蒸餾給開源模型",
-   "summary": "skill-distill 能把 Claude Code 或 Codex 的成功 session 整理成技能，讓開源模型照著重現任務；老師會反覆試跑修正，最後由你驗收。",
-   "why": "想改用開源模型做同樣的事時，可以參考它怎麼把做法寫成指引。",
-   "url": "https://github.com/sybil-solutions/skill-distill",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 1129,
-   "score": 72,
-   "scores": [
-    72,
-    72
-   ],
-   "originalTitle": "sybil-solutions/skill-distill",
-   "related": []
-  },
-  {
-   "title": "454 個 GLSL 程序式繪圖範例",
-   "summary": "454 個 GLSL ES 3.00 程序式圖形範例，從織布、毛皮到冰河地形，每個附 shader 原始碼與預覽圖，MIT 授權。",
-   "why": "想在 WebGL2 做布料、地形或水面效果，可直接讀 shader 學寫法。",
-   "url": "https://github.com/gokayfem/glsl-studies",
+   "title": "antfu 做出照片景深視差元件",
+   "summary": "img-auto-parallax 是可直接取代 <img> 的 WebComponent，在裝置上估算景深，讓照片產生視差效果。",
+   "why": "幫作品集或小遊戲的圖片加 3D 動感，但需要 HTTPS。",
+   "url": "https://github.com/antfu/img-auto-parallax",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 1108,
-   "score": 70,
+   "stars": 832,
+   "score": 74,
    "scores": [
-    71,
-    69
+    70,
+    79
    ],
-   "originalTitle": "gokayfem/glsl-studies",
+   "originalTitle": "antfu/img-auto-parallax",
    "related": []
   },
   {
-   "title": "AI 先畫設計稿再生可改 PPT",
-   "summary": "oil-slide 是 AI Agent 的 Skill，先畫整套設計稿，確認後再還原成可改字的網頁投影片與原生 PPTX。",
-   "why": "有 DSH 外掛，可以直接叫 AI 做報告 PPT 或 3:4 圖文。",
-   "url": "https://github.com/oil-oil/oil-slide",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 188,
-   "score": 68,
+   "title": "forma：超輕量AI3D建模引擎",
+   "summary": "Forma是用純Rust寫成的3D多面體建模引擎，體積僅約1.7MB（WASM版0.8MB），取代headless Blender的bpy工作流程，提供CLI、WASM與MCP伺服器。",
+   "why": "想讓AI代理做3D建模又嫌Blender太肥，可直接換成這個輕量引擎。",
+   "url": "https://github.com/wrong-nebula/forma",
+   "source": "GitHub 新專案",
+   "alsoFrom": [
+    "GitHub Agent 技能"
+   ],
+   "stars": 4755,
+   "score": 71,
    "scores": [
-    66,
+    72,
     71
    ],
-   "originalTitle": "oil-oil/oil-slide",
+   "originalTitle": "wrong-nebula/forma",
+   "related": []
+  },
+  {
+   "title": "DSH 出手機版客戶端，2.8MB 不吃 WebView",
+   "summary": "dsh-android 用 Kotlin + Compose 打造原生 DSH 客戶端，把電腦上的 DSH session 釘選成像訊息App的聊天清單，APK 只有 2.8 MB，可直接下載體驗 Demo。",
+   "why": "手機上也能管理你跑在電腦上的多個 AI 代理，不用開瀏覽器就能回覆問題。",
+   "url": "https://github.com/bekov001/dsh-android",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 186,
+   "score": 69,
+   "scores": [
+    70,
+    69
+   ],
+   "originalTitle": "bekov001/dsh-android",
    "related": []
   }
  ],
  "nearMiss": [
   {
-   "title": "duzhenxun/pop-agent",
-   "url": "https://github.com/duzhenxun/pop-agent",
-   "score": 65,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "score": 64,
    "source": "Hacker News"
-  },
-  {
-   "title": "ty 1.0",
-   "url": "https://simonwillison.net/2026/Dec/1/ty",
-   "score": 63,
-   "source": "Simon Willison"
-  },
-  {
-   "title": "beautifulrem/tdl-next",
-   "url": "https://github.com/beautifulrem/tdl-next",
-   "score": 63,
-   "source": "GitHub 新專案"
   },
   {
    "title": "enwove/flyx",
    "url": "https://github.com/enwove/flyx",
    "score": 63,
+   "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "meka-im/google-trends-for-agent",
+   "url": "https://github.com/meka-im/google-trends-for-agent",
+   "score": 62,
+   "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "7wdn/7paws",
+   "url": "https://github.com/7wdn/7paws",
+   "score": 61,
+   "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "joeseesun/qiaomu-ui-learn-agy",
+   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+   "score": 61,
    "source": "GitHub DSH 生態"
   }
  ],
@@ -124,43 +110,43 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 2,
+    "count": 5,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 16,
+    "count": 13,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 5,
+    "count": 3,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 2,
+    "count": 5,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 2,
+    "count": 0,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 6,
+    "count": 5,
     "error": null
    },
    {
@@ -171,19 +157,19 @@
    }
   ],
   "candidates": 60,
-  "prefilterPass": 54,
-  "scored": 54,
-  "picked": 4,
+  "prefilterPass": 49,
+  "scored": 49,
+  "picked": 3,
   "llm": {
-   "calls": 134,
-   "failures": 13,
+   "calls": 125,
+   "failures": 14,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 79,
-    "owob:glm-5.3-flash": 37,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4,
-    "avianjay:mrtoasterrr/claude-sonnet-5": 1
+    "owob:deepseek-v4.1-flash": 74,
+    "owob:glm-5.3-flash": 33,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 2,
+    "avianjay:mrtoasterrr/claude-sonnet-5": 2
    },
-   "tokens": 148038
+   "tokens": 133236
   }
  }
 }
