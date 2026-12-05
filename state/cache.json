@@ -4046,5 +4046,406 @@
    "why": "想了解 AI 代理有哪些資安風險，可以看它的七種陷阱設計。"
   },
   "at": "2026-12-04T11:37:24.735Z"
+ },
+ "prefilter:d2932bff:deepseek:https://echo.ls/dots-cwc": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI agent 自主發現行為，屬模型應用範疇"
+  },
+  "at": "2026-12-05T04:34:25.562Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/expanding-ai-access-california-government": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "加州政府採購與企業折扣消息，與開發實作無關"
+  },
+  "at": "2026-12-05T04:34:25.716Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型發布，與邊緣運算相關"
+  },
+  "at": "2026-12-05T04:34:26.768Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "GitHub 帳務信箱驗證，屬帳號管理非開發工具"
+  },
+  "at": "2026-12-05T04:34:26.797Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/4/talk-python": {
+  "v": {
+   "label": "PASS",
+   "reason": "Python 開發與 Datasette Agent 工具相關"
+  },
+  "at": "2026-12-05T04:34:27.306Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/okimesem1983/blender-ai-mcp-addon": {
+  "v": {
+   "label": "PASS",
+   "reason": "Blender AI 助理＋MCP 伺服器，屬 Agent 開發工具"
+  },
+  "at": "2026-12-05T04:34:27.317Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+  "v": {
+   "label": "PASS",
+   "reason": "Anthropic／OpenAI 預訓練曲線，屬 AI 模型主題"
+  },
+  "at": "2026-12-05T04:34:28.784Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/4/datasette-lite": {
+  "v": {
+   "label": "PASS",
+   "reason": "WebAssembly 在瀏覽器跑 Python 網頁應用，屬開發工具"
+  },
+  "at": "2026-12-05T04:34:28.785Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "v": {
+   "label": "PASS",
+   "reason": "Codex 編碼代理的企業實例，與開發工具相關"
+  },
+  "at": "2026-12-05T04:34:29.164Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 開發平台權杖政策變更"
+  },
+  "at": "2026-12-05T04:34:30.462Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "AI 顧問服務商業模式訪談，非開發工具或模型技術"
+  },
+  "at": "2026-12-05T04:34:31.727Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "Nvidia 財報延遲屬財經監管新聞，與開發無關"
+  },
+  "at": "2026-12-05T04:34:32.712Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/4/november": {
+  "v": {
+   "label": "PASS",
+   "reason": "內容涉及LLM、coding agent沙箱與模型發布，與開發實質相關"
+  },
+  "at": "2026-12-05T04:34:33.119Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot 用量 API 更新，與 AI 開發工具相關"
+  },
+  "at": "2026-12-05T04:34:33.270Z"
+ },
+ "prefilter:d2932bff:deepseek:https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+  "v": {
+   "label": "PASS",
+   "reason": "SSH/PGP 金鑰升級屬開發者工具與安全實務"
+  },
+  "at": "2026-12-05T04:34:34.761Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "一般密碼學科技新聞，與AI開發工具無關"
+  },
+  "at": "2026-12-05T04:34:34.897Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 於 VS Code 的開發工具更新"
+  },
+  "at": "2026-12-05T04:34:35.130Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 推出程式碼覆蓋率檢視功能，屬開發工具"
+  },
+  "at": "2026-12-05T04:34:35.416Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型評測排行榜改版，與模型比較相關"
+  },
+  "at": "2026-12-05T04:34:36.132Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "v": {
+   "label": "PASS",
+   "reason": "Anthropic 模型能力評估研究，與 AI 模型實質相關"
+  },
+  "at": "2026-12-05T04:34:36.448Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blesswrong.com": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "神學測驗網站，與 AI 或開發無關"
+  },
+  "at": "2026-12-05T04:34:37.724Z"
+ },
+ "prefilter:d2932bff:deepseek:https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
+  "v": {
+   "label": "PASS",
+   "reason": "討論 AI 輔助寫程式與 vibe coding 的開發實踐"
+  },
+  "at": "2026-12-05T04:34:37.978Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "Thunderbird 公司化組織消息，非開發工具或 AI"
+  },
+  "at": "2026-12-05T04:34:38.407Z"
+ },
+ "prefilter:d2932bff:deepseek:https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "地方稀有書損毀新聞，與AI或開發無關"
+  },
+  "at": "2026-12-05T04:34:38.477Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/sarvarbekabdupattoyev/dictator-win": {
+  "v": {
+   "label": "PASS",
+   "reason": "Windows 語音聽寫 AI agent，整合 Telegram 與 Whisper，屬 AI 工具"
+  },
+  "at": "2026-12-05T04:34:38.661Z"
+ },
+ "prefilter:d2932bff:deepseek:https://spectrum.ieee.org/anthropic-ipo-security": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude越獄安全議題，與AI模型相關"
+  },
+  "at": "2026-12-05T04:34:39.453Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/weavon/weavon": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源文件轉換工具內建MCP/LSP，屬開發工具"
+  },
+  "at": "2026-12-05T04:34:40.553Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Lilpez/LPZ-Framegen": {
+  "v": {
+   "label": "PASS",
+   "reason": "PS5 開源補幀專案，含神經網路與 GPU 渲染，屬開發／遊戲技術"
+  },
+  "at": "2026-12-05T04:34:42.246Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/seeARMS/keystone": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源本地AI影像監控專案，與AI模型及開發工具相關"
+  },
+  "at": "2026-12-05T04:34:43.067Z"
+ },
+ "prefilter:d2932bff:deepseek:https://an.dywa.ng/ecc.html": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型進行密碼分析的技術討論"
+  },
+  "at": "2026-12-05T04:34:43.285Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/biTQ-m/awesome-antigravity-plugins": {
+  "v": {
+   "label": "PASS",
+   "reason": "Antigravity 外掛／MCP／agent skills 彙整，與 coding agent 開發直接相關"
+  },
+  "at": "2026-12-05T04:34:43.777Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/4/talk-python": {
+  "v": 18,
+  "at": "2026-12-05T04:34:47.214Z"
+ },
+ "scoreA:118d0780:deepseek:https://echo.ls/dots-cwc": {
+  "v": 28,
+  "at": "2026-12-05T04:34:47.280Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/okimesem1983/blender-ai-mcp-addon": {
+  "v": 52,
+  "at": "2026-12-05T04:34:47.874Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/4/talk-python": {
+  "v": 30,
+  "at": "2026-12-05T04:34:48.727Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+  "v": 28,
+  "at": "2026-12-05T04:34:49.902Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+  "v": 25,
+  "at": "2026-12-05T04:34:49.926Z"
+ },
+ "scoreB:118d0780:glm:https://echo.ls/dots-cwc": {
+  "v": 32,
+  "at": "2026-12-05T04:34:50.029Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+  "v": 20,
+  "at": "2026-12-05T04:34:50.987Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/okimesem1983/blender-ai-mcp-addon": {
+  "v": 36,
+  "at": "2026-12-05T04:34:51.308Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+  "v": 25,
+  "at": "2026-12-05T04:34:51.410Z"
+ },
+ "scoreB:118d0780:glm:https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+  "v": 22,
+  "at": "2026-12-05T04:34:51.930Z"
+ },
+ "scoreA:118d0780:deepseek:https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+  "v": 36,
+  "at": "2026-12-05T04:34:52.050Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "v": 12,
+  "at": "2026-12-05T04:34:54.018Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/4/datasette-lite": {
+  "v": 42,
+  "at": "2026-12-05T04:34:54.182Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
+  "v": 38,
+  "at": "2026-12-05T04:34:54.977Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "v": 22,
+  "at": "2026-12-05T04:34:55.335Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
+  "v": 8,
+  "at": "2026-12-05T04:34:55.420Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/4/datasette-lite": {
+  "v": 39,
+  "at": "2026-12-05T04:34:56.175Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
+  "v": 2,
+  "at": "2026-12-05T04:34:56.419Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/4/november": {
+  "v": 12,
+  "at": "2026-12-05T04:34:56.924Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
+  "v": 28,
+  "at": "2026-12-05T04:34:57.575Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/4/november": {
+  "v": 12,
+  "at": "2026-12-05T04:34:58.767Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
+  "v": 22,
+  "at": "2026-12-05T04:34:59.107Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "v": 32,
+  "at": "2026-12-05T04:34:59.499Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases": {
+  "v": 22,
+  "at": "2026-12-05T04:34:59.524Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases": {
+  "v": 20,
+  "at": "2026-12-05T04:34:59.525Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
+  "v": 34,
+  "at": "2026-12-05T04:35:00.106Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
+  "v": 24,
+  "at": "2026-12-05T04:35:00.513Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
+  "v": 38,
+  "at": "2026-12-05T04:35:00.859Z"
+ },
+ "scoreB:118d0780:glm:https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "v": 36,
+  "at": "2026-12-05T04:35:01.886Z"
+ },
+ "scoreB:118d0780:glm:https://spectrum.ieee.org/anthropic-ipo-security": {
+  "v": 38,
+  "at": "2026-12-05T04:35:02.214Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/seeARMS/keystone": {
+  "v": 62,
+  "at": "2026-12-05T04:35:02.954Z"
+ },
+ "scoreA:118d0780:deepseek:https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
+  "v": 38,
+  "at": "2026-12-05T04:35:03.710Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/sarvarbekabdupattoyev/dictator-win": {
+  "v": 60,
+  "at": "2026-12-05T04:35:03.961Z"
+ },
+ "scoreA:118d0780:deepseek:https://spectrum.ieee.org/anthropic-ipo-security": {
+  "v": 27,
+  "at": "2026-12-05T04:35:05.153Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/sarvarbekabdupattoyev/dictator-win": {
+  "v": 56,
+  "at": "2026-12-05T04:35:05.279Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/weavon/weavon": {
+  "v": 57,
+  "at": "2026-12-05T04:35:05.691Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/weavon/weavon": {
+  "v": 71,
+  "at": "2026-12-05T04:35:06.065Z"
+ },
+ "scoreB:118d0780:glm:https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
+  "v": 46,
+  "at": "2026-12-05T04:35:06.267Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/biTQ-m/awesome-antigravity-plugins": {
+  "v": 58,
+  "at": "2026-12-05T04:35:08.685Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/seeARMS/keystone": {
+  "v": 42,
+  "at": "2026-12-05T04:35:09.521Z"
+ },
+ "scoreB:118d0780:glm:https://an.dywa.ng/ecc.html": {
+  "v": 43,
+  "at": "2026-12-05T04:35:09.571Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Lilpez/LPZ-Framegen": {
+  "v": 43,
+  "at": "2026-12-05T04:35:10.726Z"
+ },
+ "scoreA:118d0780:deepseek:https://an.dywa.ng/ecc.html": {
+  "v": 42,
+  "at": "2026-12-05T04:35:10.792Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Lilpez/LPZ-Framegen": {
+  "v": 38,
+  "at": "2026-12-05T04:35:12.653Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/biTQ-m/awesome-antigravity-plugins": {
+  "v": 31,
+  "at": "2026-12-05T04:35:13.008Z"
  }
 }

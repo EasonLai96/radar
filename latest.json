@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T11:37:24.735Z",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T04:35:13.009Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,61 +9,7 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "Qwen4-35B-A3B 模型上線",
-   "summary": "Qwen4-35B-A3B 上架 Hugging Face，在 Hacker News 獲 751 分、169 則留言。",
-   "why": "想幫 Discord 機器人找新模型，可先看模型頁，再對照 Artificial Analysis 的頁面。",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "comments": "https://news.ycombinator.com/item?id=50755448",
-   "source": "Hacker News",
-   "alsoFrom": [
-    "Hugging Face Blog"
-   ],
-   "stars": null,
-   "score": 70,
-   "scores": [
-    70,
-    70
-   ],
-   "originalTitle": "Qwen4-35B-A3B",
-   "related": [
-    "https://huggingface.co/blog/qwen4"
-   ]
-  },
-  {
-   "title": "pixlpin 設計庫被免費鏡像",
-   "summary": "ui-catalogue 完整鏡像付費站 pixlpin.com 的設計目錄並免費公開，含 5,627 個設計與 192 個 app。",
-   "why": "可以找 UI 靈感，但版權歸原創作者，別直接複製到自己的作品。",
-   "url": "https://github.com/Danil0v3s/ui-catalogue",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 609,
-   "score": 70,
-   "scores": [
-    66,
-    74
-   ],
-   "originalTitle": "Danil0v3s/ui-catalogue",
-   "related": []
-  },
-  {
-   "title": "ArtexPot：蜜罐反攻AI代理",
-   "summary": "ArtexPot 是七個蜜罐，讓 AI 滲透代理 ARTEX 一攻擊就在自己的容器執行對方程式碼。前六個 36 次中 33 次得手，第七個 8 次全中。",
-   "why": "想了解 AI 代理有哪些資安風險，可以看它的七種陷阱設計。",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 694,
-   "score": 67,
-   "scores": [
-    66,
-    68
-   ],
-   "originalTitle": "NebuSec/ArtexPot",
-   "related": []
-  }
- ],
+ "items": [],
  "nearMiss": [
   {
    "title": "duzhenxun/pop-agent",
@@ -78,6 +24,12 @@
    "source": "GitHub 新專案"
   },
   {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "score": 64,
+   "source": "Hacker News"
+  },
+  {
    "title": "enwove/flyx",
    "url": "https://github.com/enwove/flyx",
    "score": 63,
@@ -87,12 +39,6 @@
    "title": "meka-im/google-trends-for-agent",
    "url": "https://github.com/meka-im/google-trends-for-agent",
    "score": 62,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "7wdn/7paws",
-   "url": "https://github.com/7wdn/7paws",
-   "score": 61,
    "source": "GitHub DSH 生態"
   }
  ],
@@ -113,19 +59,19 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 4,
+    "count": 5,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 17,
+    "count": 18,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 2,
+    "count": 4,
     "error": null
    },
    {
@@ -137,7 +83,7 @@
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
@@ -149,29 +95,28 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 7,
+    "count": 9,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 5,
     "error": null
    }
   ],
   "candidates": 60,
-  "prefilterPass": 53,
-  "scored": 53,
-  "picked": 3,
+  "prefilterPass": 51,
+  "scored": 51,
+  "picked": 0,
   "llm": {
-   "calls": 93,
+   "calls": 89,
    "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 53,
-    "owob:glm-5.3-flash": 24,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4
+    "owob:deepseek-v4.1-flash": 54,
+    "owob:glm-5.3-flash": 23
    },
-   "tokens": 104194
+   "tokens": 85430
   }
  }
 }
