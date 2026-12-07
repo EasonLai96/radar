@@ -1,342 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://github.com/lsernau/grh-lean": {
-  "v": {
-   "label": "PASS",
-   "reason": "Lean 形式化驗證開源專案，與開發工具相關"
-  },
-  "at": "2026-11-26T05:15:31.355Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/25/datasette-charts": {
-  "v": {
-   "label": "PASS",
-   "reason": "Datasette 圖表外掛更新，含 Agent 建圖與視覺化開發工具"
-  },
-  "at": "2026-11-26T05:15:34.858Z"
- },
- "prefilter:d2932bff:deepseek:https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-  "v": {
-   "label": "PASS",
-   "reason": "Hugging Face 部落格討論 AI agent 界線，與 Agent 議題實質相關"
-  },
-  "at": "2026-11-26T05:15:38.334Z"
- },
- "prefilter:d2932bff:deepseek:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
-  "v": {
-   "label": "PASS",
-   "reason": "Copilot 程式碼審查計費變更"
-  },
-  "at": "2026-11-26T05:15:42.215Z"
- },
- "prefilter:d2932bff:deepseek:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-  "v": {
-   "label": "PASS",
-   "reason": "NVIDIA 模型开放数据、微调与推理优化"
-  },
-  "at": "2026-11-26T05:15:42.253Z"
- },
- "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": {
-  "v": {
-   "label": "PASS",
-   "reason": "AI 模型數學證明能力進展，屬 AI 模型消息"
-  },
-  "at": "2026-11-26T05:15:43.058Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/25/scott-aaronson": {
-  "v": {
-   "label": "PASS",
-   "reason": "談 LLM 與數學發現，屬 AI 模型議題"
-  },
-  "at": "2026-11-26T05:15:43.319Z"
- },
- "prefilter:d2932bff:deepseek:https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": {
-  "v": {
-   "label": "PASS",
-   "reason": "OpenAI講者談AI量產軟體與遊戲開發"
-  },
-  "at": "2026-11-26T05:15:43.476Z"
- },
- "prefilter:d2932bff:deepseek:https://scottaaronson.blog/?p=10379": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "理論計算機科學演算法新聞，與AI或開發工具無實質關聯"
-  },
-  "at": "2026-11-26T05:15:48.684Z"
- },
- "prefilter:d2932bff:deepseek:https://1password.com/blog/update-on-nov-2026-security-incident": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "密碼管理器安全事件，屬一般科技新聞，與開發工具無實質關聯"
-  },
-  "at": "2026-11-26T05:15:53.927Z"
- },
- "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50649864": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "Hacker News 站務排序機制，與 AI 或開發工具無關"
-  },
-  "at": "2026-11-26T05:15:55.096Z"
- },
- "prefilter:d2932bff:deepseek:https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "一般趣味新聞，與開發或AI無關"
-  },
-  "at": "2026-11-26T05:15:57.028Z"
- },
- "prefilter:d2932bff:deepseek:https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": {
-  "v": {
-   "label": "PASS",
-   "reason": "涉及 Photoshop AI 功能與影像工具爭議"
-  },
-  "at": "2026-11-26T05:16:01.979Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/xoxorwr/pw-loudness-eq": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源音訊專案，屬開發工具與技術實作"
-  },
-  "at": "2026-11-26T05:16:02.619Z"
- },
- "prefilter:d2932bff:deepseek:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
-  "v": {
-   "label": "PASS",
-   "reason": "模型推論優化與GPU實作相關"
-  },
-  "at": "2026-11-26T05:16:07.146Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/crhywun/g1-acq": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "訂閱折扣改寫腳本，與AI開發無關"
-  },
-  "at": "2026-11-26T05:16:12.430Z"
- },
- "prefilter:d2932bff:deepseek:https://www.openwall.com/lists/oss-security/2026/11/25/9": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "Ubuntu 修補時效屬一般科技新聞，與開發工具無實質關聯"
-  },
-  "at": "2026-11-26T05:16:12.532Z"
- },
- "prefilter:d2932bff:deepseek:https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-  "v": {
-   "label": "PASS",
-   "reason": "Hugging Face 上的 AI 語音 Agent 技術文"
-  },
-  "at": "2026-11-26T05:16:13.060Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/google-research/google-research/tree/master/cogentic_research_papers": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "數論密碼學研究論文，與開發工具無實質關係"
-  },
-  "at": "2026-11-26T05:16:19.677Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/Belobug/VIctory-Belobug-AMD": {
-  "v": {
-   "label": "PASS",
-   "reason": "开源游戏兼容层专案，涉Rust与GPU渲染优化"
-  },
-  "at": "2026-11-26T05:16:25.476Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/avatarmanz/VIctory-7900XTX": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源遊戲相容層專案，Rust 效能調校，屬遊戲開發技術"
-  },
-  "at": "2026-11-26T05:16:27.094Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/qianyiai/kurocat": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源 Tauri+MCP 桌面 AI 編程伴侶，與 coding agent 開發工具相關"
-  },
-  "at": "2026-11-26T05:16:31.012Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Nov/25/scott-aaronson": {
-  "v": 18,
-  "at": "2026-11-26T05:16:35.858Z"
- },
- "scoreB:118d0780:glm:https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": {
-  "v": 30,
-  "at": "2026-11-26T05:16:36.122Z"
- },
- "scoreB:118d0780:glm:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-  "v": 22,
-  "at": "2026-11-26T05:16:36.390Z"
- },
- "scoreB:118d0780:glm:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
-  "v": 18,
-  "at": "2026-11-26T05:16:38.842Z"
- },
- "scoreB:118d0780:glm:https://github.com/xcl-dev/xcl": {
-  "v": 59,
-  "at": "2026-11-26T05:16:42.146Z"
- },
- "scoreB:118d0780:glm:https://github.com/lsernau/grh-lean": {
-  "v": 40,
-  "at": "2026-11-26T05:16:49.930Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Nov/25/scott-aaronson": {
-  "v": 18,
-  "at": "2026-11-26T05:16:55.035Z"
- },
- "scoreA:118d0780:deepseek:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-  "v": 33,
-  "at": "2026-11-26T05:16:55.205Z"
- },
- "scoreA:118d0780:deepseek:https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": {
-  "v": 25,
-  "at": "2026-11-26T05:16:55.221Z"
- },
- "scoreA:118d0780:deepseek:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
-  "v": 15,
-  "at": "2026-11-26T05:16:55.286Z"
- },
- "scoreB:118d0780:glm:https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-  "v": 15,
-  "at": "2026-11-26T05:16:58.244Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Nov/25/datasette-charts": {
-  "v": 42,
-  "at": "2026-11-26T05:16:58.436Z"
- },
- "scoreB:118d0780:glm:https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": {
-  "v": 27,
-  "at": "2026-11-26T05:17:00.867Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/lsernau/grh-lean": {
-  "v": 35,
-  "at": "2026-11-26T05:17:03.589Z"
- },
- "scoreB:118d0780:glm:https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": {
-  "v": 42,
-  "at": "2026-11-26T05:17:07.729Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Nov/25/datasette-charts": {
-  "v": 40,
-  "at": "2026-11-26T05:17:13.448Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/ThreatDefence/agentic-attack-detections": {
-  "v": 22,
-  "at": "2026-11-26T05:17:14.781Z"
- },
- "scoreB:118d0780:glm:https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-  "v": 21,
-  "at": "2026-11-26T05:17:16.285Z"
- },
- "scoreB:118d0780:glm:https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": {
-  "v": 64,
-  "at": "2026-11-26T05:17:20.612Z"
- },
- "scoreA:118d0780:deepseek:https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-  "v": 25,
-  "at": "2026-11-26T05:17:20.695Z"
- },
- "scoreA:118d0780:deepseek:https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": {
-  "v": 30,
-  "at": "2026-11-26T05:17:23.556Z"
- },
- "scoreA:118d0780:deepseek:https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": {
-  "v": 37,
-  "at": "2026-11-26T05:17:25.147Z"
- },
- "scoreB:118d0780:glm:https://github.com/fxceless/victory-fork": {
-  "v": 41,
-  "at": "2026-11-26T05:17:25.749Z"
- },
- "scoreB:118d0780:glm:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
-  "v": 31,
-  "at": "2026-11-26T05:17:27.405Z"
- },
- "scoreA:118d0780:deepseek:https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-  "v": 18,
-  "at": "2026-11-26T05:17:27.919Z"
- },
- "scoreB:118d0780:glm:https://github.com/xoxorwr/pw-loudness-eq": {
-  "v": 47,
-  "at": "2026-11-26T05:17:28.913Z"
- },
- "scoreB:118d0780:glm:https://github.com/huaxialucaicaizi/ai-from-zero": {
-  "v": 21,
-  "at": "2026-11-26T05:17:29.651Z"
- },
- "scoreB:118d0780:glm:https://github.com/Belobug/VIctory-Belobug-AMD": {
-  "v": 42,
-  "at": "2026-11-26T05:17:32.385Z"
- },
- "scoreB:118d0780:glm:https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop": {
-  "v": 47,
-  "at": "2026-11-26T05:17:35.809Z"
- },
- "scoreB:118d0780:glm:https://github.com/avatarmanz/VIctory-7900XTX": {
-  "v": 38,
-  "at": "2026-11-26T05:17:42.064Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/Belobug/VIctory-Belobug-AMD": {
-  "v": 33,
-  "at": "2026-11-26T05:17:42.106Z"
- },
- "scoreA:118d0780:deepseek:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
-  "v": 25,
-  "at": "2026-11-26T05:17:44.222Z"
- },
- "scoreB:118d0780:glm:https://github.com/qianyiai/kurocat": {
-  "v": 76,
-  "at": "2026-11-26T05:17:47.890Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/LIUFelix2004/dsh-workbuddy": {
-  "v": 72,
-  "at": "2026-11-26T05:17:48.075Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/xoxorwr/pw-loudness-eq": {
-  "v": 30,
-  "at": "2026-11-26T05:17:49.112Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/avatarmanz/VIctory-7900XTX": {
-  "v": 33,
-  "at": "2026-11-26T05:17:49.565Z"
- },
- "scoreB:118d0780:glm:https://github.com/deterministic-machines/deslop-please": {
-  "v": 61,
-  "at": "2026-11-26T05:17:51.732Z"
- },
- "scoreB:118d0780:glm:https://github.com/kai415-debug/ffmpeg-video-audio-converter": {
-  "v": 42,
-  "at": "2026-11-26T05:17:52.812Z"
- },
- "scoreB:118d0780:glm:https://github.com/sous-labs/songe": {
-  "v": 60,
-  "at": "2026-11-26T05:17:52.915Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/qianyiai/kurocat": {
-  "v": 57,
-  "at": "2026-11-26T05:18:07.216Z"
- },
- "write:2d964375:claude:https://github.com/LIUFelix2004/dsh-workbuddy": {
-  "v": {
-   "title": "WorkBuddy接進DSH外掛",
-   "summary": "dsh-workbuddy 是 DSH 外掛，把多個 WorkBuddy 帳號合成一家提供商，請求依序輪流轉發，並分別顯示各帳號的積分餘額。",
-   "why": "想在 DSH 試多種模型可參考；但它含繞過網關檢查的做法，使用前先看服務條款。"
-  },
-  "at": "2026-11-26T05:18:16.807Z"
- },
- "write:2d964375:claude:https://github.com/qianyiai/kurocat": {
-  "v": {
-   "title": "開源桌面小黑貓 kurocat 支援 Claude Code 連動",
-   "summary": "kurocat 是 Tauri v2 打造的開源 3D/2D 桌面打字貓，v5.1.2 新增與 Claude Code、Codex 等 AI 編程工具即時連動，支援 Win/Mac/Linux/Android。",
-   "why": "寫程式時掛一隻會跟 Claude Code 互動的桌寵，順便熟悉 Tauri 跨平台開發。"
-  },
-  "at": "2026-11-26T05:18:23.143Z"
- },
- "write:2d964375:claude:https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": {
-  "v": {
-   "title": "Gemini 4 Neon 跑分超越 Astra、Fable",
-   "summary": "Google的Gemini 4 Neon在LiveBench上打敗Astra和Fable，還把Theo的TS Rust測試跑分時間砍了48.6%。",
-   "why": "效能大躍進，之後用AI寫程式debug速度可能更快。"
-  },
-  "at": "2026-11-26T05:18:25.124Z"
- },
  "prefilter:d2932bff:deepseek:https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": {
   "v": {
    "label": "PASS",
@@ -4515,5 +4177,423 @@
    "why": "做網頁小遊戲時，可請 agent 幫你檢查排版、無障礙與動畫卡頓。"
   },
   "at": "2026-12-06T04:08:42.804Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/6/datasette-apps": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開源工具，HTML+JS 開發應用"
+  },
+  "at": "2026-12-07T04:23:32.452Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/aisys": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 工程系統思維，與模型開發實務相關"
+  },
+  "at": "2026-12-07T04:23:32.517Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI論文預覽含Agent與推論技術"
+  },
+  "at": "2026-12-07T04:23:33.095Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.math.ias.edu/~bhatt/resolutions/index.html": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "純數學形式證明，與AI模型或開發工具無關"
+  },
+  "at": "2026-12-07T04:23:33.911Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/larpcity/larp": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 D3D12/HLSL 相容層專案，屬遊戲圖形開發工具"
+  },
+  "at": "2026-12-07T04:23:34.042Z"
+ },
+ "prefilter:d2932bff:deepseek:https://twitter.com/game00dev/status/2129709935953076495": {
+  "v": {
+   "label": "PASS",
+   "reason": "涉及 Claude 消耗 token 與開發者成本，與 coding agent 實質相關"
+  },
+  "at": "2026-12-07T04:23:35.111Z"
+ },
+ "prefilter:d2932bff:deepseek:https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+  "v": {
+   "label": "PASS",
+   "reason": "涉及AI模型指令與企業提示詞"
+  },
+  "at": "2026-12-07T04:23:35.226Z"
+ },
+ "prefilter:d2932bff:deepseek:https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "政治與商業醜聞，與開發無關"
+  },
+  "at": "2026-12-07T04:23:35.706Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.dogatekin.com/blog/zurich-cryptogram": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "解謎文章，與AI或開發工具無關"
+  },
+  "at": "2026-12-07T04:23:37.184Z"
+ },
+ "prefilter:d2932bff:deepseek:https://ecdlp.live": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "橢圓曲線密碼學挑戰，與AI及開發工具無直接關係"
+  },
+  "at": "2026-12-07T04:23:37.288Z"
+ },
+ "prefilter:d2932bff:deepseek:https://hy.tencent.ai/research/hymath?langVersion=en": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源模型作研究助理，與AI模型實質相關"
+  },
+  "at": "2026-12-07T04:23:37.350Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+  "v": {
+   "label": "PASS",
+   "reason": "涉及AI模型用於密碼學的政策限制，關乎模型可用性"
+  },
+  "at": "2026-12-07T04:23:37.862Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/xikhar/pixelcore": {
+  "v": {
+   "label": "PASS",
+   "reason": "Agent Skill 製作像素遊戲與動畫，含 WebGL2 引擎與工具"
+  },
+  "at": "2026-12-07T04:23:39.006Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/jasontitus/dsv41-loop-eval": {
+  "v": {
+   "label": "PASS",
+   "reason": "DeepSeek-V4.1评测工具包，与AI模型开发相关"
+  },
+  "at": "2026-12-07T04:23:39.171Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/HKUDS/Game-Anything": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 AI Agent 互動遊戲學習專案，涉及遊戲開發與前端"
+  },
+  "at": "2026-12-07T04:23:39.758Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/google-deepmind/formal-papers": {
+  "v": {
+   "label": "PASS",
+   "reason": "DeepMind 開源 AI 生成 Lean 形式化專案，屬 AI 與開源"
+  },
+  "at": "2026-12-07T04:23:40.016Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.everstrike.io/mt-gox-repayment-timeline": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "交易所破產償付新聞，與開發無關"
+  },
+  "at": "2026-12-07T04:23:40.205Z"
+ },
+ "prefilter:d2932bff:deepseek:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+  "v": {
+   "label": "PASS",
+   "reason": "探討 LLM 介面設計反模式，與 AI 開發工具及前端相關。"
+  },
+  "at": "2026-12-07T04:23:41.848Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/huladabang/luci-theme-maofan": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 LuCI 網頁主題，屬前端開發專案"
+  },
+  "at": "2026-12-07T04:23:42.351Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/atomsprout/vphone-windows": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 iOS 模擬器專案，屬開發工具與開源專案"
+  },
+  "at": "2026-12-07T04:23:42.441Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/MassLab-SII/Harness2": {
+  "v": {
+   "label": "PASS",
+   "reason": "GUI agent 跨 harness 評測框架與開源程式碼，與 agent 開發相關"
+  },
+  "at": "2026-12-07T04:23:42.504Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/vercel-labs/tui": {
+  "v": {
+   "label": "PASS",
+   "reason": "TypeScript 終端機 TUI 開發工具，與開發實質相關"
+  },
+  "at": "2026-12-07T04:23:44.015Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/datawhalechina/how-agentic": {
+  "v": {
+   "label": "PASS",
+   "reason": "开源的智能体设计教程，涵盖MCP、记忆、多智能体等开发内容"
+  },
+  "at": "2026-12-07T04:23:44.405Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/l0K1ngg/how-to-train-your-gpt-zh": {
+  "v": {
+   "label": "PASS",
+   "reason": "從零手寫 GPT 中文教程，含訓練與微調實作"
+  },
+  "at": "2026-12-07T04:23:44.735Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/202650311-netizen/deepseek-chat-client": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "疑似灌星惡意repo，PowerShell遠端抓腳本"
+  },
+  "at": "2026-12-07T04:23:44.935Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Kenzamn/lily": {
+  "v": {
+   "label": "UNKNOWN",
+   "reason": "README 空白、無描述，無法判斷用途"
+  },
+  "at": "2026-12-07T04:23:44.956Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/viante-ai/free-face-recognition": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源人臉辨識 SDK，含 HTTP API 與 Python demo，屬 AI 影像工具"
+  },
+  "at": "2026-12-07T04:23:45.779Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Spaceswalker/SmallWhale": {
+  "v": {
+   "label": "PASS",
+   "reason": "QQ AI 陪伴機器人，含長期記憶與 LLM agent 插件，與機器人開發相關"
+  },
+  "at": "2026-12-07T04:23:45.827Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/BilibiliSponsorBlock/plugin": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源瀏覽器插件，TypeScript開發，與前端工具相關"
+  },
+  "at": "2026-12-07T04:23:47.326Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/MiniMax-AI/MFlashKV": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源加速器與 NVMe I/O 工具庫，屬開發工具與開源專案"
+  },
+  "at": "2026-12-07T04:23:47.661Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": {
+  "v": 36,
+  "at": "2026-12-07T04:23:51.028Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/larpcity/larp": {
+  "v": 33,
+  "at": "2026-12-07T04:23:51.822Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/aisys": {
+  "v": 18,
+  "at": "2026-12-07T04:23:52.304Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": {
+  "v": 18,
+  "at": "2026-12-07T04:23:52.575Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/larpcity/larp": {
+  "v": 54,
+  "at": "2026-12-07T04:23:52.607Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/6/datasette-apps": {
+  "v": 50,
+  "at": "2026-12-07T04:23:53.216Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/6/datasette-apps": {
+  "v": 44,
+  "at": "2026-12-07T04:23:53.251Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/aisys": {
+  "v": 25,
+  "at": "2026-12-07T04:23:54.545Z"
+ },
+ "scoreA:118d0780:deepseek:https://twitter.com/game00dev/status/2129709935953076495": {
+  "v": 32,
+  "at": "2026-12-07T04:23:54.724Z"
+ },
+ "scoreB:118d0780:glm:https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+  "v": 32,
+  "at": "2026-12-07T04:23:55.419Z"
+ },
+ "scoreB:118d0780:glm:https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+  "v": 28,
+  "at": "2026-12-07T04:23:55.781Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+  "v": 26,
+  "at": "2026-12-07T04:23:56.001Z"
+ },
+ "scoreB:118d0780:glm:https://twitter.com/game00dev/status/2129709935953076495": {
+  "v": 30,
+  "at": "2026-12-07T04:23:56.842Z"
+ },
+ "scoreA:118d0780:deepseek:https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+  "v": 28,
+  "at": "2026-12-07T04:23:57.248Z"
+ },
+ "scoreA:118d0780:deepseek:https://hy.tencent.ai/research/hymath?langVersion=en": {
+  "v": 38,
+  "at": "2026-12-07T04:23:57.956Z"
+ },
+ "scoreB:118d0780:glm:https://hy.tencent.ai/research/hymath?langVersion=en": {
+  "v": 37,
+  "at": "2026-12-07T04:23:58.193Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/jasontitus/dsv41-loop-eval": {
+  "v": 30,
+  "at": "2026-12-07T04:23:59.224Z"
+ },
+ "scoreB:118d0780:glm:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+  "v": 62,
+  "at": "2026-12-07T04:24:00.393Z"
+ },
+ "scoreA:118d0780:deepseek:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+  "v": 46,
+  "at": "2026-12-07T04:24:00.563Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/HKUDS/Game-Anything": {
+  "v": 51,
+  "at": "2026-12-07T04:24:00.569Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/xikhar/pixelcore": {
+  "v": 70,
+  "at": "2026-12-07T04:24:00.691Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/google-deepmind/formal-papers": {
+  "v": 14,
+  "at": "2026-12-07T04:24:01.141Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/HKUDS/Game-Anything": {
+  "v": 64,
+  "at": "2026-12-07T04:24:01.197Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/xikhar/pixelcore": {
+  "v": 82,
+  "at": "2026-12-07T04:24:01.628Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/google-deepmind/formal-papers": {
+  "v": 32,
+  "at": "2026-12-07T04:24:01.794Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/jasontitus/dsv41-loop-eval": {
+  "v": 34,
+  "at": "2026-12-07T04:24:02.298Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Spaceswalker/SmallWhale": {
+  "v": 45,
+  "at": "2026-12-07T04:24:04.942Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/atomsprout/vphone-windows": {
+  "v": 55,
+  "at": "2026-12-07T04:24:04.969Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/atomsprout/vphone-windows": {
+  "v": 50,
+  "at": "2026-12-07T04:24:05.618Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Spaceswalker/SmallWhale": {
+  "v": 54,
+  "at": "2026-12-07T04:24:05.798Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/MassLab-SII/Harness2": {
+  "v": 38,
+  "at": "2026-12-07T04:24:06.013Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/vercel-labs/tui": {
+  "v": 62,
+  "at": "2026-12-07T04:24:06.034Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/MassLab-SII/Harness2": {
+  "v": 47,
+  "at": "2026-12-07T04:24:06.404Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/huladabang/luci-theme-maofan": {
+  "v": 32,
+  "at": "2026-12-07T04:24:06.913Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/vercel-labs/tui": {
+  "v": 65,
+  "at": "2026-12-07T04:24:07.872Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/huladabang/luci-theme-maofan": {
+  "v": 45,
+  "at": "2026-12-07T04:24:08.532Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Kenzamn/lily": {
+  "v": 18,
+  "at": "2026-12-07T04:24:08.767Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/l0K1ngg/how-to-train-your-gpt-zh": {
+  "v": 60,
+  "at": "2026-12-07T04:24:09.198Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Kenzamn/lily": {
+  "v": 16,
+  "at": "2026-12-07T04:24:09.555Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/datawhalechina/how-agentic": {
+  "v": 60,
+  "at": "2026-12-07T04:24:10.077Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/l0K1ngg/how-to-train-your-gpt-zh": {
+  "v": 77,
+  "at": "2026-12-07T04:24:11.115Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/viante-ai/free-face-recognition": {
+  "v": 29,
+  "at": "2026-12-07T04:24:11.425Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/BilibiliSponsorBlock/plugin": {
+  "v": 63,
+  "at": "2026-12-07T04:24:11.824Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/datawhalechina/how-agentic": {
+  "v": 70,
+  "at": "2026-12-07T04:24:12.090Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/MiniMax-AI/MFlashKV": {
+  "v": 8,
+  "at": "2026-12-07T04:24:12.476Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/MiniMax-AI/MFlashKV": {
+  "v": 32,
+  "at": "2026-12-07T04:24:12.752Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/viante-ai/free-face-recognition": {
+  "v": 41,
+  "at": "2026-12-07T04:24:13.458Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/BilibiliSponsorBlock/plugin": {
+  "v": 58,
+  "at": "2026-12-07T04:24:13.699Z"
+ },
+ "write:2d964375:claude:https://github.com/xikhar/pixelcore": {
+  "v": {
+   "title": "pixelcore：像素美術技能包",
+   "summary": "xikhar/pixelcore 是給 AI agent 用的 Skill，內附零相依的 WebGL2 引擎，可做像素風遊戲、動畫與 6 秒無縫循環，目前 981 顆星。",
+   "why": "裝進 Claude Code 後，用一句話請 AI 生成像素風遊戲或動畫素材。"
+  },
+  "at": "2026-12-07T04:24:22.272Z"
+ },
+ "write:2d964375:claude:https://github.com/l0K1ngg/how-to-train-your-gpt-zh": {
+  "v": {
+   "title": "從零手寫 GPT 的中文教程上線",
+   "summary": "how-to-train-your-gpt-zh 是 GPT 教程的中文改編版，12 章從分詞寫到推理，還新增用中文訓練的章節。",
+   "why": "每行程式都有中文註解，想搞懂注意力與 LoRA 可以照著寫一遍。"
+  },
+  "at": "2026-12-07T04:24:24.469Z"
  }
 }

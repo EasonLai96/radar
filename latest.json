@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T04:08:42.804Z",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T04:24:24.469Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,35 +11,35 @@
  },
  "items": [
   {
-   "title": "ibelick 開源 UI 技能包",
-   "summary": "ibelick/skills 是 MIT 授權的技能包，收錄 14 個 agent 技能，含修無障礙、metadata 與動畫卡頓。",
-   "why": "做網頁小遊戲時，可請 agent 幫你檢查排版、無障礙與動畫卡頓。",
-   "url": "https://github.com/ibelick/skills",
+   "title": "pixelcore：像素美術技能包",
+   "summary": "xikhar/pixelcore 是給 AI agent 用的 Skill，內附零相依的 WebGL2 引擎，可做像素風遊戲、動畫與 6 秒無縫循環，目前 981 顆星。",
+   "why": "裝進 Claude Code 後，用一句話請 AI 生成像素風遊戲或動畫素材。",
+   "url": "https://github.com/xikhar/pixelcore",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 507,
-   "score": 70,
+   "stars": 981,
+   "score": 76,
    "scores": [
-    63,
-    78
+    70,
+    82
    ],
-   "originalTitle": "ibelick/skills",
+   "originalTitle": "xikhar/pixelcore",
    "related": []
   },
   {
-   "title": "GameAnything：用對話把素材做成遊戲 mod",
-   "summary": "AetherLabsAI 的開源專案 GameAnything，讓 Claude Code 等 coding agent 把照片、影片、小說或電影，做成你已擁有遊戲的 mod，過程在瀏覽器裡聊天完成。",
-   "why": "可參考它「挑卡片、看試玩影片、再提修改」的流程，把小說或回憶做成 Minecraft 世界。",
-   "url": "https://github.com/AetherLabsAI/GameAnything",
-   "source": "GitHub DSH 生態",
+   "title": "從零手寫 GPT 的中文教程上線",
+   "summary": "how-to-train-your-gpt-zh 是 GPT 教程的中文改編版，12 章從分詞寫到推理，還新增用中文訓練的章節。",
+   "why": "每行程式都有中文註解，想搞懂注意力與 LoRA 可以照著寫一遍。",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 126,
-   "score": 67,
+   "stars": 496,
+   "score": 68,
    "scores": [
-    63,
-    71
+    60,
+    77
    ],
-   "originalTitle": "AetherLabsAI/GameAnything",
+   "originalTitle": "l0K1ngg/how-to-train-your-gpt-zh",
    "related": []
   }
  ],
@@ -51,10 +51,10 @@
    "source": "GitHub Agent 技能"
   },
   {
-   "title": "duzhenxun/pop-agent",
-   "url": "https://github.com/duzhenxun/pop-agent",
+   "title": "datawhalechina/how-agentic",
+   "url": "https://github.com/datawhalechina/how-agentic",
    "score": 65,
-   "source": "GitHub DSH 生態"
+   "source": "GitHub 新專案"
   },
   {
    "title": "MiniMax-AI/MiniMax-M4",
@@ -63,10 +63,10 @@
    "source": "GitHub 新專案"
   },
   {
-   "title": "enwove/flyx",
-   "url": "https://github.com/enwove/flyx",
+   "title": "vercel-labs/tui",
+   "url": "https://github.com/vercel-labs/tui",
    "score": 63,
-   "source": "GitHub DSH 生態"
+   "source": "GitHub 新專案"
   },
   {
    "title": "meka-im/google-trends-for-agent",
@@ -92,7 +92,7 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 6,
+    "count": 5,
     "error": null
    },
    {
@@ -104,7 +104,7 @@
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 6,
+    "count": 3,
     "error": null
    },
    {
@@ -116,7 +116,7 @@
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
@@ -128,29 +128,29 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 3,
+    "count": 0,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 1,
+    "count": 2,
     "error": null
    }
   ],
-  "candidates": 59,
-  "prefilterPass": 51,
-  "scored": 51,
+  "candidates": 55,
+  "prefilterPass": 48,
+  "scored": 48,
   "picked": 2,
   "llm": {
-   "calls": 84,
+   "calls": 93,
    "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 48,
-    "owob:glm-5.3-flash": 21,
+    "owob:deepseek-v4.1-flash": 54,
+    "owob:glm-5.3-flash": 24,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
    },
-   "tokens": 93478
+   "tokens": 112991
   }
  }
 }
