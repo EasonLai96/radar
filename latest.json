@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T04:24:24.469Z",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T08:25:10.962Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,35 +11,38 @@
  },
  "items": [
   {
-   "title": "pixelcore：像素美術技能包",
-   "summary": "xikhar/pixelcore 是給 AI agent 用的 Skill，內附零相依的 WebGL2 引擎，可做像素風遊戲、動畫與 6 秒無縫循環，目前 981 顆星。",
-   "why": "裝進 Claude Code 後，用一句話請 AI 生成像素風遊戲或動畫素材。",
-   "url": "https://github.com/xikhar/pixelcore",
-   "source": "GitHub 新專案",
+   "title": "LLM 生成介面的常見破綻清單",
+   "summary": "Taylor Finley 整理 LLM 做 UI 的常見破綻，如全大寫小標、多餘的「本機處理」文案，清單可貼給 agent 跑檢查。",
+   "why": "網頁小遊戲或工具做完後，貼給 AI 跑一次，找出自己漏掉的 AI 味。",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+   "comments": null,
+   "source": "Simon Willison",
    "alsoFrom": [],
-   "stars": 981,
-   "score": 76,
+   "stars": null,
+   "score": 71,
    "scores": [
-    70,
-    82
+    null,
+    76
    ],
-   "originalTitle": "xikhar/pixelcore",
+   "originalTitle": "LLM UI Smells & How to Avoid Them",
    "related": []
   },
   {
-   "title": "從零手寫 GPT 的中文教程上線",
-   "summary": "how-to-train-your-gpt-zh 是 GPT 教程的中文改編版，12 章從分詞寫到推理，還新增用中文訓練的章節。",
-   "why": "每行程式都有中文註解，想搞懂注意力與 LoRA 可以照著寫一遍。",
-   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "title": "Sculta：給AI用的3D建模引擎",
+   "summary": "Sculta 是純 Rust 的無頭 3D 建模引擎，附 CLI、WASM 與 MCP server，原生檔約 1.7 MB。",
+   "why": "想讓 AI 幫你生成 3D 模型，或在網頁裡跑建模，可以參考它的做法。",
+   "url": "https://github.com/wrong-nebula/sculta",
    "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 496,
-   "score": 68,
-   "scores": [
-    60,
-    77
+   "alsoFrom": [
+    "GitHub Agent 技能"
    ],
-   "originalTitle": "l0K1ngg/how-to-train-your-gpt-zh",
+   "stars": 13216,
+   "score": 67,
+   "scores": [
+    null,
+    72
+   ],
+   "originalTitle": "wrong-nebula/sculta",
    "related": []
   }
  ],
@@ -63,16 +66,16 @@
    "source": "GitHub 新專案"
   },
   {
-   "title": "vercel-labs/tui",
-   "url": "https://github.com/vercel-labs/tui",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm",
    "score": 63,
-   "source": "GitHub 新專案"
+   "source": "Simon Willison"
   },
   {
-   "title": "meka-im/google-trends-for-agent",
-   "url": "https://github.com/meka-im/google-trends-for-agent",
-   "score": 62,
-   "source": "GitHub DSH 生態"
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+   "score": 63,
+   "source": "Simon Willison"
   }
  ],
  "stats": {
@@ -98,19 +101,19 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 11,
+    "count": 14,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
@@ -138,19 +141,19 @@
     "error": null
    }
   ],
-  "candidates": 55,
-  "prefilterPass": 48,
-  "scored": 48,
+  "candidates": 60,
+  "prefilterPass": 38,
+  "scored": 38,
   "picked": 2,
   "llm": {
-   "calls": 93,
-   "failures": 12,
+   "calls": 46,
+   "failures": 14,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 54,
-    "owob:glm-5.3-flash": 24,
+    "owob:deepseek-v4.1-flash": 18,
+    "owob:glm-5.3-flash": 11,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
    },
-   "tokens": 112991
+   "tokens": 33246
   }
  }
 }
