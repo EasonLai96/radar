@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T08:25:10.962Z",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T07:48:26.780Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,38 +11,36 @@
  },
  "items": [
   {
-   "title": "LLM 生成介面的常見破綻清單",
-   "summary": "Taylor Finley 整理 LLM 做 UI 的常見破綻，如全大寫小標、多餘的「本機處理」文案，清單可貼給 agent 跑檢查。",
-   "why": "網頁小遊戲或工具做完後，貼給 AI 跑一次，找出自己漏掉的 AI 味。",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-   "comments": null,
-   "source": "Simon Willison",
+   "title": "Nano Banana 3 發布",
+   "summary": "Google 在官方部落格的 Gemini 模型分類發表 Nano Banana 3 一文，在 Hacker News 拿下 1004 分、490 則留言。",
+   "why": "做 AI 繪圖的人可先讀官方文章，確認新版有沒有你用得上的功能。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+   "comments": "https://news.ycombinator.com/item?id=50810966",
+   "source": "Hacker News",
    "alsoFrom": [],
    "stars": null,
-   "score": 71,
+   "score": 73,
    "scores": [
-    null,
-    76
+    65,
+    82
    ],
-   "originalTitle": "LLM UI Smells & How to Avoid Them",
+   "originalTitle": "Nano Banana 3",
    "related": []
   },
   {
-   "title": "Sculta：給AI用的3D建模引擎",
-   "summary": "Sculta 是純 Rust 的無頭 3D 建模引擎，附 CLI、WASM 與 MCP server，原生檔約 1.7 MB。",
-   "why": "想讓 AI 幫你生成 3D 模型，或在網頁裡跑建模，可以參考它的做法。",
-   "url": "https://github.com/wrong-nebula/sculta",
+   "title": "Rust 版 Blender MCP",
+   "summary": "rust-blender-mcp 是用 Rust 寫的 Blender MCP，提供 21 個工具，讓 AI 做建模、材質、算圖與匯出，支援 Windows、Linux、macOS。",
+   "why": "可以讓 Claude 直接操作 Blender 做 3D 模型，給網頁小遊戲當素材。",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "source": "GitHub 新專案",
-   "alsoFrom": [
-    "GitHub Agent 技能"
-   ],
-   "stars": 13216,
-   "score": 67,
+   "alsoFrom": [],
+   "stars": 1058,
+   "score": 68,
    "scores": [
-    null,
-    72
+    66,
+    70
    ],
-   "originalTitle": "wrong-nebula/sculta",
+   "originalTitle": "EL4CTEO/rust-blender-mcp",
    "related": []
   }
  ],
@@ -66,16 +64,16 @@
    "source": "GitHub 新專案"
   },
   {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "url": "https://simonwillison.net/2026/Dec/7/llm",
-   "score": 63,
-   "source": "Simon Willison"
+   "title": "sahenjp/mekiki",
+   "url": "https://github.com/sahenjp/mekiki",
+   "score": 62,
+   "source": "GitHub Agent 技能"
   },
   {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-   "score": 63,
-   "source": "Simon Willison"
+   "title": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "score": 61,
+   "source": "GitHub 新專案"
   }
  ],
  "stats": {
@@ -95,19 +93,19 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 5,
+    "count": 3,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 14,
+    "count": 15,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 4,
+    "count": 6,
     "error": null
    },
    {
@@ -119,41 +117,41 @@
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 0,
+    "count": 3,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 2,
+    "count": 3,
     "error": null
    }
   ],
   "candidates": 60,
-  "prefilterPass": 38,
-  "scored": 38,
+  "prefilterPass": 55,
+  "scored": 55,
   "picked": 2,
   "llm": {
-   "calls": 46,
-   "failures": 14,
+   "calls": 133,
+   "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 18,
-    "owob:glm-5.3-flash": 11,
+    "owob:deepseek-v4.1-flash": 80,
+    "owob:glm-5.3-flash": 38,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
    },
-   "tokens": 33246
+   "tokens": 148301
   }
  }
 }
