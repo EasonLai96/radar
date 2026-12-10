@@ -1,285 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://bannedfromgoogle.com": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "僅有標題與連結，無內容可判斷是否與開發相關"
-  },
-  "at": "2026-11-30T04:23:07.854Z"
- },
- "prefilter:d2932bff:deepseek:https://radar.cloudflare.com/post-quantum": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "後量子加密普及屬一般資安新聞，與開發工具無直接關係"
-  },
-  "at": "2026-11-30T04:23:09.995Z"
- },
- "prefilter:d2932bff:deepseek:https://twitter.com/AndrewCurran_/status/2127127873802911864": {
-  "v": {
-   "label": "PASS",
-   "reason": "Anthropic 以 AI 進行密碼分析的模型能力消息"
-  },
-  "at": "2026-11-30T04:23:11.195Z"
- },
- "prefilter:d2932bff:deepseek:https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "天文科學新聞，與開發工具或模型無實質關係"
-  },
-  "at": "2026-11-30T04:23:12.553Z"
- },
- "prefilter:d2932bff:deepseek:https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "郵箱商業文，與開發工具無關"
-  },
-  "at": "2026-11-30T04:23:15.201Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/29/sqlite-utils": {
-  "v": {
-   "label": "PASS",
-   "reason": "sqlite-utils 開源工具修補版，與開發工具相關"
-  },
-  "at": "2026-11-30T04:23:17.765Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/enwove/flyx": {
-  "v": {
-   "label": "PASS",
-   "reason": "本地 LLM 推理引擎，支援 GGUF 與 coding agent 相容 API"
-  },
-  "at": "2026-11-30T04:23:20.583Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/29/lennys-podcast": {
-  "v": {
-   "label": "PASS",
-   "reason": "談 coding agent 對軟體工程的影響，與開發者高度相關"
-  },
-  "at": "2026-11-30T04:23:21.193Z"
- },
- "prefilter:d2932bff:deepseek:https://ailately.com/articles/chip-smuggling-route-to-china": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "Nvidia 晶片走私調查屬一般科技新聞，與開發無關"
-  },
-  "at": "2026-11-30T04:23:21.886Z"
- },
- "prefilter:d2932bff:deepseek:https://idw-online.de/en/news881452": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "家戶灰塵微塑膠研究，與開發無關"
-  },
-  "at": "2026-11-30T04:23:24.362Z"
- },
- "prefilter:d2932bff:deepseek:https://dynomight.net/thanks-6": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "僅有標題與 HN 連結，無內文可判斷是否與開發相關"
-  },
-  "at": "2026-11-30T04:23:25.853Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/wynneceles/ai-boot-animations": {
-  "v": {
-   "label": "PASS",
-   "reason": "為 DSH／Claude 等 AI 桌面工具加開機動畫的開源小工具"
-  },
-  "at": "2026-11-30T04:23:28.541Z"
- },
- "prefilter:d2932bff:deepseek:https://www.expressvpn.com/research/2billion-credentials-exposed": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "資安外洩新聞，與開發工具或AI無實質關係"
-  },
-  "at": "2026-11-30T04:23:30.322Z"
- },
- "prefilter:d2932bff:deepseek:https://arxiv.org/abs/2611.27425": {
-  "v": {
-   "label": "PASS",
-   "reason": "VLM 後門攻擊，屬 AI 模型安全研究"
-  },
-  "at": "2026-11-30T04:23:31.847Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/sol1560/Captae": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源下載工具內建MCP伺服器與AI整合，屬開發工具"
-  },
-  "at": "2026-11-30T04:23:34.786Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/abedegno/borland-reborn": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源編譯器重建專案，屬開發工具與開源專案"
-  },
-  "at": "2026-11-30T04:23:37.548Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/7wdn/7paws": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源桌面寵物，內建 MCP 與 AI 定制，屬開發工具與 AI 應用"
-  },
-  "at": "2026-11-30T04:23:39.018Z"
- },
- "prefilter:d2932bff:deepseek:https://bencane.com/posts/2026-11-25-failover-often": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "基礎設施容錯維運文，與AI及開發工具無關"
-  },
-  "at": "2026-11-30T04:23:39.247Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/Red2076-arch/waifu2x-image-upscaler-windows": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源 AI 影像放大去噪工具，屬 AI 繪圖影像範疇"
-  },
-  "at": "2026-11-30T04:23:39.559Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/Ash793318/windows-hardware-monitor": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "硬體監控工具，與 AI／開發工具無實質關聯"
-  },
-  "at": "2026-11-30T04:23:40.082Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/leaf7684/windows-modern-media-player": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "消費型媒體播放器，與開發無關"
-  },
-  "at": "2026-11-30T04:23:44.928Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/DoubleGhosty/cool_fox": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "假冒 GTA VI 相容層，疑似灌星並附未簽章執行檔"
-  },
-  "at": "2026-11-30T04:23:56.818Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/beautifulrem/tdl-next": {
-  "v": {
-   "label": "PASS",
-   "reason": "Rust 寫的 Telegram CLI/TUI 下載上傳工具，與機器人及開發工具相關"
-  },
-  "at": "2026-11-30T04:23:57.120Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Nov/29/sqlite-utils": {
-  "v": 22,
-  "at": "2026-11-30T04:24:00.379Z"
- },
- "scoreB:118d0780:glm:https://dynomight.net/thanks-6": {
-  "v": 25,
-  "at": "2026-11-30T04:24:01.271Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Nov/29/lennys-podcast": {
-  "v": 38,
-  "at": "2026-11-30T04:24:01.469Z"
- },
- "scoreB:118d0780:glm:https://bannedfromgoogle.com": {
-  "v": 40,
-  "at": "2026-11-30T04:24:02.040Z"
- },
- "scoreB:118d0780:glm:https://twitter.com/AndrewCurran_/status/2127127873802911864": {
-  "v": 12,
-  "at": "2026-11-30T04:24:05.389Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Nov/29/lennys-podcast": {
-  "v": 33,
-  "at": "2026-11-30T04:24:08.828Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Nov/29/sqlite-utils": {
-  "v": 27,
-  "at": "2026-11-30T04:24:09.769Z"
- },
- "scoreA:118d0780:deepseek:https://dynomight.net/thanks-6": {
-  "v": 8,
-  "at": "2026-11-30T04:24:11.469Z"
- },
- "scoreA:118d0780:deepseek:https://bannedfromgoogle.com": {
-  "v": 12,
-  "at": "2026-11-30T04:24:12.039Z"
- },
- "scoreB:118d0780:glm:https://github.com/enwove/flyx": {
-  "v": 49,
-  "at": "2026-11-30T04:24:13.773Z"
- },
- "scoreA:118d0780:deepseek:https://twitter.com/AndrewCurran_/status/2127127873802911864": {
-  "v": 25,
-  "at": "2026-11-30T04:24:13.896Z"
- },
- "scoreB:118d0780:glm:https://github.com/7wdn/7paws": {
-  "v": 71,
-  "at": "2026-11-30T04:24:14.627Z"
- },
- "scoreB:118d0780:glm:https://arxiv.org/abs/2611.27425": {
-  "v": 43,
-  "at": "2026-11-30T04:24:15.455Z"
- },
- "scoreB:118d0780:glm:https://github.com/wynneceles/ai-boot-animations": {
-  "v": 69,
-  "at": "2026-11-30T04:24:15.694Z"
- },
- "scoreB:118d0780:glm:https://github.com/abedegno/borland-reborn": {
-  "v": 31,
-  "at": "2026-11-30T04:24:18.817Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/enwove/flyx": {
-  "v": 78,
-  "at": "2026-11-30T04:24:21.593Z"
- },
- "scoreB:118d0780:glm:https://github.com/sol1560/Captae": {
-  "v": 82,
-  "at": "2026-11-30T04:24:25.416Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/7wdn/7paws": {
-  "v": 52,
-  "at": "2026-11-30T04:24:28.893Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/abedegno/borland-reborn": {
-  "v": 27,
-  "at": "2026-11-30T04:24:29.805Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/wynneceles/ai-boot-animations": {
-  "v": 65,
-  "at": "2026-11-30T04:24:30.413Z"
- },
- "scoreA:118d0780:deepseek:https://arxiv.org/abs/2611.27425": {
-  "v": 30,
-  "at": "2026-11-30T04:24:30.427Z"
- },
- "scoreB:118d0780:glm:https://github.com/beautifulrem/tdl-next": {
-  "v": 72,
-  "at": "2026-11-30T04:24:32.157Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/sol1560/Captae": {
-  "v": 58,
-  "at": "2026-11-30T04:24:34.140Z"
- },
- "scoreB:118d0780:glm:https://github.com/Red2076-arch/waifu2x-image-upscaler-windows": {
-  "v": 64,
-  "at": "2026-11-30T04:24:35.387Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/beautifulrem/tdl-next": {
-  "v": 54,
-  "at": "2026-11-30T04:24:42.059Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/Red2076-arch/waifu2x-image-upscaler-windows": {
-  "v": 58,
-  "at": "2026-11-30T04:24:43.854Z"
- },
- "write:2d964375:claude:https://github.com/wynneceles/ai-boot-animations": {
-  "v": {
-   "title": "AI 桌面應用開機動畫工具",
-   "summary": "這個 repo 替 Claude、ChatGPT 等 AI 桌面應用加開屏動畫，不修改應用本體、可一鍵卸載，支援 Mac 和 Windows。",
-   "why": "想做桌面特效或開場動畫的人，可以看這個 C# 專案的做法。"
-  },
-  "at": "2026-11-30T04:24:54.625Z"
- },
- "write:2d964375:claude:https://github.com/sol1560/Captae": {
-  "v": {
-   "title": "Captae：本機媒體下載管理工具",
-   "summary": "Captae 是跨平台開源媒體下載庫，可下載 YouTube、B站、X 等影片並轉檔、轉字幕，附 MCP 供 AI 助手操作。",
-   "why": "想自動下載素材或做AI字幕工具，可參考MCP整合方式。"
-  },
-  "at": "2026-11-30T04:25:12.786Z"
- },
  "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Nov/30/week-progress": {
   "v": {
    "label": "PASS",
@@ -4412,5 +4131,451 @@
    "why": "可以讓 Claude 直接操作 Blender 做 3D 模型，給網頁小遊戲當素材。"
   },
   "at": "2026-12-09T07:48:26.780Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/qvac/transcribepsy2": {
+  "v": {
+   "label": "PASS",
+   "reason": "Hugging Face 語音辨識模型發布，屬 AI 模型範疇"
+  },
+  "at": "2026-12-10T11:23:06.673Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/10/claude-model-4": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude 模型行為與 AI 對齊討論"
+  },
+  "at": "2026-12-10T11:23:06.822Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 新增 Office 檔案編輯，屬開發工具更新"
+  },
+  "at": "2026-12-10T11:23:07.037Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.cloudflare.com/1111-withdrawal-from-belgium": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "DNS 撤出屬監管科技新聞，與開發無實質關係"
+  },
+  "at": "2026-12-10T11:23:07.056Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI產品與模型動態"
+  },
+  "at": "2026-12-10T11:23:07.510Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/10/donate": {
+  "v": {
+   "label": "PASS",
+   "reason": "Python 基金会募款，与开源生态相关"
+  },
+  "at": "2026-12-10T11:23:08.810Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "v": {
+   "label": "PASS",
+   "reason": "小型語言模型開發實作相關"
+  },
+  "at": "2026-12-10T11:23:09.247Z"
+ },
+ "prefilter:d2932bff:deepseek:https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+  "v": {
+   "label": "PASS",
+   "reason": "前沿AI監管法案，影響模型可用性"
+  },
+  "at": "2026-12-10T11:23:09.450Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/mazda-openai-automotive-design-astra": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "汽車設計業界新聞，與開發工具無關"
+  },
+  "at": "2026-12-10T11:23:09.618Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/violence-interventions-in-chatgpt": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型安全政策與使用限制，與模型可用性相關"
+  },
+  "at": "2026-12-10T11:23:10.014Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot程式碼審查新功能"
+  },
+  "at": "2026-12-10T11:23:10.339Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 影像生成模型更新，與繪圖工具相關"
+  },
+  "at": "2026-12-10T11:23:11.030Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "v": {
+   "label": "PASS",
+   "reason": "IBM CUGA 代理框架，與 Agent 開發相關"
+  },
+  "at": "2026-12-10T11:23:11.233Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.fortiguard.com/psirt/FG-IR-26-290": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "企業設備漏洞新聞，與開發工具無關"
+  },
+  "at": "2026-12-10T11:23:11.313Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/9/running-local-llms": {
+  "v": {
+   "label": "PASS",
+   "reason": "本地 LLM 插件與開發工具，直接相關"
+  },
+  "at": "2026-12-10T11:23:11.503Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
+  "v": {
+   "label": "PASS",
+   "reason": "打包 llama-server 的本機模型執行外掛，與開發工具相關"
+  },
+  "at": "2026-12-10T11:23:12.536Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/tiann/iDroid": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源虛擬化專案，屬開發與技術範疇"
+  },
+  "at": "2026-12-10T11:23:12.723Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "屬 AI 能耗的一般科技新聞，與開發工具無實質關聯"
+  },
+  "at": "2026-12-10T11:23:12.756Z"
+ },
+ "prefilter:d2932bff:deepseek:https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "企業郵件閘道漏洞，與開發工具無關"
+  },
+  "at": "2026-12-10T11:23:13.283Z"
+ },
+ "prefilter:d2932bff:deepseek:https://olo-desktop.com": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 Linux 桌面專案，屬開發者開源軟體範疇"
+  },
+  "at": "2026-12-10T11:23:13.831Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/9/datasette-llama-server": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 外掛管理 llama.cpp 本地模型與 API，屬開發工具"
+  },
+  "at": "2026-12-10T11:23:14.027Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/QwinkleTee/fastsh": {
+  "v": {
+   "label": "PASS",
+   "reason": "Rust 開發的 Windows 指令執行器與 MCP server，加速 AI coding agent，與開發工具實質相關"
+  },
+  "at": "2026-12-10T11:23:14.554Z"
+ },
+ "prefilter:d2932bff:deepseek:https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "空氣清淨機與學童缺席率研究，屬公共衛生，與開發無關"
+  },
+  "at": "2026-12-10T11:23:14.779Z"
+ },
+ "prefilter:d2932bff:deepseek:https://zed.dev/blog/gpui-own-repository": {
+  "v": {
+   "label": "PASS",
+   "reason": "GPUI 是 Zed 的開源 Rust UI 框架，屬開發工具"
+  },
+  "at": "2026-12-10T11:23:15.115Z"
+ },
+ "prefilter:d2932bff:deepseek:https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce": {
+  "v": {
+   "label": "PASS",
+   "reason": "微軟開發框架RCE漏洞，與開發工具安全相關"
+  },
+  "at": "2026-12-10T11:23:15.188Z"
+ },
+ "prefilter:d2932bff:deepseek:https://twitter.com/i/trending/2130681329087906197": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "AI 公司訴訟八卦，與開發無關"
+  },
+  "at": "2026-12-10T11:23:16.177Z"
+ },
+ "prefilter:d2932bff:deepseek:https://weightspacelabs.ai/theta": {
+  "v": {
+   "label": "PASS",
+   "reason": "神經網路權重基礎模型，屬 AI 模型研究"
+  },
+  "at": "2026-12-10T11:23:16.221Z"
+ },
+ "prefilter:d2932bff:deepseek:https://soghoian.net/blog/internet-needs-new-locks": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "密碼學政策新聞，與開發工具無直接關聯"
+  },
+  "at": "2026-12-10T11:23:16.615Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/51bodila/quant-trading-math": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 Python 量化數學函式庫，含測試與可匯入程式碼，屬開發工具"
+  },
+  "at": "2026-12-10T11:23:17.349Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/liebridunin1973/meshmuse": {
+  "v": {
+   "label": "PASS",
+   "reason": "Blender 的 AI 助理與 MCP 橋接工具，屬 AI 開發工具"
+  },
+  "at": "2026-12-10T11:23:17.886Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Misakago/langcore-live2d-studio": {
+  "v": {
+   "label": "PASS",
+   "reason": "WebGL2 前端動畫與 AI 繪圖切層工具，與開發相關"
+  },
+  "at": "2026-12-10T11:23:18.154Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI智慧爆炸時程預測，與模型發展相關"
+  },
+  "at": "2026-12-10T11:23:18.645Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Aditya1404Sal/wasmdroid": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源專案，WebAssembly 在瀏覽器跑 Android，與前端及開發工具相關"
+  },
+  "at": "2026-12-10T11:23:18.924Z"
+ },
+ "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50820868": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "談人類寫作資源，與AI開發工具無實質關係"
+  },
+  "at": "2026-12-10T11:23:19.153Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+  "v": 18,
+  "at": "2026-12-10T11:23:21.392Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/qvac/transcribepsy2": {
+  "v": 27,
+  "at": "2026-12-10T11:23:21.972Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/index/violence-interventions-in-chatgpt": {
+  "v": 19,
+  "at": "2026-12-10T11:23:22.166Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+  "v": 21,
+  "at": "2026-12-10T11:23:22.336Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/index/violence-interventions-in-chatgpt": {
+  "v": 18,
+  "at": "2026-12-10T11:23:22.545Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/10/claude-model-4": {
+  "v": 30,
+  "at": "2026-12-10T11:23:23.730Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/10/claude-model-4": {
+  "v": 68,
+  "at": "2026-12-10T11:23:23.825Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app": {
+  "v": 25,
+  "at": "2026-12-10T11:23:24.032Z"
+ },
+ "scoreB:118d0780:glm:https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+  "v": 28,
+  "at": "2026-12-10T11:23:24.371Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/qvac/transcribepsy2": {
+  "v": 49,
+  "at": "2026-12-10T11:23:24.547Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/10/donate": {
+  "v": 27,
+  "at": "2026-12-10T11:23:24.913Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/10/donate": {
+  "v": 28,
+  "at": "2026-12-10T11:23:25.351Z"
+ },
+ "scoreA:118d0780:deepseek:https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+  "v": 32,
+  "at": "2026-12-10T11:23:25.468Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app": {
+  "v": 18,
+  "at": "2026-12-10T11:23:25.620Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "v": 22,
+  "at": "2026-12-10T11:23:25.996Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "v": 12,
+  "at": "2026-12-10T11:23:26.831Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga": {
+  "v": 16,
+  "at": "2026-12-10T11:23:27.244Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga": {
+  "v": 45,
+  "at": "2026-12-10T11:23:27.771Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": {
+  "v": 63,
+  "at": "2026-12-10T11:23:27.878Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/9/running-local-llms": {
+  "v": 57,
+  "at": "2026-12-10T11:23:28.409Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "v": 41,
+  "at": "2026-12-10T11:23:28.537Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/9/running-local-llms": {
+  "v": 60,
+  "at": "2026-12-10T11:23:28.553Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": {
+  "v": 58,
+  "at": "2026-12-10T11:23:28.841Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/tiann/iDroid": {
+  "v": 59,
+  "at": "2026-12-10T11:23:30.199Z"
+ },
+ "scoreB:118d0780:glm:https://olo-desktop.com": {
+  "v": 22,
+  "at": "2026-12-10T11:23:30.647Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/tiann/iDroid": {
+  "v": 72,
+  "at": "2026-12-10T11:23:30.679Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
+  "v": 28,
+  "at": "2026-12-10T11:23:30.785Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/9/datasette-llama-server": {
+  "v": 55,
+  "at": "2026-12-10T11:23:31.710Z"
+ },
+ "scoreA:118d0780:deepseek:https://olo-desktop.com": {
+  "v": 20,
+  "at": "2026-12-10T11:23:31.787Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
+  "v": 40,
+  "at": "2026-12-10T11:23:31.795Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/9/datasette-llama-server": {
+  "v": 38,
+  "at": "2026-12-10T11:23:31.880Z"
+ },
+ "scoreB:118d0780:glm:https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce": {
+  "v": 21,
+  "at": "2026-12-10T11:23:33.471Z"
+ },
+ "scoreA:118d0780:deepseek:https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce": {
+  "v": 27,
+  "at": "2026-12-10T11:23:34.171Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/QwinkleTee/fastsh": {
+  "v": 65,
+  "at": "2026-12-10T11:23:34.755Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/51bodila/quant-trading-math": {
+  "v": 44,
+  "at": "2026-12-10T11:23:35.328Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "v": 27,
+  "at": "2026-12-10T11:23:35.502Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/QwinkleTee/fastsh": {
+  "v": 66,
+  "at": "2026-12-10T11:23:35.632Z"
+ },
+ "scoreB:118d0780:glm:https://zed.dev/blog/gpui-own-repository": {
+  "v": 44,
+  "at": "2026-12-10T11:23:35.745Z"
+ },
+ "scoreA:118d0780:deepseek:https://zed.dev/blog/gpui-own-repository": {
+  "v": 21,
+  "at": "2026-12-10T11:23:36.573Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/51bodila/quant-trading-math": {
+  "v": 50,
+  "at": "2026-12-10T11:23:36.823Z"
+ },
+ "scoreA:118d0780:deepseek:https://weightspacelabs.ai/theta": {
+  "v": 35,
+  "at": "2026-12-10T11:23:36.903Z"
+ },
+ "scoreB:118d0780:glm:https://weightspacelabs.ai/theta": {
+  "v": 50,
+  "at": "2026-12-10T11:23:37.909Z"
+ },
+ "scoreB:118d0780:glm:https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
+  "v": 12,
+  "at": "2026-12-10T11:23:38.207Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
+  "v": 27,
+  "at": "2026-12-10T11:23:38.910Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/liebridunin1973/meshmuse": {
+  "v": 67,
+  "at": "2026-12-10T11:23:39.255Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Aditya1404Sal/wasmdroid": {
+  "v": 76,
+  "at": "2026-12-10T11:23:39.465Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Misakago/langcore-live2d-studio": {
+  "v": 65,
+  "at": "2026-12-10T11:23:39.870Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/liebridunin1973/meshmuse": {
+  "v": 55,
+  "at": "2026-12-10T11:23:40.294Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Aditya1404Sal/wasmdroid": {
+  "v": 74,
+  "at": "2026-12-10T11:23:40.583Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Misakago/langcore-live2d-studio": {
+  "v": 60,
+  "at": "2026-12-10T11:23:40.844Z"
+ },
+ "write:2d964375:claude:https://github.com/Aditya1404Sal/wasmdroid": {
+  "v": {
+   "title": "網頁裡直接跑 Android 17",
+   "summary": "wasmdroid 讓 Android 17 在瀏覽器分頁執行，底層是 WebAssembly 版 Linux，可裝 APK。",
+   "why": "不用裝模擬器，開網頁就能把自己的 APK 拖進去測試。"
+  },
+  "at": "2026-12-10T11:23:52.581Z"
  }
 }
