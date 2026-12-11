@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T11:23:52.581Z",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T12:12:39.433Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,19 +11,19 @@
  },
  "items": [
   {
-   "title": "網頁裡直接跑 Android 17",
-   "summary": "wasmdroid 讓 Android 17 在瀏覽器分頁執行，底層是 WebAssembly 版 Linux，可裝 APK。",
-   "why": "不用裝模擬器，開網頁就能把自己的 APK 拖進去測試。",
-   "url": "https://github.com/Aditya1404Sal/wasmdroid",
+   "title": "Qwen-SVG：用程式碼生成影音",
+   "summary": "QwenLM 的 Qwen-SVG 用同一套程式碼表示來生成影像、文字與音訊，範例把畫面、動畫、字幕和聲音放進單一 SVG 檔。",
+   "why": "想做網頁小遊戲的人，可研究單一 SVG 如何用 JavaScript 解碼音訊。",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 1046,
-   "score": 75,
+   "stars": 2237,
+   "score": 67,
    "scores": [
-    74,
-    76
+    66,
+    68
    ],
-   "originalTitle": "Aditya1404Sal/wasmdroid",
+   "originalTitle": "QwenLM/Qwen-SVG",
    "related": []
   }
  ],
@@ -41,22 +41,22 @@
    "source": "GitHub 新專案"
   },
   {
-   "title": "datawhalechina/how-agentic",
-   "url": "https://github.com/datawhalechina/how-agentic",
-   "score": 65,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "sahenjp/mekiki",
-   "url": "https://github.com/sahenjp/mekiki",
-   "score": 62,
-   "source": "GitHub Agent 技能"
-  },
-  {
    "title": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "score": 62,
    "source": "GitHub 新專案"
+  },
+  {
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+   "score": 61,
+   "source": "Simon Willison"
+  },
+  {
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+   "score": 61,
+   "source": "Simon Willison"
   }
  ],
  "stats": {
@@ -76,43 +76,43 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 2,
+    "count": 0,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 15,
+    "count": 17,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 6,
+    "count": 4,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 2,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 2,
+    "count": 7,
     "error": null
    },
    {
@@ -123,18 +123,18 @@
    }
   ],
   "candidates": 60,
-  "prefilterPass": 50,
-  "scored": 50,
+  "prefilterPass": 52,
+  "scored": 52,
   "picked": 1,
   "llm": {
-   "calls": 97,
-   "failures": 12,
+   "calls": 113,
+   "failures": 13,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 59,
-    "owob:glm-5.3-flash": 25,
+    "owob:deepseek-v4.1-flash": 68,
+    "owob:glm-5.3-flash": 31,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
    },
-   "tokens": 98375
+   "tokens": 116678
   }
  }
 }
