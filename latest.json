@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T12:12:39.433Z",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T12:24:40.698Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,19 +11,89 @@
  },
  "items": [
   {
-   "title": "Qwen-SVG：用程式碼生成影音",
-   "summary": "QwenLM 的 Qwen-SVG 用同一套程式碼表示來生成影像、文字與音訊，範例把畫面、動畫、字幕和聲音放進單一 SVG 檔。",
-   "why": "想做網頁小遊戲的人，可研究單一 SVG 如何用 JavaScript 解碼音訊。",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "title": "OpenAI 推出 GPT-6.3 Astra，用量提升3倍",
+   "summary": "GPT-6.3 Astra 在 Terminal-Bench 4.1 得分勝過 Gemini 4 Neon 與 Claude Fable 5.2，API 速度提升25%，ChatGPT 用量增加3倍。",
+   "why": "額度變多、速度更快，寫程式或做機器人時可以更放心多呼叫。",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+   "comments": null,
+   "source": "Simon Willison",
+   "alsoFrom": [
+    "Hacker News"
+   ],
+   "stars": null,
+   "score": 81,
+   "scores": [
+    80,
+    83
+   ],
+   "originalTitle": "GPT-6.3 Astra",
+   "related": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+   ]
+  },
+  {
+   "title": "免費 AI API 整理：89 家供應商",
+   "summary": "awesome-free-ai-apis 整理 89 家免費 AI API 供應商與 458 個免費模型，附 base URL、模型 ID 和範例。",
+   "why": "做 Discord 機器人想接 LLM，可先挑免費 API 試，82 家不用信用卡。",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 2237,
-   "score": 67,
+   "stars": 2326,
+   "score": 77,
    "scores": [
-    66,
-    68
+    74,
+    80
    ],
-   "originalTitle": "QwenLM/Qwen-SVG",
+   "originalTitle": "RitOnchain/awesome-free-ai-apis",
+   "related": []
+  },
+  {
+   "title": "一張圖變 60fps 視差影片",
+   "summary": "用 Nano Banana 3 把單張圖拆成 3~6 層透明 PNG，再用 OpenCV＋FFmpeg 輸出 60fps 視差影片。",
+   "why": "想把 AI 繪圖作品變成有景深的短片，可參考它的拆層流程。",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 974,
+   "score": 70,
+   "scores": [
+    64,
+    76
+   ],
+   "originalTitle": "maobao-ai/banana3-25d-parallax",
+   "related": []
+  },
+  {
+   "title": "睡覺時用剩餘 AI 額度做專案",
+   "summary": "sleepytoken 會讀你的筆記與 agent 紀錄，挑出沒做的點子，讓 coding agent 趁夜間用剩餘額度自動開發，早上給你一份報告。",
+   "why": "可參考它怎麼把筆記點子整理成 SPEC.md，再交給 agent 實作。",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 1009,
+   "score": 68,
+   "scores": [
+    68,
+    69
+   ],
+   "originalTitle": "erkamyaman/sleepytoken",
+   "related": []
+  },
+  {
+   "title": "ACE Music 本機生成整首歌",
+   "summary": "ACE Music V1 Flash 開源，可從描述生成最長 10 分鐘的整首歌，支援 30 種語言，8 GB 筆電 GPU 也能跑。",
+   "why": "它有 HTTP API，能替你的小遊戲或機器人生成原創配樂。",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 784,
+   "score": 68,
+   "scores": [
+    63,
+    73
+   ],
+   "originalTitle": "ACE-Music/ACE-Music-V1-Flash",
    "related": []
   }
  ],
@@ -41,6 +111,12 @@
    "source": "GitHub 新專案"
   },
   {
+   "title": "GPT-6.3 Astra in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+   "score": 62,
+   "source": "GitHub Changelog"
+  },
+  {
    "title": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "score": 62,
@@ -49,12 +125,6 @@
   {
    "title": "Unpatched critical vulnerabilities in orjson",
    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-   "score": 61,
-   "source": "Simon Willison"
-  },
-  {
-   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
    "score": 61,
    "source": "Simon Willison"
   }
@@ -76,13 +146,13 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 17,
+    "count": 15,
     "error": null
    },
    {
@@ -94,25 +164,25 @@
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 4,
+    "count": 0,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 4,
+    "count": 1,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 2,
+    "count": 1,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 7,
+    "count": 2,
     "error": null
    },
    {
@@ -123,18 +193,19 @@
    }
   ],
   "candidates": 60,
-  "prefilterPass": 52,
-  "scored": 52,
-  "picked": 1,
+  "prefilterPass": 54,
+  "scored": 54,
+  "picked": 5,
   "llm": {
-   "calls": 113,
+   "calls": 119,
    "failures": 13,
    "byRoute": {
     "owob:deepseek-v4.1-flash": 68,
-    "owob:glm-5.3-flash": 31,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
+    "owob:glm-5.3-flash": 32,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 5,
+    "avianjay:mrtoasterrr/claude-sonnet-5": 1
    },
-   "tokens": 116678
+   "tokens": 141738
   }
  }
 }
