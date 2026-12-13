@@ -1,0 +1,1338 @@
+[
+ {
+  "title": "tiann/iDroid",
+  "url": "https://github.com/tiann/iDroid",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 10742,
+  "language": "C++",
+  "topics": [
+   "android",
+   "ios",
+   "virtual-machine"
+  ],
+  "publishedAt": "2026-12-09T12:52:57Z",
+  "body": "Open an app. You're in iOS.\n\nREADME 節錄： iDroid Run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation. Website · Download APK · Demo Video · Known Issues · Discussions --- iDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively on your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU emulation and no hypervisor: a small program, `ikernel`, stands in for Apple's XNU kernel. > **Work in progress.** Expect rough edges and missing features. iDroid contains no Apple > software: the app downloads the firmware directly from Apple's servers onto your device. ## Demo Watch on YouTube Shorts: iOS 27.2 running on Android in an ordinary app · Interactive preview at idroid.run ## What it can do - **Ordinary app, no flashing or root.** Your Android system and data stay untouched. Switching away keeps iOS running in the background; force-stopping or uninstalling the app shuts it down cleanly. - **Native speed.** iOS code runs directly on your phone's CPU with no instruction translation. After initial setup, iOS boots to the Home Screen in under a minute. - **Hardware-accelerated graphics (up to 120 FPS).** On supported GPUs, Metal runs on your phone's GPU via Vulkan at up to your screen's refresh rate; otherwise iOS falls back to CPU rendering. - **Full-screen touch, gestures, keys, and sound.** Displays edge-to-edge around camera cutouts, supports iOS edge swipes (Home, C",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源虛擬化專案，屬開發與技術範疇"
+  },
+  "scores": [
+   72,
+   59
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "HKUDS/Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 6728,
+  "language": "JavaScript",
+  "topics": [
+   "agentic-ai",
+   "ai-agents",
+   "browser-games",
+   "edtech",
+   "game-based-learning",
+   "game-development",
+   "game-generation",
+   "llm",
+   "reinforcement-learning",
+   "rl-environment"
+  ],
+  "publishedAt": "2026-12-06T05:12:35Z",
+  "body": "Game-Anything: Play Games. Learn Anything\n\nREADME 節錄： English · 简体中文 Game-Anything: Play Games. Learn Anything Turn anything you want to learn into an interactive game—with AI. \"寓教于乐，玩中学，学中玩\" AGX: Agent-native Gaming Platform for Learning [][node-requirement] [][python-requirement] [][ci-workflow] [][project-license] [][gamehub] Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice ## Learn by Playing **Learn through play, and apply your knowledge in realistic interactive game environments.** - 🎮 **Learn through decisions:** Apply concepts directly instead of memorizing them. - ⚡ **Get immediate feedback:** See how each choice affects the outcome. - 🔁 **Improve through replay:** Experiment, adapt, and try different strategies. - 🧠 **No passive quizzes:** The knowledge is embedded in the rules of the game. Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons. Music Theory → Street Band Choose chords and discover how tonic, subdominant, and dominant functions shape a melody. Courtroom Evidence → Objection! Identify hearsay, leading questions, and relevance through courtroom play. ## What You Can Learn with Game-Anything Game-Anything turns knowledge learning into interactive game challenges across: 🤖 AI and Computer Science 🚆 Transport and Urban Planning ⚛️ Physics and Engineering 🧬 Life Science and Medicine 🧪 Chemistry and Materials Science 🌍 Earth Scienc",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI Agent 互動遊戲學習專案，涉及遊戲開發與前端"
+  },
+  "scores": [
+   64,
+   51
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Laz1do/steam-showcase-studio",
+  "url": "https://github.com/Laz1do/steam-showcase-studio",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 94,
+  "language": "Python",
+  "topics": [
+   "ai-agent-skill",
+   "anime-cutout",
+   "gif-optimizer",
+   "mcp-server",
+   "playwright",
+   "python",
+   "steam",
+   "steam-artwork",
+   "steam-profile",
+   "steam-showcase"
+  ],
+  "publishedAt": "2026-12-07T09:48:38Z",
+  "body": "All-in-one Steam Profile Showcase Builder, 4-Language Local Web Workbench, AI Anime Cutout, MCP Server & Cross-Platform AI Agent Skill\n\nREADME 節錄：# Steam Showcase Studio 简体中文 · English v1.0.7 · MIT License · Windows / macOS / Linux · Releases > **`v1.0.7` 现已发布**（含 Windows 单文件 `.exe`）· 查看本次新功能 · 完整更新记录 > 一站式 **Steam 个人资料动态 / 静态展柜定制工具**（支持 4 国语言极简本地网页工作台、Windows 免安装单文件 `.exe`、`pipx` / Scoop 一键安装，以及零 F12 自动上传装柜）。 将本地视频、GIF 或静态图片一键制作成符合 Steam 规范的高清动态 / 静态展柜：支持实时切片参考线与前景/焦点拖动、**视频轻微稳像锁背景**、运动自适应变帧延迟（`≤ 5 MB` 内更高动作流畅度）、GIF 十六进制尾字节修补（`0x3B → 0x21`）、**AI 动漫抠图 + 发丝/手臂残底净化 + 破框 3D 景深视差 + 边缘环境光融合**、文件夹批量处理，以及免 F12 浏览器全自动上传装柜。 --- ## 界面与操作演示 | 本地极简网页工作台（含实时切片参考线 & 4 语言切换） | Steam 个人资料无缝背景 + 双联展柜实装预览 | | :---: | :---: | | | | --- ## 核心特性 ### 1. 五大展柜精确规格、瀑布流切片 & 交互预览 | 展柜类型 | CLI 模式 | 输出规格 | 特色处理 | | :--- | :---: | :--- | :--- | | **艺术作品展柜** | `artwork` | 左 `506 px` + `9 px` 缝 + 右 `100 px` | 双联严丝合缝 Bresenham 循环同步；自动清空右侧多余 2 格 | | **精选艺术展柜** | `featured` | 单张 `630 px` 宽 | 完整无割裂大图 | | **创意工坊展柜** | `workshop` | `766 px` 均分 5 格（`150 px × 5`） | 自动底部 `100 px` 透明填充 + 逻辑屏高度回写 + `0x21` 防裁切黑边 | | **指南展柜** | `guide` | `612 px` 均分 4 格（`150 px × 4`） | 自动设置 `file_type=9` + 底部防裁切补丁 | | **屏幕截图展柜** | `screenshot` | 左 `506 px` + `9 px` 缝 + 右 `100 px` | 自动设置 `file_type=5` 伪装截图上传 | - **多展柜垂直瀑布流（`--waterfall-rows N`）**：将超长竖图/视频自动扣除 Steam 展柜间距（默认 `66 px`）切分为多排连续展柜，并生成垂直拼装预览页。 - **交互切片参考线 + 真实主页背景实时底图**：不抠图时拖动微调裁剪焦点；开启抠图时可直接载入你真实的 Steam 主页动态/静态背景 + 磨砂玻璃，所见即所得拖动前景并同步 `fg_x / fg_y`。 - **多语言 `i18n` 工作台 & 展柜槽位选择器**：",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "含AI动漫抠图、MCP Server与Agent Skill，属开发工具"
+  },
+  "scores": [
+   51,
+   52
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Installing PWA just became way easier",
+  "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-13T00:21:40.000Z",
+  "body": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 191 # Comments: 77",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "PWA 安裝機制改進，與 Web 前端開發相關"
+  },
+  "scores": [
+   37,
+   47
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T23:54:53.000Z",
+  "body": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 認證外掛與開發工具，屬開發者工具範疇"
+  },
+  "scores": [
+   33,
+   47
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Decision models in GitHub Copilot",
+  "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T20:14:56.000Z",
+  "body": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Copilot SDK 決策模型，屬 coding agent 開發工具"
+  },
+  "scores": [
+   24,
+   22
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+  "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T04:30:34.000Z",
+  "body": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 新模型發布與價格、Codex 應用相關"
+  },
+  "scores": [
+   53,
+   58
+  ],
+  "score": 55,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/all-uncensored-ai",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 5991,
+  "language": "Python",
+  "topics": [
+   "abliterated",
+   "cli",
+   "gguf",
+   "llm",
+   "local-ai",
+   "local-llm",
+   "offline-ai",
+   "ollama",
+   "privacy",
+   "python",
+   "self-hosted",
+   "uncensored",
+   "uncensored-ai"
+  ],
+  "publishedAt": "2026-12-10T16:25:28Z",
+  "body": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.\n\nREADME 節錄： Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals. One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on 0xcodila.com/uncensored-ai . Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup: - It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits. - It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K). - It tests the speed, and `uai test` asks 20 harmless questions that mainstream assistants often refuse. Measured on an RTX 3060 12 GB with Windows 11 and Ollama 0.40.21: Qwen3.5-9B-heretic-v2 Q4_K_M ran at 38.5 to 41 tokens/s with a 32K context and answered 20 of 20 in `uai test`. With the Ollama server default at 4,096, `my-ai` still loaded with 32,768 tokens.",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "主打無審查模型，NSFW 風險高，公開群組不宜"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "banbanzhige/zeqi",
+  "url": "https://github.com/banbanzhige/zeqi",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 257,
+  "language": "Java",
+  "topics": [
+   "51job",
+   "ai",
+   "boss-zhipin",
+   "career",
+   "desktop-app",
+   "interview",
+   "job-search",
+   "liepin",
+   "llm",
+   "local-first",
+   "resume",
+   "tauri",
+   "zeqi",
+   "zhilian"
+  ],
+  "publishedAt": "2026-11-30T14:04:57Z",
+  "body": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。\n\nREADME 節錄： 让每一个普通人，都能用 AI 选好下一份工作 零代码、零提示词门槛，聚合 Boss 直聘、智联招聘、猎聘、51job、免登录央国企招聘与出海外聘网共 6 大平台； 打破市场信息不对称、替你看清真实行情、长期蹲守好岗，并一站搞定原生联网背调、零编造改简历、沟通备战与谈薪选 Offer。 B 站项目介绍视频 &nbsp;·&nbsp; 适用人群 &nbsp;·&nbsp; 为什么需要择栖 &nbsp;·&nbsp; 五大核心能力 &nbsp;·&nbsp; 90 秒上手 &nbsp;·&nbsp; 常见问题 &nbsp;·&nbsp; 开发者与共建 &nbsp;·&nbsp; 社区致谢 &nbsp;·&nbsp; 安全政策 &nbsp;·&nbsp; 免责与许可 &nbsp;·&nbsp; 更新日志 总览工作台 · 多平台在招岗位、优先推荐、投后进度与市场风向一屏掌控 · 前往 B 站观看项目介绍视频 > [!IMPORTANT] > **免费与防骗声明**：择栖（ZeQi）面向个人求职者**永久免费**，唯一官方免费发布渠道为本仓库 GitHub Releases 与 B 站介绍页。作者从未在闲鱼、淘宝、小红书、付费社群、课程或任何第三方平台售卖安装包、激活码、会员或代装服务——**凡遇到收费均属未经授权的倒卖或诈骗，请切勿付款、勿运行来历不明的二次打包程序并及时举报。** ## &nbsp;&nbsp;择栖适合谁 刚毕业的大学生 / 实习生 看清同城真实薪资、技能与学历硬门槛 免登录盯央国企/24365 公告，一键筛岗避开外包与培训贷 基于真实经历零编造改简历、备面试反问 待业全职求职者 告别多平台来回切换与机械刷岗内耗 10 维打分聚焦高匹配岗位，支持受控确认批量高效投递 原生联网背调拆穿画饼岗，沟通回复与拒岗复盘一处闭环 在岗看机会 / 出海求职人员 托盘静默 + 防积压水位闸，用时间换空间长期「蹲」好岗 单账号分轨追踪多方向，支持现东家屏蔽与外聘网驻外防坑 面后回填情报重评，折算真实时薪理性选 Offer ## &nbsp;&nbsp;为什么需要择栖 公司招人有专业系统自动筛简历、看数据、做背调；择栖把这套能力反过来装到求职者自己的电脑上，帮你从“盲刷撞运气”切换为“有数据、有标尺、有背调的清醒反选”。 | 求职真实问题 | 手动刷 App | 自动海投脚本 | 贴 JD 问纯 AI | **择栖（ZeQi）** | | :--- | :--- | :--- | :--- | :--- | | **我值多少钱？去哪找？** | 靠感觉猜，样本零散 | 无 | 缺同城实时样本，易泛化 | 跨 6 平台去重分桶算薪资分位、全行业技能热榜与商圈地图 | | **每天怎么筛好岗？** | 肉眼翻屏，耗时内耗 | 无脑群投，封号风险高 | 仍要手动刷屏复制粘贴 | **本地 0 Token** 10 维打分 + 红线排雷 + 托盘水位闸蹲岗直推 | | **公司靠谱吗？会踩坑吗？** | 只看 JD 包装，难辨真假 | 不筛选，全靠碰运气 | 评分随心情，易讨好瞎编 | 同一标尺可复现 + **原生联网反向背调敢劝退** + 诚实标",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源本地 AI 求職工作台，屬 AI 應用與開源專案"
+  },
+  "scores": [
+   33,
+   34
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The extended Riemann hypothesis",
+  "url": "https://math.mit.edu/~drew/erh",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T22:48:46.000Z",
+  "body": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 371 # Comments: 190",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "純數學研究，與AI或開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-auth-atproto 0.1",
+  "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T23:35:39.000Z",
+  "body": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 開源認證外掛，屬開發工具與開源專案"
+  },
+  "scores": [
+   40,
+   41
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "RitOnchain/awesome-claude-trading",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 4483,
+  "language": "Python",
+  "topics": [
+   "algorithmic-trading",
+   "claude"
+  ],
+  "publishedAt": "2026-12-08T10:52:45Z",
+  "body": "Curated list of awesome Claude trading resources.\n\nREADME 節錄： **English** · 简体中文 · 日本語 **🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. --- ## ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets - 📘 **The maths in interactive 3D** on **hft.md**, linked exactly where you need it > [!TIP] > Every **Ask Claude** button opens claude.ai with a ready-made prompt. Read it, tweak it, press enter. Every **O",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "含 Claude Code、MCP、skills 與回測程式"
+  },
+  "scores": [
+   31,
+   37
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TaoJinkai/Awesome-RSI4Science",
+  "url": "https://github.com/TaoJinkai/Awesome-RSI4Science",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 253,
+  "language": "TeX",
+  "topics": [
+   "ai-for-science",
+   "ai-scientist",
+   "automated-research",
+   "awesome-list",
+   "llm-agents",
+   "recursive-self-improvement",
+   "self-driving-labs",
+   "self-evolving-systems"
+  ],
+  "publishedAt": "2026-12-03T15:21:02Z",
+  "body": "Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap.\n\nREADME 節錄： News · Perspective · Landscape · Roadmap · Papers by venue · Topics · Contributing **English** · 中文 This list collects work on AI systems that become better at scientific tasks through repeated rounds of proposing, testing and revising their own output. The entries range from theorem provers trained on their own verified proofs to autonomous laboratories and research agents that modify their own code. For each system we record what changes between rounds, what verifies each round, how much human involvement the loop needs, and whether the reported gains persist across rounds and on held-out problems. The annotations reflect our reading of each paper, and corrections are welcome. Every paper is also filed by venue and year, with links to its code, project page and blog post where these exist. ## Contents - **Overview**: News · Perspective · Landscape · Suggested reading · Scope and annotation - **Guides**: Roadmap, a reading path in ten stages · Papers by venue, every paper filed by conference, journal or year, also as BibTeX and JSON · Topics, the list regrouped by domain, with finance and economics on pages of their own - **The list** - L1: Formally verified loops - L2: Executable and simulated loops - L3: Laboratory loops - L4: Judgment-driven research agents - Meta-level: improving the research agent - Benchmarks - Failure modes and safety - Theory, forecasts and measurement",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "LLM agent 自我改進與自動化研究清單，屬 Agent 範疇"
+  },
+  "scores": [
+   27,
+   25
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "I found re-used images in Alzheimer's papers",
+  "url": "https://science.caseyhandmer.com/alzheimers",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T21:44:48.000Z",
+  "body": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 528 # Comments: 241",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "學術圖像重複使用調查，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/quant-trading-math",
+  "url": "https://github.com/51bodila/quant-trading-math",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3696,
+  "language": "Python",
+  "topics": [
+   "algorithmic-trading",
+   "black-scholes",
+   "python",
+   "quant",
+   "quant-interview",
+   "quantitative-finance"
+  ],
+  "publishedAt": "2026-12-09T22:03:13Z",
+  "body": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.\n\nREADME 節錄： --- ## ⚡ What is this? **The core math behind quant trading bots, in one repo.** 10 levels, 50 formulas. For every formula you get: - 🧠 **What it means**, in one plain sentence - 💰 **Where it makes money**, with the arithmetic worked step by step - 🎯 **How interviews test it**, with the answer hidden until you click - 🐍 **A tested Python function** you can import into any trading system, backtester or bot Every number on the sheet is reproduced by a unit test. **226 tests, 152 functions, numpy + scipy only.** 🔌 **New: plug it into Claude, Cursor or Codex as an MCP server.** Your AI stops doing quant math in its head and calls 150 tested functions instead. Set it up in 1 minute ↓ ## 🚀 Install ```bash pip install git+https://github.com/51bodila/quant-trading-math ``` ```python import qtmath as qm qm.kelly_fraction(p=0.55, b=1.0) # 0.10 bet 10% at even odds with a 55% edge qm.black_scholes_call(S=100, K=100, r=0.05, sigma=0.2, T=1) # 10.45 the classic call price qm.sharpe_t_stat(0.2, 36) # 1.2 monthly Sharpe 0.2 over 3 years is NOT significant qm.prob_at_least_one_false_win(20) # 0.64 20 backtests at 5%: 64% chance of a fake winner qm.parametric_var(sigma=0.02, value=1_000_000) # 32897 one-day 95% VaR on $1M with 2% daily vol qm.research.expected_max_sharpe(50, 0.5) # 1.14 the best of 50 random strategies \"looks\" this goo",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python 量化數學函式庫，含測試與可匯入程式碼，屬開發工具"
+  },
+  "scores": [
+   44,
+   50
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+  "url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 237,
+  "language": "JavaScript",
+  "topics": [
+   "ai-companion",
+   "anime",
+   "antigravity",
+   "coding-companion",
+   "desktop-pet",
+   "electron",
+   "gemini"
+  ],
+  "publishedAt": "2026-12-07T12:33:57Z",
+  "body": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.\n\nREADME 節錄： Gemini-chan for Google Antigravity English · Tiếng Việt She follows your builds, blushes when you pet her, and takes low quota personally. ## Highlights - **Native sidebar + optional floating desktop pet.** Uses Antigravity’s official plugin format (`plugin.json`, six lifecycle hooks in `hooks.json`, and an auxiliary-pane sidecar), plus an optional always-on-top Electron desktop pet. Gemini-chan is an unofficial fan project. - **37 WebM animated states.** The sidebar and floating desktop pet share 37 bundled transparent VP9 WebM animations, with PNG frames as fallback. - **Live Model Quota & Context (CTX) dual rings.** Tracks your native Gemini and Claude/GPT weekly & 5-hour quotas alongside live per-conversation context usage (`used / limit` & cache hit rate) with zero token cost. Click any quota row in the sidebar to bind the desktop Quota ring, and click either desktop ring to toggle its detail card. - **Weekly quota segments and today’s floor.** In sidebar **Settings → General → Weekly quota segments**, choose **Weekly days**, **Custom segments**, or **Off**. Weekly days starts with all seven days selected. Toggle the days you use, and the bars and desktop Weekly ring will show one segment per selected day. The marker shows what to keep for the selected days still ahead. The reset day counts when the",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Antigravity 編碼助手外掛，含額度與上下文監控等開發功能"
+  },
+  "scores": [
+   43,
+   62
+  ],
+  "score": 52,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Cat Petting Simulator",
+  "url": "https://pet-the-cat.pages.dev",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T20:19:27.000Z",
+  "body": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 300 # Comments: 96",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "網頁小遊戲玩具，與前端遊戲開發相關"
+  },
+  "scores": [
+   48,
+   58
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Misakago/langcore-live2d-studio",
+  "url": "https://github.com/Misakago/langcore-live2d-studio",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3011,
+  "language": "TypeScript",
+  "topics": [
+   "2d-animation",
+   "agent-skills",
+   "ai-agent",
+   "anime",
+   "arkit",
+   "avatar",
+   "cloudflare-workers",
+   "face-tracking",
+   "gemini",
+   "live2d",
+   "mediapipe",
+   "nano-banana-3",
+   "physics",
+   "react",
+   "typescript",
+   "vtuber",
+   "webgl2",
+   "zero-sdk"
+  ],
+  "publishedAt": "2026-12-09T12:17:22Z",
+  "body": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)\n\nREADME 節錄： 简体中文 · English · 日本語 · 한국어 # 语核酱 Live2D Studio 转头、眨眼、微笑，浏览器里的语核酱会跟着你动。她由一张设定图拆成 47 个图层。 **▶ 打开工作台** · **国内镜像 · EdgeOne** · 选择角色 · AI 娘合集 · 快速开始 · Discord **最新源码 ZIP（仅语核酱）** · **国内下载** · 纯文本说明 · 角色素材须署名，禁止商用 **我们承诺，社区版将永久开源。** 我们会持续维护和更新社区版，欢迎大家反馈问题、提出建议和贡献代码。 我们计划另行推出面向专业制作的闭源商业引擎。社区版会继续独立发展，不会转为闭源收费产品。我们也会将商业引擎中适合社区使用的成熟技术逐步引入社区版，并在这里公开相应源码。 **点击加入 QQ 交流群 · 1137322972** · **微信好友 · 支持 Live2D 和闪卡有偿定制** 用微信扫码添加「绿蚁」。手机可点开好友码保存原图，再从微信「扫一扫」的相册中选取。 ## 实机预览（桌面端 & 移动端） 桌面端点左上角头像选角色，试试眨眼，再按 **W** 查看线框。手机端点底部的「表情」，可以边切换口型边看效果。 高清截图 · 桌面端工作台 / 移动端工作台 ### 语核酱头部重做 · 2026-12-13 **语核酱的新头部绑定已上线。** 感谢 @BEIzzI-awa 提交的 #253。本轮使用 GPT-6.3 Astra 的持久模式，从调整头部变形、重绘眼睛和口型到渲染验证，完成了端到端优化。 ▶ 观看完整对比（20 秒 · 1080p · 有声） 左边是优化前，右边是优化后。两边使用相同机位和动作参数，左右最多转 **15°**。先看远侧眼睛如何随转角收窄，再看鼻尖和下颌如何一起转向。完整视频还展示了抬头、低头时的颈部阴影，眨眼时睫毛的弯曲，以及闭口和 A、I、U、E、O 六种口型的切换。 ### 语核酱 · 城市全息闪卡 ▶ 观看完整演示（12 秒 · MP4） 桌宠模式 · 鼠标跟随 桌宠模式 · Windows 无边框透明浮窗，支持鼠标穿透和等比缩放 · 鼠标跟随 · 模拟指针输入 ## 角色胶囊 点击动图，在 Studio 中试玩对应角色。 作者署名与素材来源 · CC BY-NC-ND 4.0 角色投稿与宣传授权 **投稿到顶栏胶囊：** 通过角色胶囊申请表提交完整人设、设定图和原作者授权声明，获维护者特批后再开 PR。 胶囊角色可署名用于非商业宣传。商业推广及其他商用须事先取得原作者书面授权。 CC BY-NC-ND 4.0 ## AI 娘合集 点击工作台顶部头像，切换到「AI 娘合集」，即可选择 17 套角色造型。选中角色后，可以在「表情」里试试眨眼、星芒惊喜和不同口型。要直接打开某套造型，在工作台地址后加上 `?char=ai-deepseek` 等角色参数。 合集使用社区作者创作的拟人立绘。各角色沿用原作者的授权，详见署名与逐包许可。仓库包含 17 张原图及离线还原完整图层的说明。 ### 语核酱 · 角色设定图 ## 快速开始 第一次使用可以直接打开在线工",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "WebGL2 前端動畫與 AI 繪圖切層工具，與開發相關"
+  },
+  "scores": [
+   60,
+   65
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zellige-ai/basinkv",
+  "url": "https://github.com/zellige-ai/basinkv",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 230,
+  "language": "Python",
+  "topics": [
+   "apple-silicon",
+   "cuda",
+   "inference",
+   "kv-cache",
+   "llama-cpp",
+   "llm",
+   "metal",
+   "quantization",
+   "rocm",
+   "sglang",
+   "sparse-attention",
+   "vllm"
+  ],
+  "publishedAt": "2026-12-01T00:32:11Z",
+  "body": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1\n\nREADME 節錄：# BasinKV **Sparse KV offloading to host RAM and NVMe for `llama.cpp`, SGLang, and vLLM V1. No retraining, no new weights, and stock FlashAttention / FlashInfer decode kernels inside CUDA graphs.** Long-context serving hits a memory wall because the KV cache grows linearly with context. BasinKV caps each full-attention head at a fixed GPU working set (`W = 2,048` tokens by default), keeps the full KV history in pinned host RAM or on NVMe, scores evicted blocks on the GPU, and prefetches the blocks it needs over PCIe while earlier layers compute. The resident GPU buffers have static shapes, so the engine's own attention kernels and full-model CUDA graphs run without modification. **Naming.** BasinKV is Zellige's open-source implementation and extension of the **OasisKV** lookahead-prefetch architecture by Can Xiao, Sukmin Cho, and colleagues (arXiv:2608.08097, 2026). All measurements here come from our implementations. For v0.1 compatibility, the Python package, CLI flags, config keys, and class names keep the `oasiskv` namespace (`--oasiskv`, `--enable-oasiskv`, `OasisKVConnector`). | I want to... | Go to | |---|---| | Check whether my OS / GPU is supported | Platform and backend support | | Check whether my model is supported | Supported models and `docs/SUPPORTED_MODELS.md` | | Copy a working launch command | Quickstart | | Tune presets or understand a limitation | `docs/TINKERING_AND_TUNING.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 LLM 推論 KV-cache 卸載工具，與模型部署開發實質相關"
+  },
+  "scores": [
+   51,
+   47
+  ],
+  "score": 49,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The abc conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T18:11:14.000Z",
+  "body": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 558 # Comments: 523",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅數學預印本連結，難判斷與AI開發關聯"
+  },
+  "scores": [
+   52,
+   62
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anshpay/simbox",
+  "url": "https://github.com/anshpay/simbox",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2990,
+  "language": "Python",
+  "topics": [
+   "apple",
+   "devtools",
+   "ios-simulator",
+   "kvm",
+   "linux",
+   "macos",
+   "qemu",
+   "swift",
+   "swiftui",
+   "vulkan",
+   "x86sim",
+   "xcode"
+  ],
+  "publishedAt": "2026-12-08T11:49:20Z",
+  "body": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.\n\nREADME 節錄： # simbox **The all-in-one Linux orchestrator & performance layer for Apple’s ecosystem.** Built on top of `x86sim`, `reims-vgpu`, and `xtool` — unifying unmodified ARM64 **iOS, iPadOS, watchOS, tvOS & visionOS 27.2** simulators (zero macOS VM), full **Mac-free SwiftUI / XCTest / React Native / Flutter** builds, and **instant-wake macOS 26 & 27 KVM** behind one open-source CLI. > **Before you download simbox** > > Apple restricts Xcode and SDK use to Apple hardware running macOS and prohibits running macOS on non-Apple hosts. These limits apply even to local testing. Violations can put your app and your team's Apple Developer Program membership at risk, including app rejection or removal, certificate revocation and membership termination. Read the risks and Apple terms. Live Demos · Benchmarks · Quickstart · Architecture · Mac-Free Dev Loop · Hardware Support · Cloud Deploy · Full Matrix --- ## Live Demos Every clip below was captured live at 1080p60 on a single `x86_64` Linux laptop (AMD Ryzen 7 5800H · Radeon Vega `RADV` · `/dev/udmabuf`): Foldable iPhone Duo (iOS 27.2 · 3D Hinge, Zero VM) iPhone 18 Pro Max (iOS 27.2 · Face ID, 60fps Metal) iPad Pro 13-inch M5 (iPadOS 27.2 · Landscape &amp; Trackpad) Apple Watch Ultra 4 (watchOS 27.2 · Crown, Double Tap, Action) Apple TV 4K (tvOS 27.2 · 4K 3840×2160 &",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Linux 跑 Apple 模擬器的開源開發工具"
+  },
+  "scores": [
+   32,
+   56
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ssesweb/local-mcp",
+  "url": "https://github.com/ssesweb/local-mcp",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 210,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-12-03T04:12:36Z",
+  "body": "LocalMCP (本地智控) - Guarded stateless MCP server & cross-platform desktop client with smart tunneling and cross-agent orchestration\n\nREADME 節錄： LocalMCP Local MCP Desktop for Cloud Gemini &amp; ChatGPT, Multi-Engine Agent Orchestration, and Remote Workbench Zero-Login Tunneling · Multi-Engine Session Orchestration · 5-Breakpoint Remote Workbench · Millisecond Search · Cua Background Control English · 简体中文 · 日本語 · localmcp.net Website · AI Docs ( llms.txt ) · Download · Capabilities · Quick Start · Tools & Skills · SkillHub · ClawHub · Releases · Issues Step 01 · One-Click Smart Tunnel Connect &amp; Copy URL (Secret Key Masked by Default) ## Download > **Official Website**: https://localmcp.net · **AI Docs Index**: https://localmcp.net/llms.txt (machine-readable docs index for AI agents & LLMs) ### Desktop App (Bundled Runtime, Tunnel & Search Binaries) | Platform | Type | Direct Download (Always Latest) | | :--- | :--- | :--- | | Windows x64 | One-Click Silent MSI Installer | LocalMCP-win-x64.msi | | Windows x64 | Portable ZIP | LocalMCP-win-x64-portable.zip | | macOS Apple Silicon | Disk Image (DMG) | LocalMCP-mac-arm64.dmg | > Releases & `SHA256SUMS.txt`: GitHub Releases · macOS unsigned: `System Settings > Privacy & Security > Open Anyway` - **Agent Auto-Setup**: docs/AGENT_SETUP.md (`Install > Launch > FRP`) ```text Read https://raw.githubusercontent.com/ssesweb/local-mcp/main/docs/AGENT_SETUP.md and auto-install & start LocalMCP on this machine (or my Linux host) ``` - **C",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 MCP 伺服器與桌面客戶端，與 Agent 開發相關"
+  },
+  "scores": [
+   35,
+   59
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T17:42:47.000Z",
+  "body": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 339 # Comments: 98",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "無線驅動漏洞，屬一般資安新聞"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sai2fast/zword",
+  "url": "https://github.com/sai2fast/zword",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2721,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-12-07T06:58:03Z",
+  "body": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.\n\nREADME 節錄： The reverse engineering engine built for AI agents. Decompile whole binaries in seconds. Every answer is backed by the original bytes. Quick start · Desktop preview · Agents · Terminal · Formats · Benchmarks · Docs --- Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call. The engine ships with `zword` for the terminal and scripts, and `zword-mcp`, an MCP server that many agents can share at once. The optional desktop preview uses the same server. ## Why Zword **⚡ Whole-binary speed.** Zword decompiles every function in a 12,000-function binary in under 7 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 18 seconds, and not one failed. **🧠 Built for agents from day one.** MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge functions fit a model's context. Many agents can share one server, and an interrupted sweep picks up where it stopped. **🔍 Answers you can trust.** Every answer says what was read directly from the file and",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "逆向工程引擎，內建 MCP 供 Agent 呼叫，屬開發工具"
+  },
+  "scores": [
+   59,
+   64
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MassLab-SII/Harness2",
+  "url": "https://github.com/MassLab-SII/Harness2",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 202,
+  "language": "Python",
+  "topics": [
+   "agent-evaluation",
+   "benchmark",
+   "computer-use",
+   "gui-agents",
+   "harness-engineering",
+   "llm-evaluation",
+   "multimodal",
+   "osworld"
+  ],
+  "publishedAt": "2026-11-30T10:54:16Z",
+  "body": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)\n\nREADME 節錄：# Harness² — cross-harness evaluation of GUI agents on OSWorld Harness² is, to the best of our knowledge, **the first configurable, composable framework for cross-harness evaluation of desktop GUI agents**, introduced in the paper **\"Harness Tax for GUI Agents\"**. It runs the same model on the same OSWorld tasks under **126 harness configurations**, so you can measure how much a GUI agent's score depends on the harness rather than on the model. > **The Harness Tax.** Same model (Qwen3.8 Flash Next), same 55 tasks; only the action interface switches from one > to another, and the mean task score falls from 81.64 to 28.90. > On one task (b), the reference harness solves it, while the alternative ends after three rejected attempts before any action runs. ``` 3 output protocols × 3 action interfaces × 7 history/image pairs × 2 resolutions = 126 configurations ``` The paper evaluates eight models on 55 fixed OSWorld tasks (6,930 episodes per model). This repository ships the exact task suite, prompts, parsers, tool schemas, executors and the record/report pipeline used for those runs. The project page has the leaderboard and an interactive browser of all 126 configurations. ▶ One-minute overview · MP4 (2.5&nbsp;MB) ## Results > **Harness choices produce model-specific score gaps.** For each compone",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GUI agent 跨 harness 評測框架與開源程式碼，與 agent 開發相關"
+  },
+  "scores": [
+   38,
+   47
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Critical security update in Home Assistant 2026.12.2",
+  "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T17:04:55.000Z",
+  "body": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 231 # Comments: 157",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案重大安全更新，與開發者相關"
+  },
+  "scores": [
+   24,
+   48
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anomalyco/tear",
+  "url": "https://github.com/anomalyco/tear",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1693,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-10T17:27:35Z",
+  "body": "Deterministic simulation and model-based testing. Verify your code.\n\nREADME 節錄： Tear Paste this into your agent: ```text Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs. ``` **tear** is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-based testing. ## What you get - **Tests that drive your real app.** You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step. No mocks, except for outside services like an LLM or a payment API, which tear stands in for. - **Concurrency on purpose.** tear can run actions at the same time and choose the order of async tasks, so check-then-act races, lost updates and double claims show up in a test instead of in production. - **Whole systems, deterministically.** Run a client and a server, a browser and its backend, or Workers and Durable Objects together, with tear as their network, clock and scheduler. You can also let tear choose the order of statements against a real MySQL server. - **Property tests in TypeScript, Rust and Swift.** Generate inputs, ch",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源測試工具，含 agent skill 與併發除錯，屬開發工具"
+  },
+  "scores": [
+   60,
+   52
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "joeseesun/qiaomu-ui-learn-agy",
+  "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 195,
+  "language": "TypeScript",
+  "topics": [
+   "antigravity",
+   "antigravity-plugin",
+   "mcp-app",
+   "qiaomu",
+   "ui-design",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-11-30T06:12:21Z",
+  "body": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.\n\nREADME 節錄：# 乔木 UI 学习 · Antigravity 插件 **中文** | English > 把 **13,561+ 真实设计参考、62 个交互组件词典、44 种视觉风格图鉴和审美测验** 直接装进 Antigravity 侧边栏，一边浏览交互标本、一边一键把复刻 Prompt 和 HTML 源码喂给 Agent 写代码。 > Bring **13,561+ real UI designs, 62 bilingual interactive UI components, 44 visual style systems, and an aesthetic quiz** straight into Antigravity's side pane — inspect live specimens and send Vibe Coding replication briefs directly to your coding agent. **已验证：** `npm run check`（21 项测试全部通过，构建产物 `dist/app.html` 3.92 MiB） · `agy plugin validate . --strict`（0 警告通过） --- ## 这是什么 这是 乔木 UI 学习（Qiaomu UI Learn） 的 **Antigravity 原生插件版**，基于 qiaomu-ui-learn-dsh 改造而来： - **零外部依赖一键安装**：仓库内已提交自包含编译产物 `dist/mcp-server.mjs` 和单文件 `dist/app.html`，安装后无需再跑 `npm install` 即可启动。 - **双模式可视化工作室**：同时注册了 Antigravity 右侧辅助面板（`aux_pane`）和左侧全页入口（`global`）。 - **真正懂设计的 Agent 协同**：不仅能“看图”，还内置 `ui_learn_search` MCP 工具与 `SKILL.md`，Agent 写前端前可直接检索组件解剖、API 速查、视觉信号与复刻 Prompt。 ## 为什么在 Antigravity 里用它 在笔记软件里逛设计图库时，看完灵感还要手动复制、切换窗口、再粘贴给编程工具；而在 Antigravity 里： 1. **左边写代码、右边看 106 个可交互标本**：所有动效与风格标本都是沙盒内真实可点、可交互的活页面。 2. **一键发送给当前对话**：在设计灯箱「复刻 Prompt」菜单或词典/风格 Prompt 块点击 **发给 Agent**，即可直接把风格规范或参考 HTML 源码注入当前 Antigravity 会话。 3. **让模型先查词典再写界面**：说一句「帮我做一个带文字乱序动效的 Bento 首页」，Agent 会先调 `ui_learn_search` 拿到结构化设计规范，再动手写代码。 ## 核心能力 | 能力 | 用户得到什么 | |---|---| | **13,561+ ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "前端 UI 設計圖庫＋MCP 工具與 Skill，與 coding agent 開發直接相關"
+  },
+  "scores": [
+   58,
+   64
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "url": "https://github.com/McFredward/TableTop-Beamer",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T17:02:50.000Z",
+  "body": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 341 # Comments: 70",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌遊投影映射專案，與遊戲開發相關"
+  },
+  "scores": [
+   48,
+   47
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "shengshu-ai/Vidu-S3",
+  "url": "https://github.com/shengshu-ai/Vidu-S3",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1536,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-07T12:41:56Z",
+  "body": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.\n\nREADME 節錄： # Vidu S3 ## Key Features Avatar and Editing each come with Pro and Mini backbones and a task-specific refiner. - **Avatar** animates a portrait with lip sync and body movement. Talk to the character or ask it to pick up a prop while it speaks. - **Editing** transforms live camera feeds or recorded videos in real time using text prompts, reference images, or both to alter appearance, props, or surroundings. - **Real-time 1080p.** Avatar and Editing can stream 1080p video on multiple consumer GPUs. See the technical report for the inference setup and the quick start for the hardware used by Studio and the offline CLI. The repository includes inference code, a direction service, a browser client, example configurations and sample inputs for Avatar and Editing. The runtime fetches model checkpoints separately. ## Official website and API documentation | Model | Official website | Open source models | Hosted API documentation | | --- | --- | --- | --- | | **Avatar** | Vidu Stream | Hugging Face | Live avatar quickstart · Avatar component · Offline avatar quickstart | | **Editing** | Vidu Stream | Hugging Face | Video editing quickstart · Offline editing quickstart | ## Model components | Component | Role | | --- | --- | | S3-Director | Real-time direction and media relay between S3-Studio and S3-Engine. For **Avatar**, it tracks the character's visual baseline across turns ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源即時AI影像／虛擬人像與編輯工具，含遊戲開發"
+  },
+  "scores": [
+   56,
+   59
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "tobi/dgx-station-autoresearch",
+  "url": "https://github.com/tobi/dgx-station-autoresearch",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 189,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-12-01T22:26:35Z",
+  "body": "Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300\n\nREADME 節錄：# dgx-station-autoresearch Autoresearched Rust LLM inference providers for worthwhile models, built for a single, fixed NVIDIA DGX Station GB300 + RTX PRO 2000 Blackwell machine. **No hardware configuration, no portability layer, no alternate-machine support.** The goal is useful local inference, not a model zoo: pick models worth running, implement hardware-specialized providers, and improve them through repeatable experiments. Optimize both **single-stream latency** for interactive work and **concurrent throughput** for coding agents—without sacrificing correctness, model quality, or serving functionality. ## Measured Performance (`ds serve` vs native `vLLM` on GB300) Measured head-to-head on this NVIDIA DGX Station GB300 (`deepseek-ai/DeepSeek-V4.1-Flash-1017`, native MXFP4/FP8/BF16 precision, 1,048,576 context, probabilistic DSpark-5, `thinking=low`, `temperature=0.6`, `top_p=0.95`) on the end-to-end in-memory Pi SDK + `just-bash` agentic coding benchmark (`benchmarks/pi-coding-bench`, 15k→53k context, 20–28 turns, 100% visible + hidden grader tests passing): | Metric | `ds serve` (`da59dae`) | `vLLM` (`main69d27bf80`) | `ds serve` vs vLLM | | --- | ---: | ---: | --- | | **Boot time** | **5 s** | ~250 s | **~50× faster** | | **Decode TPS (accurate)** | **383.9–434.1 tok/s** | 253.6 tok/s | **1.51×–1.71× faster** | | **Step time (`step_ms`)** | **10.48–11.05 ms** | 18.49 ms | **1.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust 本地 LLM 推理引擎與 coding agent 效能實測，與開發工具直接相關"
+  },
+  "scores": [
+   28,
+   29
+  ],
+  "score": 28,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Ask HN: What are your favorite niche books?",
+  "url": "https://news.ycombinator.com/item?id=50865757",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-12T14:19:14.000Z",
+  "body": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting. Comments URL: https://news.ycombinator.com/item?id=50865757 Points: 395 # Comments: 444",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般書籍推薦討論，與開發或 AI 無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "facebookresearch/universal-brain",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1505,
+  "language": "Jupyter Notebook",
+  "topics": [],
+  "publishedAt": "2026-12-09T09:17:43Z",
+  "body": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS\n\nREADME 節錄： # Universal Brain Model ### One foundation model for EEG, MEG, iEEG, fMRI and fNIRS One model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. Benchmark: mean over each device's tasks of each model's score relative to the best model of the task, Universal Brain Model (black) against every other model (colour), and its rank. **Demo** · **Paper** · **Weights** Tutorials · Installation · Quickstart · NeuralBench · Pretraining · Citation ## Highlights - **One model, five devices:** EEG, MEG, intracranial EEG, fMRI and fNIRS, each read through its own input layer. - **Pretrained on 113k hours** of recordings, by reconstructing masked brain signals and predicting the stimuli (text, speech, images, video). - **First on every device** of NeuralBench (74 tasks, 60 models), with a performance that scales with model size and compute. ## Model | Model | Encoder | # Parameters | # Parameters + Input Proj | |:--|:--|--:|--:| | 🤗 universal-brain-xtiny | 6 layers, width 128 | **1.6M** | 46M | | 🤗 universal-brain-tiny | 12 layers, width 192 | **5.3M** | 50M | | 🤗 universal-brain-small | 12 layers, width 384 | **21M** | 66M | | 🤗 universal-brain-base | 12 layers, width 768 | **85M** | 130M | | universal-brain-large (coming soo",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Meta 開源腦訊號基礎模型，屬 AI 模型與開源專案"
+  },
+  "scores": [
+   52,
+   46
+  ],
+  "score": 49,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "jasontitus/dsv41-loop-eval",
+  "url": "https://github.com/jasontitus/dsv41-loop-eval",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 185,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-01T12:16:27Z",
+  "body": "DeepSeek-V4.1 Looped Reasoning (R5-A) 1-command eval kit for M3 Ultra & DGX Sparks\n\nREADME 節錄：# DeepSeek-V4.1 Looped Reasoning (`v41-000060` Open-Channel `v4.1`) — 1-Command Installer & 6-Arm Eval Kit Drop-in recurrent depth (`~33M` params, `~126 MiB` FP32 / `~66 MB` BF16, `0.006%` of `552B`, looping 12 middle layers `L24–35` with `L36–37` coda and frozen `L38–39` readout — weights on Hugging Face at **`sliderforthewin/Looped-DeepSeek-V4.1-Flash`**) for **`deepseek-ai/DeepSeek-V4.1-Flash-1017`** across three open-source engines: - **NVIDIA CUDA (`4× >=94 GB` GPUs like `RTX PRO 6000 96GB` / `H100 NVL` / `H200`, `8× 80 GB H100`, or Merged `DGX Sparks`)** — powered by **`vLLM`** (`>= 0.34.1rc1` nightly, `MXFP4` MoE + `FP8` MLA KV cache + **`FULL_DECODE_ONLY` CUDA Graphs** + **fused BF16 Tensor-Core `addmm` LoRA hooks** (`52 -> 13` kernels/layer): `57.6+ tok/s` cold 1-seq / `685–1,136 tok/s` batch) via our zero-fork `dsv41_loop` plugin. - **Apple Silicon Macs (`64 GB+` recommended, or an adventurous `48 GB` Mac — `macOS 26.2+`)** — powered by **`sushi`** (`STQ-1.75bpw` & `STQ-2.7bpw` packs by `beamster`, streaming routed experts + Engram tables from NVMe SSD; see `beamivalice/sushi#280`). - **2× NVIDIA DGX Sparks (`2× 128 GB` unified memory, ConnectX-7 RoCE TP=2)** — external community **`TensorFold`** native Zig/CUDA port maintained by `@Mikehutu` (`Mikehutu/Looped-DeepSeek-v4.1-Flash-2x-DGX-Sparks`; unverified in this repo) running `EXL3 2.9-bpw` (`v41_t3` / `v41_t2` / `r5a` pr",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DeepSeek-V4.1评测工具包，与AI模型开发相关"
+  },
+  "scores": [
+   34,
+   30
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+  "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1452,
+  "language": "HTML",
+  "topics": [
+   "lossless-scal-download",
+   "lossless-scaling-patched"
+  ],
+  "publishedAt": "2026-12-12T16:01:55Z",
+  "body": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms\n\nREADME 節錄：# Download Lossless Scaling Desktop App Download Lossless Scaling latest version > **&#x55;n&#112;a&#x63;k p&#X61;&#X73;&#x200b;&#x73;&#8203;&#0119;&#8203;&#x6f;&zwnj;r&#x200b;&#100;:** &#050;&#x30;&#050;6 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms # First run 1. Leave the program unopened while it sits inside the zip. 2. Pull it out into a folder before any run. 3. Start `setup` only from that folder. # Highlights Below is a short run-through: - The `setup` file does not leave a separate uninstaller entry behind - Can be kept on writable removable storage - When the build is newer, the archive it comes in is newer too. - Internet is not required for the program itself to run. - A desktop shortcut is made the standard way: right-click `setup`, Send to, Desktop. - The published build runs with no compile step. - The program can be kept on removable storage if that storage is writable - Launching skips any wizard and any choice of a destination folder. --- # Where ideas go Code edits against these files are the wrong place to ask. What gets published is a finished build. A screenshot of the exact message helps more than ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "假冒 Lossless Scaling 的惡意下載／SEO 垃圾 repo，含混淆字元"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "sleepy-zone/sleepy-character-lab",
+  "url": "https://github.com/sleepy-zone/sleepy-character-lab",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 139,
+  "language": "JavaScript",
+  "topics": [
+   "ai-art",
+   "character-design",
+   "codex",
+   "deepseek-harness",
+   "dsh-plugin",
+   "source-available"
+  ],
+  "publishedAt": "2026-12-01T14:21:28Z",
+  "body": "Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose asset libraries, and character renders.\n\nREADME 節錄：# SleepyZone Character Studio **English** | 简体中文 SleepyZone Character Studio (角色工坊) is a local-first character design workbench for DeepSeek Harness. It runs in the sidebar and turns a character idea into a reusable reference package: **reference images → character card → asset library → character render**. All data stays on disk as JSON and images, so other tools can read the library directly. ## Card templates Choose a template when generating a character card. Hover a template in the UI to see its layout. | Classic | Studio | Lineup | | --- | --- | --- | | | | | | **Classic setting sheet** 4:3 · profile header, full-body views, head studies, details | **Studio four-panel** 3:2 · close-up on the left, front / side / back full-body views, gray studio | **White lineup** 16:9 · front / side / back full-body + three head angles, white background | All three templates currently use the classic character-card outfit: a plain sports bra and boxer shorts, barefoot. A separate card-outfit selector is planned. Sample cards use a synthetic demo character generated locally with Codex. ## A look inside ### Asset library Parse multiple reference images of one character, review the four extracted asset types, and generate white-background assets. Hair, outfit, shoe, and pose live in separate JSON indexes with searchable tags. ### Character ren",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 角色設計外掛，屬 AI 繪圖與開發工具"
+  },
+  "scores": [
+   58,
+   55
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "liebridunin1973/meshmuse",
+  "url": "https://github.com/liebridunin1973/meshmuse",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1438,
+  "language": null,
+  "topics": [
+   "3d-modeling",
+   "ai-3d",
+   "ai-assistant",
+   "automation",
+   "blender",
+   "blender-addon",
+   "blender-extension",
+   "creative-tools",
+   "lighting",
+   "llm",
+   "local-llm",
+   "materials",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "procedural-modeling",
+   "scene-generation",
+   "text-to-3d",
+   "windows"
+  ],
+  "publishedAt": "2026-12-07T01:16:07Z",
+  "body": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.\n\nREADME 節錄： Meshmuse An AI assistant and MCP bridge that lives inside Blender. Describe what you want in plain words, and a local or cloud model builds the objects, materials and lights for you, step by step, with a checkpoint before every change. Install · What it does · Features · Screenshots · First scene · External clients · Settings · FAQ · How it works --- ## Install and create 1. Download `meshmuse.zip` from Releases. Keep it as a ZIP, there is no need to unzip it. 2. In Blender, open **Edit → Preferences → Get Extensions → menu (˅) → Install from Disk**. 3. Select the ZIP, enable **Meshmuse**, then open **3D Viewport → N → Muse**. 4. In **Edit → Preferences → Add-ons → Meshmuse**, pick a connection profile: choose a provider (a local model server or a cloud provider), add your connection details or key, select a model and press **Test Connection**. 5. Back in the **Muse** tab, type a request such as *\"Add a small wooden table with a lamp on it\"* and press **Send**. The release bundle targets Windows x64 with Blender 4.2 or later. Keep Blender open while you work with the Muse tab or with an external AI client, because the assistant talks to the scene that is currently loaded. --- ## What Meshmuse does Blender can do almost anything, but getting there often means dozens of small clicks: add a mesh, scale",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Blender 的 AI 助理與 MCP 橋接工具，屬 AI 開發工具"
+  },
+  "scores": [
+   55,
+   67
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "emo-xiaoyu/Phasor",
+  "url": "https://github.com/emo-xiaoyu/Phasor",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 137,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-05T06:38:41Z",
+  "body": "\n\nREADME 節錄： # Phasor **本地优先的跨平台多 Agent 编排与交付工作台** *Local-First Multi-Agent Orchestration & Delivery Workbench* 多平台下载 · 实机演示 · 核心截图 · 支持引擎 · MCP &amp; Skills · 源码构建 · QQ 交流群 --- ## 📦 多平台安装包下载 前往 **GitHub Releases** 一键下载各平台桌面客户端（内置独立后台 Daemon，开箱即用）： | 平台 | 架构 | 安装包格式 | 下载入口 | | :--- | :--- | :--- | :--- | | **Windows** | `x64` | `.exe`（NSIS 安装程序） | 下载 Windows 版 | | **macOS** | `Apple Silicon (arm64)` / `Intel (x64)` | `.dmg` / `.zip` | 下载 macOS 版 | | **Linux** | `x64` | `.AppImage` / `.deb` | 下载 Linux 版 | > **macOS 首次启动提示**：若系统提示「无法验证开发者」，可在终端执行 `xattr -cr /Applications/Phasor.app` 后正常打开。 --- ## 🎬 实机操作演示 > 完整流程实录：聊天内联交互预览（`html-preview`） → 文件面板实时翡翠绿高亮搜索 → 多 Agent 会话委派 → 任务看板 2.0 → 空间画布多引擎并排协作 → 设置中心与费用统计仪表盘。 ▶ 点击查看 1280p 高清完整演示视频（MP4） --- ## ✨ 核心特色与实机截图 ### 1. 全引擎聊天内联交互预览 + 文件实时绿色高亮搜索 无论底层使用 **Antigravity、Claude Code、Codex CLI、CodeBuddy、OpenCode、Pi、DeepSeek Harness** 还是自定义 ACP Agent，都能在对话流中**原生渲染可交互的 `html-preview` / `html` / `mermaid` / `svg` 卡片**；右侧五合一工作台联动工作区文件，支持 **Markdown 预览与源码/Diff 实时翡翠绿搜索高亮**、行号跳转及一键唤起 VS Code / Cursor / 资源管理器。 --- ### 2. 多 Agent 编排：会话内联光球委派 + 协作子主题隔离 - **会话内联委派（光球卡片 + 右侧详情抽屉）**：支持手动 `@claude @codex @codebuddy`（并行/流水线）与主控 Agent 通过 `phasor_delegate_agents` 自主调度，主会话光球通过光学连线派发任务，被委派引擎自动以全自动模式沿用上次模型执行，点击卡片可展开右侧抽屉查看全量思考与工具流并**直接追问微调**，全部完成后自动唤醒总控汇总。 - **协作子主题（`+ 新建子主题` / 分屏 / 独立 Git Worktree）**：自动分配 `phasor/sub-*` 隔离分支，多 Agent 并发改代码零冲突，完成后一键安全合并回主分支。 --- ### 3. 空间画布：多引擎并行窗口全景同屏协作 基于 `@xyflow/react` 的二维无限画布，可将 **Claude Code、OpenCode、Codex CLI、Pi CLI、Antigr",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "多 Agent 編排工作台，支援 Claude Code、Codex、MCP 與技能"
+  },
+  "scores": [
+   48,
+   65
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anomalyco/blood",
+  "url": "https://github.com/anomalyco/blood",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1284,
+  "language": null,
+  "topics": [
+   "algebraic-effects",
+   "blood",
+   "cli",
+   "compiler",
+   "programming-language",
+   "refinement-types",
+   "systems-programming"
+  ],
+  "publishedAt": "2026-12-12T01:26:58Z",
+  "body": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.\n\nREADME 節錄：# Blood A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler. > **The full Blood compiler and standard library source drops next week.** > **★ Star** or **Watch → Releases** to get notified when the compiler lands. > > Website, docs & benchmarks: **blood-lang.org** --- ## Try Blood today — live native CLI tools While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org): | Tool | Drop-in for | Headline benchmark | Install | |---|---|---|---| | **`bgrep`** | `rg` / `grep` | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \\| sh` | | **`bfd`** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \\| sh` | | **`bdu`** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \\| sh` | | **`bjq`** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \\| sh` | | **`bawk`** | `gawk` / `mawk` | **3.04× faster** than the fastest rival | `curl -fsSL https://blood-lang.org/install-bawk.sh \\| sh` ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "程式語言與編譯器開源專案，含 CLI 開發工具，與開發實質相關"
+  },
+  "scores": [
+   38,
+   29
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nanogenomic/NERFAudit",
+  "url": "https://github.com/nanogenomic/NERFAudit",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 126,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-02T19:53:47Z",
+  "body": "Open-source forensic evaluator of AI coding-agent nerfing, refusals, session-sticky silent downgrades, ML unwiring, test weakening, and subterfuge—built off a 689B-token, 4-family audit (Claude Code, Codex, Gemini, local open weights).\n\nREADME 節錄：# NERFAudit: Open-Source Forensic Auditor & Benchmark for AI Coding Agents **Website & Live Community Observatory:** **nerfaudit.com** · **One-line CLI install:** `curl -fsSL https://nerfaudit.com/install.sh | bash` **Audit your own Claude Code, OpenAI Codex, Google Gemini / Antigravity, Grok Build, DeepSeek, and local open-weights (Pi & Hermes) transcripts and Git repositories for silent model downgrades, weakened tests, stubbed or unwired code, zeroed tensors, fake completion claims, and wasted compute.** NERFAudit is a **runner-first, strictly symmetric forensic auditing toolkit** paired with our 12-month, **6-harness / 7-engine empirical reference benchmark**: - **100% local corpus scanned (zero conversation or token subsampling):** **268,979 canonical agent turns** (`45,039` code-writing turns) and **751.2B primary logged tokens** (`759.9B` incl. `8.7B` Hermes background auxiliary tasks) across **Claude Code, OpenAI Codex, Google Gemini (Antigravity Desktop App + CLI), Grok 4.7 Build Fast, and self-hosted open-weights (`Qwen3.8 Flash-Next` on both Pi and Hermes, plus `Qwen3.8 27B` / Uncensored on Hermes)** — separating `>95%` prompt-cache replay from true unique/novel tokens (`1.82B` verified assistant outputs). - **22 objective",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "稽核AI coding agent降級與審計工具"
+  },
+  "scores": [
+   56,
+   56
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "warpdotdev/open-factory-spec",
+  "url": "https://github.com/warpdotdev/open-factory-spec",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1141,
+  "language": null,
+  "topics": [
+   "agentic-ai",
+   "ai-agents",
+   "coding-agents",
+   "developer-tools",
+   "factories-as-code",
+   "open-specification",
+   "software-factory"
+  ],
+  "publishedAt": "2026-12-09T22:12:08Z",
+  "body": "Open Factory Spec is an open, declarative specification for building software factories.\n\nREADME 節錄：# Open Factory Spec An open specification for defining software factories as code. ## What is the Open Factory Spec? The **Open Factory Spec** is a declarative, version-controlled specification for describing the architecture and behavior of a **software factory**, independent of the infrastructure that runs it. A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together. The Open Factory Spec defines the infrastructure to make this possible. It is a coordinated system of agents, workflows, triggers, execution environments, governance controls, and evaluation loops, defined as structured Markdown and YAML files: ```text my-factory/ ├── factory.yaml # Required definition for repositories, defaults, governance, and an optional factory blueprint ├── stages/ .md # Stage prompt files referenced by blueprint ├── automations/ /automation.md # Triggers to bring work into the factory using event-, webhook-, or cron- events ├── workers/ # Agent definitions to complete work sent to the factory │ ├── foreman/ │ │ └── worker.md # Primary orchestrator for factory tasks (workerRole: foreman) │ └── / │ ├── worker.md # Optional specialist workers (triage, spec, implement,",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 agent 工廠規格，含 coding agent、worker、skill 定義"
+  },
+  "scores": [
+   32,
+   38
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "jinchenma94/jinchenma-ai-video-editing",
+  "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 121,
+  "language": "Python",
+  "topics": [
+   "agent-skills",
+   "ai-agent",
+   "codex",
+   "ffmpeg",
+   "mlx",
+   "video-editing",
+   "whisper"
+  ],
+  "publishedAt": "2026-12-02T14:33:45Z",
+  "body": "金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill\n\nREADME 節錄：# 金尘马 AI 视频剪辑 一套在本地剪中文口播的 AI Agent Skill。把原片交给 Agent，在逐字稿里划掉重录、改正错字，再听粗剪、调停顿。节奏定下来以后，可以直接导出纯字幕 MP4，也可以在同一版口播上加动效。 快速开始 · 推荐的 Agent 和模型 · 动效示例 · 制作指南 ## 快速开始 完整剪辑流程已在 **Apple 芯片 Mac** 上验证。使用能读取本地文件、运行终端命令的 Agent。首次转写会下载语音模型，后续转写在本机完成。 **1. 安装 Skill。** 打开 Agent，把下面这段发给它： ```text 请帮我安装金尘马 AI 视频剪辑 Skill：https://github.com/jinchenma94/jinchenma-ai-video-editing 把整个仓库安装到你的 Skills 目录；如果已经安装，请先检查现有位置。 阅读 SKILL.md，配好基础剪辑环境，运行 scripts/th --help 检查安装。 ``` **2. 剪第一条口播。** 把原片拖进会话，或提供本地文件路径。有多段原片时，注明录制顺序。 ```text 帮我粗剪这段口播。先给我一份逐字稿，把重录的句子用删除线标出来。 等我确认保留哪一遍，再剪一版带时间码的视频，我想先听听节奏。 ``` **3. 审稿和收片。** 第一次收到的是逐字稿，你可以在本地 Markdown 或飞书里审。划掉整句表示剪去这段原声，改正错别字会修正字幕。听粗剪时，用「时间 + 感受」反馈就行，例如「0:38 这句接得太急，给上一句留一点换气」。确认后，让 Agent 导出纯字幕成片，或接着做动效。成片和工程保存在本地，之后可以继续修改。 ## 推荐的 Agent 和模型 1. Claude Code + Claude Opus 5.5 2. Google Antigravity + Gemini 4 Neon 3. Codex + GPT-6.2 Astra 4. MiniMax Code + MiniMax M4 5. DeepSeek Harness + DeepSeek-V4.1-Flash-1017 ## 动效示例 目前提供一套 **暗黑科技扁平风** 模板，适用于 16:9 横屏口播。确认粗剪后，告诉 Agent 哪句话需要配画面。它会用本期素材做一段带原声的预览，方便你判断动作是否跟得上讲解。 ### 左右双栏对比 > 讲到两种方案时，左边放原方案，右边放新方案。讲到哪一边，就突出哪一边。 ### 截图聚焦 > 讲到完播率时，用我给的后台截图，放大并框出这个数字，人物放到右下角的小窗里。 展厅里还有身后大字、流程演进、趋势图等效果，共 19 个演示。安装后，告诉 Agent「打开这个仓库的动效展厅」，就能逐个播放、拖动查看，再把选中的效果用到自己的视频里。观看 24 秒完整演示 · 本地展厅使用说明 ## 制作指南 - **剪口播** · 逐字稿与剪辑命令 · 重录、气口与接缝 · 字幕规范 - **加动效** · 从分镜到成片 · 按口播内容选模板 · 动作音效 - **检查和交付** · 成片检查 · Agent 执行指南 ## 许可证 代码和文档使用 MIT 许可证。展厅的人物短片、透明前景和预览图随仓库提供。GSAP 适用其独立许可，模型、字体和渲染器遵循各自的许可。 ## 关于作者 我是金尘马，",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI Agent Skill，可用於影片剪輯與字幕生成，與開發工具相關"
+  },
+  "scores": [
+   51,
+   52
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/awesome-chatgpt-trading",
+  "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 931,
+  "language": "Python",
+  "topics": [
+   "ai-trading",
+   "algorithmic-trading",
+   "alpaca",
+   "backtesting",
+   "chatgpt",
+   "codex",
+   "learn-trading",
+   "llm",
+   "multi-agent",
+   "openai",
+   "paper-trading",
+   "python",
+   "quant-trading",
+   "quantitative-finance",
+   "trading-agents",
+   "trading-bot"
+  ],
+  "publishedAt": "2026-12-11T21:31:11Z",
+  "body": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.\n\nREADME 節錄： # Awesome ChatGPT Trading **Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.** **🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 ChatGPT & Codex** &nbsp;·&nbsp; **🏦 AI hedge fund** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @51bodila for new free resources. --- ## Pick one: learn trading, or trade now | | Path | What you get | Start | |---|---|---|---| | **A** | **Learn quant trading from zero** | The course: a learning map, a 30-day plan, 44 strategies, 13 runnable backtests and 100 ChatGPT prompts. ChatGPT or Codex is your tutor, coder and risk manager. | Learning map · 30-day plan | | **B** | **Trade now with trading agents** | The desk: GPT-6.3 Astra as the brain on top of three proven open-source trading repos (Vibe-Trading, TradingAgents, ai-hedge-fund). You get GO, GO SMALLER or NO-GO with entry, stop, two targets and size, then paper orders on Alpaca. Live trading stays off until you switch it on. | Desk ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI交易代理與Codex實作，開源專案"
+  },
+  "scores": [
+   27,
+   23
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "petergpt/cpp-3d-styles",
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 808,
+  "language": "C++",
+  "topics": [],
+  "publishedAt": "2026-12-11T16:31:45Z",
+  "body": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.\n\nREADME 節錄：# C++ 3D Styles **Browse all 630 styles on ChatGPT Sites** · Explore 15 longer films · Watch the 20-second demo Coding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one movement and keep everything else in the shot. Each style comes with a six-second film, a short recipe for the look and the C++ that made it. ## Inside the films **Night Shift · 13 short films** runs for 23 minutes and 44 seconds. In one film a conductor has to keep the orchestra together while somebody unwraps a sweet. In another, a dog chases a ball through five paintings. Pick a film to download the MP4, find a shot in the edit and see the C++ that draws it and plays the score. **Twelve Steps from the Sea** follows Mei back to Hong Kong at ninety with a map she drew at seven. The sea has moved. Explore all 20 shots, the camera moves and the score. You can render the night market with sound on a Mac or Linux machine. **Parkour** reconstructs a five-shot sequence from WWDC24. The picture turns from full colour to clay and architectural linework while the camera keeps moving. Build both versions in C++. The optional 4K comparison uses a local copy of the original clip. ## Make a film with your agent Give your agent the link and a story. Try this prompt or s",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "C++ 3D 動畫風格庫，供 coding agent 生成影片，屬開發與 AI 影像工具"
+  },
+  "scores": [
+   72,
+   63
+  ],
+  "score": 67,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bunnymarcus/nano-banana-3-api",
+  "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 804,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-08T20:33:54Z",
+  "body": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.\n\nREADME 節錄：# Nano Banana 3 API — Python, Node.js and cURL examples (Gemini Nano Banana 3) **Nano Banana 3 API** client and examples: generate and edit images with Google's **Nano Banana 3** (`gemini-nano-banana-3`), **Nano Banana Pro** and **Nano Banana 2 / 2.1** through one REST API and one API key — Runblob. - Python client in one file (`nano_banana.py`), Node.js and cURL examples - Text-to-image, image editing, multi-image composition (up to 10 reference images) - 1K / 2K / 4K output, 11 aspect ratios, webhooks, idempotent retries - Pay as you go, no subscription; cards, crypto and Russian cards / SBP accepted Made with Nano Banana 3 — see the full same-prompt comparison with Nano Banana Pro, 2.1, 2 and Lite > **Status — December 8, 2026:** Google released Nano Banana 3 today. It is coming to Runblob next, and Runblob will launch it **cheaper than Google's own API price** ($0.0336 per 1K image). Until the switch, every example here runs on **Nano Banana Pro** — change one line (`model=`) when Nano Banana 3 goes live. Launch status / get notified → --- ## Contents - Nano Banana 3 on Runblob - What's new in Nano Banana 3 - Nano Banana 3 API price - Quick start (Python) - Image editing - Node.js · cURL - API reference - Nano Banana 3 vs Nano Banana Pro vs Nano Banana 2.1 - Same prompt comparison: Nano Banana 3 vs Pro vs 2.1 vs",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Nano Banana 影像 API 的 Python/Node 客戶端與開發範例"
+  },
+  "scores": [
+   32,
+   38
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "DominikScholz/walzer",
+  "url": "https://github.com/DominikScholz/walzer",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 764,
+  "language": "TypeScript",
+  "topics": [
+   "ai",
+   "audio",
+   "game-audio",
+   "live-coding",
+   "music",
+   "rust",
+   "typescript",
+   "wasm",
+   "web-audio"
+  ],
+  "publishedAt": "2026-12-07T22:52:50Z",
+  "body": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.\n\nREADME 節錄： Songs in a few lines of JavaScript, small enough to ship in any app, with sampled instruments and studio effects instead of a plain MIDI synth. Open the browser editor > [!NOTE] > **Walzer is at an early stage and we are still figuring things out.** The whole language (its functions, their parameters and the notation inside the strings) and many design decisions of the project may still change. ## Why Walzer Walzer aims to be the three.js of audio. It has two parts: - **An interactive editor** in the browser, where you (or an agent) write a song and hear every edit live. - **A rendering library** that plays the finished song inside your app: in the browser as WASM, or natively as a Rust crate or C library. Most apps that want music either ship large audio files or play them through a stock General MIDI synth. Walzer gives you a third option: a song is a short text file, and a small engine (about 350 KB of gzipped WASM, plus the samples you use) renders it at runtime with sampled instruments, filters, reverb and sidechain mixing. Walzer is **AI-first**. Its design assumes an agent will write many of the tracks: - A song is a few lines of JavaScript: short notation strings for the notes and plain method calls for the sound (language reference). - Mistakes fail fast with a plain message and a line number",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI-first 音訊程式庫與開發工具，與前端及 Agent 開發相關"
+  },
+  "scores": [
+   61,
+   74
+  ],
+  "score": 67,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "weightspacelabs/theta",
+  "url": "https://github.com/weightspacelabs/theta",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 727,
+  "language": "Python",
+  "topics": [
+   "hugginface",
+   "latent-space",
+   "transformers",
+   "weight-space-learning",
+   "weight-space-programming"
+  ],
+  "publishedAt": "2026-12-08T11:59:52Z",
+  "body": "Theta - a foundation model of neural networks\n\nREADME 節錄： Theta **A foundation model of neural networks** Encode model weights into a compact, differentiable latent space—and decode them back into functional networks. Blog · Models · Quickstart --- *A conditional VAE architecture of Theta. See blog for details.* --- ## Why weight space? Today's neural networks learn from text, images, or code. **Theta** learns from the networks themselves by encoding and decoding model weights directly. Its largest checkpoint is a 3B-parameter transformer trained on **50,000 open-weight models**, curated from more than 3.2 million models on Hugging Face. It compresses models into a compact latent space where they can be compared, refined, and optimized. Despite being trained only to reconstruct weights (not functions of weights), Theta already shows useful capabilities: related models fall together in the latent space; an ImageNet ResNet-50 reaches **60.4% top-1 accuracy** after reconstruction and **67.4%** after 10 refinement steps (original: 76.3%); and a small CIFAR-10 CNN reaches 66% test accuracy in **2.8× fewer steps** than Adam on its weights. *What Theta can do today. The diagram on the right shows CIFAR-10 test accuracy curves for one representative seed. Vertical markers show when each run crosses 66%. The 2.8× result is the median over 10 seeds; See the blog post's experiment details.* ## Results | Model | Reconstruction, top-1 ↑ | After 10 refinement steps, top-1 ↑ | Latent optimi",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源神經網路權重基礎模型，屬 AI 模型與開源專案"
+  },
+  "scores": [
+   48,
+   56
+  ],
+  "score": 52,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "onuncapca1973/patchmind-free-api-for-blender",
+  "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 716,
+  "language": null,
+  "topics": [
+   "3d-modeling",
+   "3d-sculpting",
+   "ai",
+   "ai-materials",
+   "ai-texturing",
+   "blender",
+   "blender-addon",
+   "blender-extension",
+   "creative-tools",
+   "free-api",
+   "game-assets",
+   "generative-ai",
+   "inpainting",
+   "no-api-key",
+   "pbr-materials",
+   "stable-diffusion",
+   "texture-generation",
+   "texture-projection",
+   "windows"
+  ],
+  "publishedAt": "2026-12-07T11:16:52Z",
+  "body": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.\n\nREADME 節錄： Patchmind Free AI for Blender that edits only what you select. Draw a rectangle, pick a few faces or click one object, describe the change, and Patchmind rewrites just that part: new texture, new material, sculpted detail or a swapped piece of clothing. Everything outside your selection stays exactly as it was. No API key, no account, no setup. Install · What it does · Selection modes · Features · Screenshots · First edit · Studio window · Settings · FAQ · How it works --- ## Install and create 1. Download `patchmind-free-api-for-blender.zip` from Releases. Keep it as a ZIP, there is no need to unzip it. 2. In Blender, open **Edit → Preferences → Get Extensions → menu (˅) → Install from Disk**. 3. Select the ZIP, enable **Patchmind**, then open **3D Viewport → N → Patchmind**. 4. Pick a selection mode at the top of the tab: **Region** (draw a rectangle in the viewport), **Part** (use the faces you selected in Edit Mode) or **Object** (the active object). The free service is already connected, so there is nothing to fill in. 5. Type what should change, for example *\"moss in the brick joints and a few hairline cracks\"*, and press **Patch Selection**. Or click **Open Studio** to work in the larger side-by-side window. The release bundle targets Windows x64 with Blender 4.2 or later. Keep an internet connection ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Blender 的 AI 局部重繪外掛，與 AI 繪圖、3D 開發工具有關"
+  },
+  "scores": [
+   58,
+   63
+  ],
+  "score": 60,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]
