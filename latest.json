@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T10:07:58.604Z",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T10:53:37.910Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,69 +9,12 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "630 種 C++ 3D 動畫風格庫",
-   "summary": "petergpt/cpp-3d-styles 收錄 630 種動畫風格與 15 部較長短片，每種風格都附六秒影片、風格做法簡述和繪製它的 C++ 程式碼。",
-   "why": "挑一種喜歡的風格，改動作時間或場景的 C++ 程式，就能做出自己的 3D 短片。",
-   "url": "https://github.com/petergpt/cpp-3d-styles",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 808,
-   "score": 67,
-   "scores": [
-    72,
-    63
-   ],
-   "originalTitle": "petergpt/cpp-3d-styles",
-   "related": []
-  },
-  {
-   "title": "幾行 JS 寫歌的 Walzer",
-   "summary": "Walzer 是 MIT 授權的音訊工具，用幾行 JavaScript 寫歌，再用小型 Rust/WASM 引擎在 app 內播放。",
-   "why": "幫網頁小遊戲配樂時，只要放一段短文字，不用塞大音檔。",
-   "url": "https://github.com/DominikScholz/walzer",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 764,
-   "score": 67,
-   "scores": [
-    61,
-    74
-   ],
-   "originalTitle": "DominikScholz/walzer",
-   "related": []
-  }
- ],
+ "items": [],
  "nearMiss": [
   {
    "title": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "score": 65,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "score": 62,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "score": 61,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "joeseesun/qiaomu-ui-learn-agy",
-   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
-   "score": 61,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "liebridunin1973/meshmuse",
-   "url": "https://github.com/liebridunin1973/meshmuse",
-   "score": 61,
    "source": "GitHub 新專案"
   }
  ],
@@ -92,13 +35,13 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 1,
+    "count": 2,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 9,
+    "count": 12,
     "error": null
    },
    {
@@ -128,29 +71,25 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 1,
+    "count": 0,
     "error": null
    }
   ],
-  "candidates": 48,
-  "prefilterPass": 42,
-  "scored": 42,
-  "picked": 2,
+  "candidates": 49,
+  "prefilterPass": 20,
+  "scored": 20,
+  "picked": 0,
   "llm": {
-   "calls": 68,
-   "failures": 12,
-   "byRoute": {
-    "owob:deepseek-v4.1-flash": 37,
-    "owob:glm-5.3-flash": 16,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
-   },
-   "tokens": 72789
+   "calls": 15,
+   "failures": 15,
+   "byRoute": {},
+   "tokens": 0
   }
  }
 }
