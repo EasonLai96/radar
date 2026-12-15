@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T10:53:37.910Z",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T16:55:10.970Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,12 +9,70 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
+ "items": [
+  {
+   "title": "DroidPod 把閒置 Android 變 AI 代理手機",
+   "summary": "DroidPod 是開源 Android App，裝一個 APK、不用電腦也不用 root，就能把備用手機變成遠端 MCP 伺服器，讓 AI 代理開 App、讀畫面、回通知。",
+   "why": "你可以拿舊手機讓 AI 代理幫忙讀通知、回訊息，當作自己機器人專案的實體手機端。",
+   "url": "https://github.com/HyunSeob/droidpod",
+   "source": "GitHub Agent 技能",
+   "alsoFrom": [],
+   "stars": 346,
+   "score": 69,
+   "scores": [
+    67,
+    72
+   ],
+   "originalTitle": "HyunSeob/droidpod",
+   "related": []
+  },
+  {
+   "title": "MacBook 動作感測器能讀出按鍵",
+   "summary": "GitHub 專案 keytremor 展示如何用 MacBook 內建動作感測器讀取鍵盤按鍵，在 Hacker News 拿到 433 分、139 則留言。",
+   "why": "讀它的 repo，了解感測器資料如何洩漏打字內容，學習側通道攻擊的思路。",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "comments": "https://news.ycombinator.com/item?id=50896804",
+   "source": "Hacker News",
+   "alsoFrom": [],
+   "stars": null,
+   "score": 67,
+   "scores": [
+    67,
+    67
+   ],
+   "originalTitle": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "related": []
+  }
+ ],
  "nearMiss": [
   {
    "title": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "score": 65,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "adam0307a/freemux",
+   "url": "https://github.com/adam0307a/freemux",
+   "score": 64,
+   "source": "GitHub DSH 生態"
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "score": 63,
+   "source": "Hugging Face Blog"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+   "score": 62,
+   "source": "Hacker News"
+  },
+  {
+   "title": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "score": 62,
    "source": "GitHub 新專案"
   }
  ],
@@ -35,31 +93,31 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 2,
+    "count": 3,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 12,
+    "count": 14,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 2,
+    "count": 3,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 0,
+    "count": 3,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
@@ -71,25 +129,29 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 0,
+    "count": 10,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 0,
+    "count": 1,
     "error": null
    }
   ],
-  "candidates": 49,
-  "prefilterPass": 20,
-  "scored": 20,
-  "picked": 0,
+  "candidates": 60,
+  "prefilterPass": 51,
+  "scored": 51,
+  "picked": 2,
   "llm": {
-   "calls": 15,
-   "failures": 15,
-   "byRoute": {},
-   "tokens": 0
+   "calls": 137,
+   "failures": 12,
+   "byRoute": {
+    "owob:deepseek-v4.1-flash": 84,
+    "owob:glm-5.3-flash": 38,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
+   },
+   "tokens": 149427
   }
  }
 }
