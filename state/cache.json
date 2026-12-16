@@ -1,377 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
-  "v": {
-   "label": "PASS",
-   "reason": "探討 AI agent 記憶機制，屬 Agent 開發範疇"
-  },
-  "at": "2026-12-06T04:07:43.539Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/gamingwithhomie/larp": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源D3D12相容層專案，涉HLSL著色器與開發工具"
-  },
-  "at": "2026-12-06T04:07:44.672Z"
- },
- "prefilter:d2932bff:deepseek:https://openai.com/index/joint-statement-recent-advances-cryptography": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "密碼學政策聲明，屬一般科技新聞，與開發工具無關"
-  },
-  "at": "2026-12-06T04:07:44.813Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/minpeter/agent-iphone": {
-  "v": {
-   "label": "PASS",
-   "reason": "MCP/CLI 讓 Agent 控制 iPhone，與開發工具相關"
-  },
-  "at": "2026-12-06T04:07:45.724Z"
- },
- "prefilter:d2932bff:deepseek:https://toolbox.rss.here.now": {
-  "v": {
-   "label": "PASS",
-   "reason": "RSS 工具屬網頁與開發工具範疇，可作機器人抓取來源"
-  },
-  "at": "2026-12-06T04:07:46.664Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/5/datasette-agent": {
-  "v": {
-   "label": "PASS",
-   "reason": "SQLite 資料分析的 AI 助理工具，與開發工具實質相關"
-  },
-  "at": "2026-12-06T04:07:47.087Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/ethanplusai/designtaste": {
-  "v": {
-   "label": "PASS",
-   "reason": "網站設計靈感庫＋免認證 MCP，供 coding agent 參考視覺"
-  },
-  "at": "2026-12-06T04:07:47.139Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/openai/mcpfs": {
-  "v": {
-   "label": "PASS",
-   "reason": "OpenAI 開源 MCP 檔案系統工具，與 MCP 及開發工具直接相關"
-  },
-  "at": "2026-12-06T04:07:47.630Z"
- },
- "prefilter:d2932bff:deepseek:https://www.openbridge.no": {
-  "v": {
-   "label": "PASS",
-   "reason": "工業 UI 標準，與前端開發相關"
-  },
-  "at": "2026-12-06T04:07:49.098Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/5/datasette-llm": {
-  "v": {
-   "label": "PASS",
-   "reason": "Datasette 的 LLM 外掛開發工具"
-  },
-  "at": "2026-12-06T04:07:49.228Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
-  "v": {
-   "label": "PASS",
-   "reason": "AI 模型發現密碼學弱點，屬 AI 安全研究"
-  },
-  "at": "2026-12-06T04:07:49.682Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "AI倫理評論，與開發工具無實質關係"
-  },
-  "at": "2026-12-06T04:07:51.329Z"
- },
- "prefilter:d2932bff:deepseek:https://blog.ovalerio.net/archives/3359": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "行動作業系統政策評論，與開發工具無實質關聯"
-  },
-  "at": "2026-12-06T04:07:51.632Z"
- },
- "prefilter:d2932bff:deepseek:https://dreamstation.systems/personal/dkimdebian.html": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "資安歷史文，與 AI 及開發工具無實質關聯"
-  },
-  "at": "2026-12-06T04:07:52.794Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/rinbayconra1977/mit-institute-free-ai-api": {
-  "v": {
-   "label": "PASS",
-   "reason": "免費AI API聚合，與模型可用性相關"
-  },
-  "at": "2026-12-06T04:07:53.947Z"
- },
- "prefilter:d2932bff:deepseek:https://www.anthropic.com/news/joint-statement-cryptography": {
-  "v": {
-   "label": "PASS",
-   "reason": "AI 實驗室發布的模型能力相關聲明"
-  },
-  "at": "2026-12-06T04:07:53.968Z"
- },
- "prefilter:d2932bff:deepseek:https://www.int08h.com/post/how-cooked-are-your-keys": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "密碼學安全新聞，與AI開發工具無直接關聯"
-  },
-  "at": "2026-12-06T04:07:54.933Z"
- },
- "prefilter:d2932bff:deepseek:https://mistral.ai/products/vibe": {
-  "v": {
-   "label": "PASS",
-   "reason": "Mistral 推出的 coding agent 產品，與開發工具直接相關"
-  },
-  "at": "2026-12-06T04:07:55.100Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
-  "v": {
-   "label": "PASS",
-   "reason": "OpenSSH 屬開發者基礎工具，與寫程式環境相關"
-  },
-  "at": "2026-12-06T04:07:55.173Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/eslint/eslint/discussions/21626": {
-  "v": {
-   "label": "PASS",
-   "reason": "ESLint 是否用 Rust 重寫，屬開發工具與前端生態討論"
-  },
-  "at": "2026-12-06T04:07:56.214Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/AetherLabsAI/GameAnything": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源專案用 coding agent 自動生成遊戲 mod，符合開發工具與遊戲開發主題"
-  },
-  "at": "2026-12-06T04:07:56.409Z"
- },
- "prefilter:d2932bff:deepseek:https://tornikeo.com/your-attention-costs-100k": {
-  "v": {
-   "label": "UNKNOWN",
-   "reason": "僅有標題與HN連結，無內文可判斷是否與開發相關"
-  },
-  "at": "2026-12-06T04:07:57.020Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/DimitriFourny/vibeOS": {
-  "v": {
-   "label": "PASS",
-   "reason": "LLM 代理協作從零寫成的 Rust arm64 開源作業系統"
-  },
-  "at": "2026-12-06T04:07:57.757Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/VRonGitHub/RustCord": {
-  "v": {
-   "label": "PASS",
-   "reason": "Rust 開源輕量 Discord 客戶端，與開發工具及機器人生態相關"
-  },
-  "at": "2026-12-06T04:07:58.622Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/ibelick/skills": {
-  "v": {
-   "label": "PASS",
-   "reason": "Agent 技能集，前端 UI／設計開發工具"
-  },
-  "at": "2026-12-06T04:07:58.930Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/3kh0/portal-2": {
-  "v": {
-   "label": "PASS",
-   "reason": "遊戲引擎與關卡編輯器原始碼，屬遊戲開發範疇"
-  },
-  "at": "2026-12-06T04:07:59.067Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/GTA-Vl-Port-PC/.github": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "假冒GTA下載的灌星/惡意軟體repo，與開發無關"
-  },
-  "at": "2026-12-06T04:08:00.643Z"
- },
- "scoreB:118d0780:glm:https://toolbox.rss.here.now": {
-  "v": 42,
-  "at": "2026-12-06T04:08:02.969Z"
- },
- "scoreB:118d0780:glm:https://github.com/minpeter/agent-iphone": {
-  "v": 35,
-  "at": "2026-12-06T04:08:04.199Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/5/datasette-agent": {
-  "v": 45,
-  "at": "2026-12-06T04:08:04.373Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/minpeter/agent-iphone": {
-  "v": 28,
-  "at": "2026-12-06T04:08:04.661Z"
- },
- "scoreB:118d0780:glm:https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
-  "v": 25,
-  "at": "2026-12-06T04:08:04.681Z"
- },
- "scoreA:118d0780:deepseek:https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
-  "v": 32,
-  "at": "2026-12-06T04:08:04.707Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/5/datasette-agent": {
-  "v": 58,
-  "at": "2026-12-06T04:08:05.188Z"
- },
- "scoreB:118d0780:glm:https://github.com/gamingwithhomie/larp": {
-  "v": 47,
-  "at": "2026-12-06T04:08:06.059Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/5/datasette-llm": {
-  "v": 18,
-  "at": "2026-12-06T04:08:07.330Z"
- },
- "scoreA:118d0780:deepseek:https://toolbox.rss.here.now": {
-  "v": 24,
-  "at": "2026-12-06T04:08:07.687Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/openai/mcpfs": {
-  "v": 50,
-  "at": "2026-12-06T04:08:08.571Z"
- },
- "scoreB:118d0780:glm:https://github.com/openai/mcpfs": {
-  "v": 67,
-  "at": "2026-12-06T04:08:08.690Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/gamingwithhomie/larp": {
-  "v": 38,
-  "at": "2026-12-06T04:08:08.942Z"
- },
- "scoreB:118d0780:glm:https://github.com/ethanplusai/designtaste": {
-  "v": 70,
-  "at": "2026-12-06T04:08:09.075Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/ethanplusai/designtaste": {
-  "v": 60,
-  "at": "2026-12-06T04:08:10.758Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/5/datasette-llm": {
-  "v": 30,
-  "at": "2026-12-06T04:08:11.441Z"
- },
- "scoreB:118d0780:glm:https://www.openbridge.no": {
-  "v": 25,
-  "at": "2026-12-06T04:08:11.730Z"
- },
- "scoreB:118d0780:glm:https://www.anthropic.com/news/joint-statement-cryptography": {
-  "v": 18,
-  "at": "2026-12-06T04:08:12.377Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
-  "v": 43,
-  "at": "2026-12-06T04:08:12.475Z"
- },
- "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
-  "v": 43,
-  "at": "2026-12-06T04:08:13.153Z"
- },
- "scoreB:118d0780:glm:https://github.com/rinbayconra1977/mit-institute-free-ai-api": {
-  "v": 8,
-  "at": "2026-12-06T04:08:13.993Z"
- },
- "scoreA:118d0780:deepseek:https://www.anthropic.com/news/joint-statement-cryptography": {
-  "v": 43,
-  "at": "2026-12-06T04:08:14.327Z"
- },
- "scoreA:118d0780:deepseek:https://www.openbridge.no": {
-  "v": 19,
-  "at": "2026-12-06T04:08:14.860Z"
- },
- "scoreB:118d0780:glm:https://mistral.ai/products/vibe": {
-  "v": 55,
-  "at": "2026-12-06T04:08:14.863Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/rinbayconra1977/mit-institute-free-ai-api": {
-  "v": 8,
-  "at": "2026-12-06T04:08:16.931Z"
- },
- "scoreB:118d0780:glm:https://github.com/eslint/eslint/discussions/21626": {
-  "v": 32,
-  "at": "2026-12-06T04:08:17.608Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/eslint/eslint/discussions/21626": {
-  "v": 40,
-  "at": "2026-12-06T04:08:18.558Z"
- },
- "scoreB:118d0780:glm:https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
-  "v": 45,
-  "at": "2026-12-06T04:08:18.822Z"
- },
- "scoreB:118d0780:glm:https://github.com/AetherLabsAI/GameAnything": {
-  "v": 71,
-  "at": "2026-12-06T04:08:19.732Z"
- },
- "scoreB:118d0780:glm:https://tornikeo.com/your-attention-costs-100k": {
-  "v": 30,
-  "at": "2026-12-06T04:08:19.857Z"
- },
- "scoreA:118d0780:deepseek:https://tornikeo.com/your-attention-costs-100k": {
-  "v": 22,
-  "at": "2026-12-06T04:08:19.913Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/AetherLabsAI/GameAnything": {
-  "v": 63,
-  "at": "2026-12-06T04:08:21.344Z"
- },
- "scoreB:118d0780:glm:https://github.com/3kh0/portal-2": {
-  "v": 51,
-  "at": "2026-12-06T04:08:21.948Z"
- },
- "scoreB:118d0780:glm:https://github.com/DimitriFourny/vibeOS": {
-  "v": 55,
-  "at": "2026-12-06T04:08:23.344Z"
- },
- "scoreB:118d0780:glm:https://github.com/VRonGitHub/RustCord": {
-  "v": 42,
-  "at": "2026-12-06T04:08:23.699Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/DimitriFourny/vibeOS": {
-  "v": 62,
-  "at": "2026-12-06T04:08:24.247Z"
- },
- "scoreA:118d0780:deepseek:https://mistral.ai/products/vibe": {
-  "v": 35,
-  "at": "2026-12-06T04:08:25.109Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/3kh0/portal-2": {
-  "v": 55,
-  "at": "2026-12-06T04:08:25.564Z"
- },
- "scoreB:118d0780:glm:https://github.com/ibelick/skills": {
-  "v": 78,
-  "at": "2026-12-06T04:08:27.378Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/ibelick/skills": {
-  "v": 63,
-  "at": "2026-12-06T04:08:28.930Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
-  "v": 45,
-  "at": "2026-12-06T04:08:29.926Z"
- },
- "scoreA:118d0780:deepseek:https://github.com/VRonGitHub/RustCord": {
-  "v": 51,
-  "at": "2026-12-06T04:08:30.764Z"
- },
- "write:2d964375:claude:https://github.com/AetherLabsAI/GameAnything": {
-  "v": {
-   "title": "GameAnything：用對話把素材做成遊戲 mod",
-   "summary": "AetherLabsAI 的開源專案 GameAnything，讓 Claude Code 等 coding agent 把照片、影片、小說或電影，做成你已擁有遊戲的 mod，過程在瀏覽器裡聊天完成。",
-   "why": "可參考它「挑卡片、看試玩影片、再提修改」的流程，把小說或回憶做成 Minecraft 世界。"
-  },
-  "at": "2026-12-06T04:08:35.749Z"
- },
- "write:2d964375:claude:https://github.com/ibelick/skills": {
-  "v": {
-   "title": "ibelick 開源 UI 技能包",
-   "summary": "ibelick/skills 是 MIT 授權的技能包，收錄 14 個 agent 技能，含修無障礙、metadata 與動畫卡頓。",
-   "why": "做網頁小遊戲時，可請 agent 幫你檢查排版、無障礙與動畫卡頓。"
-  },
-  "at": "2026-12-06T04:08:42.804Z"
- },
  "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/6/datasette-apps": {
   "v": {
    "label": "PASS",
@@ -4031,5 +3658,491 @@
    "why": "讀它的 repo，了解感測器資料如何洩漏打字內容，學習側通道攻擊的思路。"
   },
   "at": "2026-12-15T16:55:10.970Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 秘密掃描新增偵測器，屬開發工具"
+  },
+  "at": "2026-12-16T10:14:43.524Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+  "v": {
+   "label": "PASS",
+   "reason": "NVIDIA 新模型發布，屬 AI 模型範疇"
+  },
+  "at": "2026-12-16T10:14:43.570Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/the-judgement-bubble": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "AI 评论文章，與開發工具無實質關係"
+  },
+  "at": "2026-12-16T10:14:43.874Z"
+ },
+ "prefilter:d2932bff:deepseek:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+  "v": {
+   "label": "PASS",
+   "reason": "Google DeepMind 的 AI 音樂生成模型發布"
+  },
+  "at": "2026-12-16T10:14:43.985Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/16/datasette": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源資料工具 Datasette 新版發布與 API 功能"
+  },
+  "at": "2026-12-16T10:14:44.340Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/icodehq/icode-dive": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 computer-use harness，整合多種 coding agent"
+  },
+  "at": "2026-12-16T10:14:44.870Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型 GPT-6.3 發布消息，與模型可用性相關"
+  },
+  "at": "2026-12-16T10:14:45.200Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱執行與開發工具外掛"
+  },
+  "at": "2026-12-16T10:14:46.123Z"
+ },
+ "prefilter:d2932bff:deepseek:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+  "v": {
+   "label": "PASS",
+   "reason": "Gemini 4 模型科研應用，屬 AI 模型消息"
+  },
+  "at": "2026-12-16T10:14:46.488Z"
+ },
+ "prefilter:d2932bff:deepseek:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI攻擊工具與技術債，屬開發安全議題"
+  },
+  "at": "2026-12-16T10:14:46.503Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/dynamic-weird-machine-programming": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI模型用於漏洞挖掘與安全評估，屬AI與開發工具"
+  },
+  "at": "2026-12-16T10:14:46.744Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot 程式代理加入密鑰掃描，屬開發工具"
+  },
+  "at": "2026-12-16T10:14:47.241Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/harbor": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI Agent 評測工具 Harbor 的技術報導"
+  },
+  "at": "2026-12-16T10:14:48.132Z"
+ },
+ "prefilter:d2932bff:deepseek:https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "課堂手機管理教育文章，與AI及開發無關"
+  },
+  "at": "2026-12-16T10:14:48.328Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openintelligence.foundation/protect-open-models": {
+  "v": {
+   "label": "PASS",
+   "reason": "開放權重模型政策，與AI開發相關"
+  },
+  "at": "2026-12-16T10:14:48.436Z"
+ },
+ "prefilter:d2932bff:deepseek:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+  "v": {
+   "label": "PASS",
+   "reason": "Google DeepMind 新 AI 決策模型發布"
+  },
+  "at": "2026-12-16T10:14:48.488Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot 模型下架，屬模型可用性與開發工具變動"
+  },
+  "at": "2026-12-16T10:14:49.296Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱外掛，開發工具"
+  },
+  "at": "2026-12-16T10:14:49.490Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/meesho-code-review-codex": {
+  "v": {
+   "label": "PASS",
+   "reason": "Codex SDK 做 AI 程式碼審查，與開發工具相關"
+  },
+  "at": "2026-12-16T10:14:49.636Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱工具開源發布"
+  },
+  "at": "2026-12-16T10:14:49.860Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+  "v": {
+   "label": "PASS",
+   "reason": "Gemini 模型發布與評測，與 AI 模型可用性相關"
+  },
+  "at": "2026-12-16T10:14:50.133Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/saadkamal/opensky": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源桌面 AI Agent 工具，與開發工具相關"
+  },
+  "at": "2026-12-16T10:14:50.685Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/15/datasette-secrets": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 外掛更新，屬開發工具與開源專案"
+  },
+  "at": "2026-12-16T10:14:51.194Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "企業資料落地合規公告，與開發實務無關"
+  },
+  "at": "2026-12-16T10:14:52.256Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/lostfnm/hotd0g": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 iOS 沙盒逃逸研究專案，技術實質、非灌水"
+  },
+  "at": "2026-12-16T10:14:53.217Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 企業版平台更新，屬開發工具範疇"
+  },
+  "at": "2026-12-16T10:14:53.837Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.health100.com/phr_privacy_policy": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "僅健康紀錄隱私政策，與開發工具無關"
+  },
+  "at": "2026-12-16T10:14:54.311Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/15/hn-50906511": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "僅為學習心態建議，無開發工具資訊"
+  },
+  "at": "2026-12-16T10:14:54.325Z"
+ },
+ "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50908326": {
+  "v": {
+   "label": "PASS",
+   "reason": "討論 vibecoded 內部工具與 AI 編碼實務"
+  },
+  "at": "2026-12-16T10:14:55.170Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.comma.ai/openpilot1.0": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenPilot 是開源自駕專案，涉及 AI 視覺模型與開發平台"
+  },
+  "at": "2026-12-16T10:14:55.195Z"
+ },
+ "prefilter:d2932bff:deepseek:https://jo3-l.dev/posts/chonky-sdk": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI SDK 對 Go 二進位體積影響，屬開發工具"
+  },
+  "at": "2026-12-16T10:14:55.440Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 新增 Kimi 開源模型，與 coding agent 及模型可用性直接相關。"
+  },
+  "at": "2026-12-16T10:14:55.578Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/rfgplk/fibmalloc": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源記憶體配置器屬開發工具與開源專案"
+  },
+  "at": "2026-12-16T10:14:56.644Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
+  "v": {
+   "label": "PASS",
+   "reason": "談 AI 成本與依賴，涉及模型價格與可用性"
+  },
+  "at": "2026-12-16T10:15:01.438Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga": {
+  "v": 12,
+  "at": "2026-12-16T10:15:03.331Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga": {
+  "v": 18,
+  "at": "2026-12-16T10:15:03.402Z"
+ },
+ "scoreA:118d0780:deepseek:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+  "v": 28,
+  "at": "2026-12-16T10:15:03.649Z"
+ },
+ "scoreB:118d0780:glm:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+  "v": 14,
+  "at": "2026-12-16T10:15:03.804Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/16/datasette": {
+  "v": 35,
+  "at": "2026-12-16T10:15:03.951Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
+  "v": 18,
+  "at": "2026-12-16T10:15:03.983Z"
+ },
+ "scoreA:118d0780:deepseek:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+  "v": 41,
+  "at": "2026-12-16T10:15:05.303Z"
+ },
+ "scoreB:118d0780:glm:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+  "v": 42,
+  "at": "2026-12-16T10:15:05.585Z"
+ },
+ "scoreB:118d0780:glm:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+  "v": 28,
+  "at": "2026-12-16T10:15:06.016Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/16/datasette": {
+  "v": 36,
+  "at": "2026-12-16T10:15:06.191Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/icodehq/icode-dive": {
+  "v": 58,
+  "at": "2026-12-16T10:15:06.301Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/icodehq/icode-dive": {
+  "v": 60,
+  "at": "2026-12-16T10:15:06.397Z"
+ },
+ "scoreA:118d0780:deepseek:https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+  "v": 40,
+  "at": "2026-12-16T10:15:07.176Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
+  "v": 55,
+  "at": "2026-12-16T10:15:07.715Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+  "v": 50,
+  "at": "2026-12-16T10:15:08.061Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/index/dynamic-weird-machine-programming": {
+  "v": 40,
+  "at": "2026-12-16T10:15:08.855Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat": {
+  "v": 15,
+  "at": "2026-12-16T10:15:09.000Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+  "v": 39,
+  "at": "2026-12-16T10:15:09.127Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/index/dynamic-weird-machine-programming": {
+  "v": 42,
+  "at": "2026-12-16T10:15:09.172Z"
+ },
+ "scoreA:118d0780:deepseek:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+  "v": 25,
+  "at": "2026-12-16T10:15:09.978Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/harbor": {
+  "v": 31,
+  "at": "2026-12-16T10:15:10.540Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat": {
+  "v": 25,
+  "at": "2026-12-16T10:15:11.054Z"
+ },
+ "scoreB:118d0780:glm:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+  "v": 28,
+  "at": "2026-12-16T10:15:11.098Z"
+ },
+ "scoreB:118d0780:glm:https://openintelligence.foundation/protect-open-models": {
+  "v": 38,
+  "at": "2026-12-16T10:15:11.243Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/harbor": {
+  "v": 42,
+  "at": "2026-12-16T10:15:11.244Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+  "v": 40,
+  "at": "2026-12-16T10:15:11.432Z"
+ },
+ "scoreA:118d0780:deepseek:https://openintelligence.foundation/protect-open-models": {
+  "v": 35,
+  "at": "2026-12-16T10:15:11.812Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+  "v": 48,
+  "at": "2026-12-16T10:15:12.526Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": {
+  "v": 18,
+  "at": "2026-12-16T10:15:13.606Z"
+ },
+ "scoreB:118d0780:glm:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+  "v": 74,
+  "at": "2026-12-16T10:15:13.900Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": {
+  "v": 16,
+  "at": "2026-12-16T10:15:13.975Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
+  "v": 38,
+  "at": "2026-12-16T10:15:14.651Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
+  "v": 32,
+  "at": "2026-12-16T10:15:14.796Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+  "v": 66,
+  "at": "2026-12-16T10:15:14.818Z"
+ },
+ "scoreA:118d0780:deepseek:https://openai.com/business/customer-stories/meesho-code-review-codex": {
+  "v": 24,
+  "at": "2026-12-16T10:15:15.076Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot": {
+  "v": 28,
+  "at": "2026-12-16T10:15:15.448Z"
+ },
+ "scoreB:118d0780:glm:https://openai.com/business/customer-stories/meesho-code-review-codex": {
+  "v": 22,
+  "at": "2026-12-16T10:15:15.986Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
+  "v": 30,
+  "at": "2026-12-16T10:15:16.690Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot": {
+  "v": 36,
+  "at": "2026-12-16T10:15:17.109Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/saadkamal/opensky": {
+  "v": 66,
+  "at": "2026-12-16T10:15:17.860Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/15/datasette-secrets": {
+  "v": 18,
+  "at": "2026-12-16T10:15:18.246Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/saadkamal/opensky": {
+  "v": 68,
+  "at": "2026-12-16T10:15:18.274Z"
+ },
+ "scoreB:118d0780:glm:https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
+  "v": 28,
+  "at": "2026-12-16T10:15:19.025Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/15/datasette-secrets": {
+  "v": 25,
+  "at": "2026-12-16T10:15:19.139Z"
+ },
+ "scoreB:118d0780:glm:https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga": {
+  "v": 12,
+  "at": "2026-12-16T10:15:19.835Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/lostfnm/hotd0g": {
+  "v": 62,
+  "at": "2026-12-16T10:15:19.977Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga": {
+  "v": 15,
+  "at": "2026-12-16T10:15:20.341Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/lostfnm/hotd0g": {
+  "v": 42,
+  "at": "2026-12-16T10:15:21.956Z"
+ },
+ "scoreB:118d0780:glm:https://news.ycombinator.com/item?id=50908326": {
+  "v": 26,
+  "at": "2026-12-16T10:15:22.312Z"
+ },
+ "scoreB:118d0780:glm:https://blog.comma.ai/openpilot1.0": {
+  "v": 34,
+  "at": "2026-12-16T10:15:22.317Z"
+ },
+ "scoreA:118d0780:deepseek:https://news.ycombinator.com/item?id=50908326": {
+  "v": 44,
+  "at": "2026-12-16T10:15:22.349Z"
+ },
+ "scoreA:118d0780:deepseek:https://blog.comma.ai/openpilot1.0": {
+  "v": 33,
+  "at": "2026-12-16T10:15:22.605Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/rfgplk/fibmalloc": {
+  "v": 25,
+  "at": "2026-12-16T10:15:23.196Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/rfgplk/fibmalloc": {
+  "v": 31,
+  "at": "2026-12-16T10:15:23.511Z"
+ },
+ "scoreA:118d0780:deepseek:https://jo3-l.dev/posts/chonky-sdk": {
+  "v": 43,
+  "at": "2026-12-16T10:15:24.368Z"
+ },
+ "scoreB:118d0780:glm:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+  "v": 52,
+  "at": "2026-12-16T10:15:25.665Z"
+ },
+ "scoreB:118d0780:glm:https://jo3-l.dev/posts/chonky-sdk": {
+  "v": 32,
+  "at": "2026-12-16T10:15:26.588Z"
+ },
+ "scoreA:118d0780:deepseek:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+  "v": 58,
+  "at": "2026-12-16T10:15:27.905Z"
+ },
+ "write:2d964375:claude:https://github.com/saadkamal/opensky": {
+  "v": {
+   "title": "Opensky：開源桌面 AI 代理",
+   "summary": "免費開源的桌面 AI 代理，支援 macOS、Windows、Linux，可用語音或文字開 App、點擊、打字，也能用 Ollama 離線跑。",
+   "why": "想學 AI 怎麼接語音、模型並操作視窗，可以讀原始碼，改成自己的助手。"
+  },
+  "at": "2026-12-16T10:15:41.763Z"
+ },
+ "write:2d964375:claude:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+  "v": {
+   "title": "Gemini Decision 2",
+   "summary": "Google 部落格發布《Gemini Decision 2》，附 Artificial Analysis 評測連結；HN 425 分。",
+   "why": "想挑模型做 Discord 機器人時，可先看這份評測連結再決定。"
+  },
+  "at": "2026-12-16T10:15:43.213Z"
  }
 }

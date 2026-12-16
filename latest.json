@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T16:55:10.970Z",
+ "generatedAt": "2026-12-16T10:15:43.213Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,46 +11,40 @@
  },
  "items": [
   {
-   "title": "DroidPod 把閒置 Android 變 AI 代理手機",
-   "summary": "DroidPod 是開源 Android App，裝一個 APK、不用電腦也不用 root，就能把備用手機變成遠端 MCP 伺服器，讓 AI 代理開 App、讀畫面、回通知。",
-   "why": "你可以拿舊手機讓 AI 代理幫忙讀通知、回訊息，當作自己機器人專案的實體手機端。",
-   "url": "https://github.com/HyunSeob/droidpod",
-   "source": "GitHub Agent 技能",
-   "alsoFrom": [],
-   "stars": 346,
-   "score": 69,
-   "scores": [
-    67,
-    72
-   ],
-   "originalTitle": "HyunSeob/droidpod",
-   "related": []
-  },
-  {
-   "title": "MacBook 動作感測器能讀出按鍵",
-   "summary": "GitHub 專案 keytremor 展示如何用 MacBook 內建動作感測器讀取鍵盤按鍵，在 Hacker News 拿到 433 分、139 則留言。",
-   "why": "讀它的 repo，了解感測器資料如何洩漏打字內容，學習側通道攻擊的思路。",
-   "url": "https://github.com/ds-kimi/keytremor",
-   "comments": "https://news.ycombinator.com/item?id=50896804",
+   "title": "Gemini Decision 2",
+   "summary": "Google 部落格發布《Gemini Decision 2》，附 Artificial Analysis 評測連結；HN 425 分。",
+   "why": "想挑模型做 Discord 機器人時，可先看這份評測連結再決定。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+   "comments": "https://news.ycombinator.com/item?id=50911482",
    "source": "Hacker News",
    "alsoFrom": [],
    "stars": null,
+   "score": 70,
+   "scores": [
+    66,
+    74
+   ],
+   "originalTitle": "Gemini Decision 2",
+   "related": []
+  },
+  {
+   "title": "Opensky：開源桌面 AI 代理",
+   "summary": "免費開源的桌面 AI 代理，支援 macOS、Windows、Linux，可用語音或文字開 App、點擊、打字，也能用 Ollama 離線跑。",
+   "why": "想學 AI 怎麼接語音、模型並操作視窗，可以讀原始碼，改成自己的助手。",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 1516,
    "score": 67,
    "scores": [
-    67,
-    67
+    66,
+    68
    ],
-   "originalTitle": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "originalTitle": "saadkamal/opensky",
    "related": []
   }
  ],
  "nearMiss": [
-  {
-   "title": "tiann/iDroid",
-   "url": "https://github.com/tiann/iDroid",
-   "score": 65,
-   "source": "GitHub 新專案"
-  },
   {
    "title": "adam0307a/freemux",
    "url": "https://github.com/adam0307a/freemux",
@@ -58,22 +52,22 @@
    "source": "GitHub DSH 生態"
   },
   {
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "score": 63,
-   "source": "Hugging Face Blog"
+   "title": "mirabase/mirabase",
+   "url": "https://github.com/mirabase/mirabase",
+   "score": 61,
+   "source": "GitHub DSH 生態"
   },
   {
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-   "score": 62,
-   "source": "Hacker News"
+   "title": "icodehq/icode-dive",
+   "url": "https://github.com/icodehq/icode-dive",
+   "score": 59,
+   "source": "GitHub DSH 生態"
   },
   {
-   "title": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "score": 62,
-   "source": "GitHub 新專案"
+   "title": "JazzuLu/agent-offload",
+   "url": "https://github.com/JazzuLu/agent-offload",
+   "score": 58,
+   "source": "GitHub Agent 技能"
   }
  ],
  "stats": {
@@ -105,7 +99,7 @@
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 3,
+    "count": 6,
     "error": null
    },
    {
@@ -117,13 +111,13 @@
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 5,
+    "count": 4,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 3,
     "error": null
    },
    {
@@ -135,23 +129,23 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 1,
+    "count": 3,
     "error": null
    }
   ],
   "candidates": 60,
-  "prefilterPass": 51,
-  "scored": 51,
+  "prefilterPass": 53,
+  "scored": 53,
   "picked": 2,
   "llm": {
-   "calls": 137,
+   "calls": 107,
    "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 84,
-    "owob:glm-5.3-flash": 38,
+    "owob:deepseek-v4.1-flash": 63,
+    "owob:glm-5.3-flash": 29,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
    },
-   "tokens": 149427
+   "tokens": 104125
   }
  }
 }
