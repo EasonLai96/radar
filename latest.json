@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T10:15:43.213Z",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T03:24:32.088Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,40 +11,67 @@
  },
  "items": [
   {
-   "title": "Gemini Decision 2",
-   "summary": "Google 部落格發布《Gemini Decision 2》，附 Artificial Analysis 評測連結；HN 425 分。",
-   "why": "想挑模型做 Discord 機器人時，可先看這份評測連結再決定。",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-   "comments": "https://news.ycombinator.com/item?id=50911482",
-   "source": "Hacker News",
+   "title": "DeskDive 開源桌面操作代理",
+   "summary": "DeskDive 是 Rust 寫的開源桌面代理，16.3 MB 單一執行檔，可接 DeepSeek、Ollama 等模型與 MCP。",
+   "why": "想在電腦上讓 AI 幫你操作視窗，可搭配 Ollama 離線跑。",
+   "url": "https://github.com/lymvista/DeskDive",
+   "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": null,
-   "score": 70,
+   "stars": 1294,
+   "score": 77,
    "scores": [
-    66,
-    74
+    77,
+    78
    ],
-   "originalTitle": "Gemini Decision 2",
+   "originalTitle": "lymvista/DeskDive",
    "related": []
   },
   {
-   "title": "Opensky：開源桌面 AI 代理",
-   "summary": "免費開源的桌面 AI 代理，支援 macOS、Windows、Linux，可用語音或文字開 App、點擊、打字，也能用 Ollama 離線跑。",
-   "why": "想學 AI 怎麼接語音、模型並操作視窗，可以讀原始碼，改成自己的助手。",
-   "url": "https://github.com/saadkamal/opensky",
+   "title": "用 Nano Banana 3 做真像素角色精靈圖",
+   "summary": "cayden970207/nb3-pixel-character-craft 是開源的 Nano Banana 3 Agent Skill，提供 12 種風格起手式與 CC0 人偶，能自動擷取並鏡像成可用於 Godot 4、Unity、Phaser 3 的精靈圖。",
+   "why": "做網頁小遊戲時，只要 1 次 1×4 生圖就能得到左右行走動畫，省下手繪時間。",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 1516,
-   "score": 67,
+   "stars": 961,
+   "score": 77,
    "scores": [
-    66,
-    68
+    72,
+    83
    ],
-   "originalTitle": "saadkamal/opensky",
+   "originalTitle": "cayden970207/nb3-pixel-character-craft",
+   "related": []
+  },
+  {
+   "title": "瀏覽器生成樹木的 TreeGen",
+   "summary": "TreeGen Studio 可在瀏覽器生成樹木與場景，內建 1,538 個模型，能匯出 GLB、FBX、OBJ 等格式，資料不上傳。",
+   "why": "做網頁小遊戲時，可快速產出樹木場景，再匯出到 Three.js 使用。",
+   "url": "https://github.com/SamG-Coder/ProcThreeTree",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 842,
+   "score": 72,
+   "scores": [
+    74,
+    70
+   ],
+   "originalTitle": "SamG-Coder/ProcThreeTree",
    "related": []
   }
  ],
  "nearMiss": [
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+   "score": 65,
+   "source": "Google DeepMind"
+  },
+  {
+   "title": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "score": 64,
+   "source": "GitHub 新專案"
+  },
   {
    "title": "adam0307a/freemux",
    "url": "https://github.com/adam0307a/freemux",
@@ -58,16 +85,10 @@
    "source": "GitHub DSH 生態"
   },
   {
-   "title": "icodehq/icode-dive",
-   "url": "https://github.com/icodehq/icode-dive",
-   "score": 59,
-   "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "JazzuLu/agent-offload",
-   "url": "https://github.com/JazzuLu/agent-offload",
-   "score": 58,
-   "source": "GitHub Agent 技能"
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+   "score": 60,
+   "source": "Hacker News"
   }
  ],
  "stats": {
@@ -87,37 +108,37 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 3,
+    "count": 1,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 14,
+    "count": 13,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 6,
+    "count": 9,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 4,
+    "count": 2,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
@@ -134,18 +155,18 @@
    }
   ],
   "candidates": 60,
-  "prefilterPass": 53,
-  "scored": 53,
-  "picked": 2,
+  "prefilterPass": 52,
+  "scored": 52,
+  "picked": 3,
   "llm": {
-   "calls": 107,
+   "calls": 108,
    "failures": 12,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 63,
-    "owob:glm-5.3-flash": 29,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 3
+    "owob:deepseek-v4.1-flash": 64,
+    "owob:glm-5.3-flash": 28,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4
    },
-   "tokens": 104125
+   "tokens": 115666
   }
  }
 }

@@ -1,0 +1,1571 @@
+[
+ {
+  "title": "walidboulanouar/freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 19566,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "claude",
+   "computer-use",
+   "desktop-agent",
+   "gemini",
+   "linux",
+   "llm",
+   "macos",
+   "mcp",
+   "open-source",
+   "openai",
+   "screen-agent",
+   "skydive-alternative",
+   "swift",
+   "swiftui",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-15T00:03:35Z",
+  "body": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nREADME 節錄： The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans. ## Install macOS 14 or later on Apple silicon; Intel Macs are not supported (see below). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the releases page. Special thanks to Star looot on GitHub One line in Terminal (checks the SHA-256 before it installs anything, no sudo): ```bash curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh ``` Homebrew is not published yet. Use the one-line installer or the DMG above. From source (needs the Command Line Tools, `xcode-select --install`, no Xcode, and Python 3.11+ or uv): ```bash git clone https://github.com/walidboulanouar/freefall && cd freefall make app # Python brain in .venv + Freefall.app, one command open app/build/Freefall.app ``` **First open of the DMG.** Freefall is not signed with an Apple Developer ID yet, so macOS blocks the first open: 1. Drag Freefall to Applications and open it once. macOS says it cannot check it. 2. Open System Settings > P",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源語音螢幕 Agent，支援多模型"
+  },
+  "scores": [
+   54,
+   52
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "HKUDS/Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 8063,
+  "language": "JavaScript",
+  "topics": [
+   "agentic-ai",
+   "ai-agents",
+   "browser-games",
+   "edtech",
+   "game-based-learning",
+   "game-development",
+   "game-generation",
+   "llm",
+   "reinforcement-learning",
+   "rl-environment"
+  ],
+  "publishedAt": "2026-12-06T05:12:35Z",
+  "body": "Game-Anything: Play Games. Learn Anything\n\nREADME 節錄： English · 简体中文 Game-Anything: Play Games. Learn Anything Turn anything you want to learn into an interactive game—with AI. \"寓教于乐，玩中学，学中玩\" AGX: Agent-native Gaming Platform for Learning [][node-requirement] [][python-requirement] [][ci-workflow] [][project-license] [][gamehub] Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice ## Learn by Playing **Learn through play, and apply your knowledge in realistic interactive game environments.** - 🎮 **Learn through decisions:** Apply concepts directly instead of memorizing them. - ⚡ **Get immediate feedback:** See how each choice affects the outcome. - 🔁 **Improve through replay:** Experiment, adapt, and try different strategies. - 🧠 **No passive quizzes:** The knowledge is embedded in the rules of the game. Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons. Music Theory → Street Band Choose chords and discover how tonic, subdominant, and dominant functions shape a melody. Courtroom Evidence → Objection! Identify hearsay, leading questions, and relevance through courtroom play. ## What You Can Learn with Game-Anything Explore these subjects in 22 browser games. 🤖 Mathematics, AI and Computer Science 🚆 Transport and Urban Planning ⚛️ Physics and Engineering 🧬 Life Science and Medicine 🧪 Chemistry and Materials Science 🌍 Earth Science and Environmental Stu",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI Agent 互動遊戲學習專案，涉及遊戲開發與前端"
+  },
+  "scores": [
+   64,
+   51
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zeeekh35k/ai-trading-agent",
+  "url": "https://github.com/zeeekh35k/ai-trading-agent",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 100,
+  "language": "Python",
+  "topics": [
+   "ai-stock-picker",
+   "ai-stock-prediction",
+   "ai-stock-scanner",
+   "ai-trading-agent",
+   "algorithmic-trading",
+   "claude-code",
+   "factor-model",
+   "mcp",
+   "stock-picker",
+   "stock-scanner",
+   "stock-screener",
+   "us-stocks"
+  ],
+  "publishedAt": "2026-12-13T11:11:21Z",
+  "body": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.\n\nREADME 節錄： ⬆️ Open the analysis test system # AI Trading Agent **English** | **Website** | **Quick start** | **Commands** | **MCP** | **Screenshot** **AI trading agent for US stocks.** One CLI that screens, scans, picks and backtests — a stock scanner and a stock picker on top of a risk-aware trading engine, with an MCP server so Claude Code, Cursor and Codex can drive it. ```bash pip install ai-trading-agent ait screen --universe megacap --preset momentum -n 10 ``` ## Stock scanner Real output, 2026-12-13, `yfinance` data. Every row carries its factor score and the filters that let it through are printed above the table. ## What it does | Command | What you get | |---|---| | `ait screen` | Stock screener: rank a US universe on momentum, trend, stability, liquidity and reversal | | `ait scan-factors` | Stock scanner: same engine, its own verb | | `ait pick` | Stock picker: only the top N symbols, one per line | | `ait scan` | Today's signals for the watchlist (no account needed) | | `ait regime` | Market regime: VIX, term structure, fear & greed, breadth, FOMC/CPI windows | | `ait agents` | Paper-trading agents that run every trading day | | `ait research` | Point-in-time 2026 dataset, look-ahead checks, strategy experiments | | `ait mcp` | MCP server (",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源交易Agent含MCP伺服器，供Claude Code等使用"
+  },
+  "scores": [
+   41,
+   48
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "url": "https://news.ycombinator.com/item?id=50927980",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T23:44:46.000Z",
+  "body": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature. https://ccla.org/take-action/civil-liberties-alerts/bill-c-2... https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50927980 Points: 505 # Comments: 186",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "加拿大隱私法案政治新聞，非開發工具或AI技術"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Datasette Enrichments (Datasette Advent Day 16)",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T23:54:15.000Z",
+  "body": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 擴充套件，支援 Agent 自動配置資料轉換"
+  },
+  "scores": [
+   40,
+   55
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T12:20:44.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅標題與網址，無內文可判斷"
+  },
+  "scores": [
+   20,
+   22
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "body": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 模型與 Codex 實作案例"
+  },
+  "scores": [
+   20,
+   18
+  ],
+  "score": 19,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T20:03:38.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Google DeepMind 發布新 Gemini 模型，屬 AI 模型消息"
+  },
+  "scores": [
+   67,
+   64
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GitHub Copilot is now generally available in Xcode",
+  "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-17T01:09:56.000Z",
+  "body": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 整合 Xcode 的 coding agent 開發工具消息"
+  },
+  "scores": [
+   25,
+   24
+  ],
+  "score": 24,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://latent.space/p/dyno",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-17T02:22:56.000Z",
+  "body": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI模型用於生物設計，屬AI模型範疇"
+  },
+  "scores": [
+   22,
+   18
+  ],
+  "score": 20,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anomalyco/blood",
+  "url": "https://github.com/anomalyco/blood",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2277,
+  "language": null,
+  "topics": [
+   "algebraic-effects",
+   "blood",
+   "cli",
+   "compiler",
+   "programming-language",
+   "refinement-types",
+   "systems-programming"
+  ],
+  "publishedAt": "2026-12-12T01:26:58Z",
+  "body": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.\n\nREADME 節錄：# Blood A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler. > **The full Blood compiler and standard library source drops next week.** > **★ Star** or **Watch → Releases** to get notified when the compiler lands. > > Website, docs & benchmarks: **blood-lang.org** --- ## Try Blood today — live native CLI tools While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org): | Tool | Drop-in for | Headline benchmark | Install | |---|---|---|---| | **`bgrep`** | `rg` (ripgrep; `-E`/`-r` follow `rg`, not GNU `grep`) | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \\| sh` | | **`bfd`** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \\| sh` | | **`bdu`** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \\| sh` | | **`bjq`** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \\| sh` | | **`bawk`** | `gawk` / `mawk` | **3.04× faster** than the fastest rival | `curl -fsSL https:",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "程式語言與編譯器開源專案，含 CLI 開發工具，與開發實質相關"
+  },
+  "scores": [
+   38,
+   29
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "future-agi/omega",
+  "url": "https://github.com/future-agi/omega",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1487,
+  "language": "TypeScript",
+  "topics": [
+   "agent-framework",
+   "ai-agents",
+   "autonomous-agents",
+   "mcp",
+   "multi-agent",
+   "open-source",
+   "python",
+   "typescript"
+  ],
+  "publishedAt": "2026-12-10T07:24:56Z",
+  "body": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)\n\nREADME 節錄： Docs · Install · Quickstart · Code Examples · Evaluations · Comparisons · Architecture · Why Always Omega · Cookbook --- Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead. **Omega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve.** Give an agent — or an entire autonomous organization — a goal, connect your tools and memory, and let them plan, act proactively on schedules and live events, persist across crashes, collaborate as a team, self-improve on verified outcomes, and drive real outcomes continuously. **Python:** agents, tools and teams are defined in TypeScript (Node.js 22.18+). From Python, call a served Omega agent with the zero-dependency `omega-client` (`pip install omega-client`, against `omega serve`), or run an existing Python framework agent, such as a LangGraph graph, through the framework adapters. - **Goal-driven autonomy** — hand over an objective, budget, and guardrails; Omega decomposes the mission into parallel tracks,",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 TypeScript Agent 框架，含 MCP 與多代理"
+  },
+  "scores": [
+   39,
+   52
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "I don't want your goddamn Claude output",
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T23:28:40.000Z",
+  "body": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here. Comments URL: https://news.ycombinator.com/item?id=50927814 Points: 1049 # Comments: 479",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "HN 熱議 Claude 輸出氾濫，與 AI 協作開發文化相關"
+  },
+  "scores": [
+   38,
+   62
+  ],
+  "score": 50,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T22:17:40.000Z",
+  "body": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "xkcd 漫畫分享，非開發工具或模型資訊"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Hugging Face tokenizers 庫 v1.0 發布"
+  },
+  "scores": [
+   38,
+   56
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "body": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 安全審查 AI 工具實測案例，屬 Agent 開發應用"
+  },
+  "scores": [
+   8,
+   18
+  ],
+  "score": 13,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:00:35.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 模型資安應用，與開發相關"
+  },
+  "scores": [
+   35,
+   18
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+  "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T21:58:26.000Z",
+  "body": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post GitHub CLI: Expiring tokens by default for new sign-ins appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub CLI 開發工具登入權杖變更"
+  },
+  "scores": [
+   30,
+   34
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+  "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T05:10:37.000Z",
+  "body": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 模型 GPT-6.3 發布消息，與模型可用性相關"
+  },
+  "scores": [
+   55,
+   18
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "lostfnm/hotd0g",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2070,
+  "language": "Objective-C",
+  "topics": [],
+  "publishedAt": "2026-12-11T20:58:48Z",
+  "body": "\n\nREADME 節錄：# hotd0g ## TLDR Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.) Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health): - `/private/var/mobile/Containers` - `/private/var/mobile/Media` - `/private/var/mobile/Library` `siriactionsd` coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as `mobile` but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it. In the following I'll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in `PhotosFileProvider` to largely improve its impact. ## Background As you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that's not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to and returns a URL with the sandbox extension. A bookmark (`NSURL` bookmark data) is a table of records. What actually matters for us is the FileProvider identifier: ``` fp:/ / / / fp:/ /com.apple.CloudDocs.iCloudDriveFileProvider/ /__fp/fs/fileID(58147) ``` ` ` is Apple's integrity check on the",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 沙盒逃逸研究專案，技術實質、非灌水"
+  },
+  "scores": [
+   62,
+   42
+  ],
+  "score": 52,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "mirabase/mirabase",
+  "url": "https://github.com/mirabase/mirabase",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 400,
+  "language": "TypeScript",
+  "topics": [
+   "agent-memory",
+   "agentic-ai",
+   "ai-agents",
+   "ai-memory",
+   "claude-code",
+   "context-engineering",
+   "filesystem",
+   "knowledge-base",
+   "langchain",
+   "llm",
+   "llm-memory",
+   "long-term-memory",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "postgresql",
+   "rag",
+   "self-hosted",
+   "token-optimization",
+   "versioning"
+  ],
+  "publishedAt": "2026-12-07T09:34:39Z",
+  "body": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.\n\nREADME 節錄： **Mirabase is everything you need to give your agents better context: one open-source engine for versioned files, a knowledge base, long-term memory, and the Context Compiler—coherent across your agent network.** Claude Code, Codex and other clients share a Space over MCP or the REST API, each with its own permissions. Try it locally · Connect an agent · Deploy on a server · See how we measure it The memory graph in the local console ( mirabase web ), with sample data from an invented team. Install packages, connect an agent, check builds and join the community CLI, SDKs and API Downloads and image pulls Deployment and release verification TypeScript integrations on npm Python integrations on PyPI MCP servers and agent tools Connect to Mirabase Cloud Builds and contributions Community English · 简体中文 · Español · 日本語 · 한국어 · Deutsch · Français Website · Docs · Roadmap · Engineering Overview Suppose your team changes the release date in `launch.md` from Friday to Monday. The next agent can search the latest version, inspect the diff and call `POST /v2/retrieval/context` for cited passages within a token budget. Connect a language model to extract memories in the background, each linked to the source version and sentence. In a LoCoMo evaluation with Claude Haiku, the Context Compiler reduced average input per question from 31",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Agent 記憶與 MCP 上下文引擎，與 coding agent 開發直接相關"
+  },
+  "scores": [
+   70,
+   52
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T20:07:25.000Z",
+  "body": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 242 # Comments: 99",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Gemini 新模型發布，與 AI 模型可用性相關"
+  },
+  "scores": [
+   65,
+   56
+  ],
+  "score": 60,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "California Brown Pelican",
+  "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:35:00.000Z",
+  "body": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support . Tags: wildlife",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "野生動物觀察日誌，與 AI／開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Enterprise teams now support up to 15,000 members",
+  "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T21:24:56.000Z",
+  "body": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 席位與企業團隊管理更新"
+  },
+  "scores": [
+   19,
+   12
+  ],
+  "score": 15,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "url": "https://latent.space/p/harbor",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-15T21:51:03.000Z",
+  "body": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 評測工具 Harbor 的技術報導"
+  },
+  "scores": [
+   31,
+   42
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "lymvista/DeskDive",
+  "url": "https://github.com/lymvista/DeskDive",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1294,
+  "language": "Rust",
+  "topics": [
+   "codex",
+   "computer-use",
+   "computer-use-agent",
+   "deepseek",
+   "desktop-agent",
+   "desktop-automation",
+   "gemini-live",
+   "gui-agent",
+   "linux",
+   "macos",
+   "mcp",
+   "ollama",
+   "openai-skydive",
+   "rust",
+   "skydive",
+   "skydive-alternative",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-15T09:45:49Z",
+  "body": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.\n\nREADME 節錄： # DeskDive **16.3 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.** English | 简体中文 Download · Quick start · Models &amp; Cost · MCP · Safety · Benchmarks · FAQ Discussions · Contributing · Governance · Security · Website Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from capture frames, explicit `Confirm action?` gate on canvas reset, `10.74 ms` Stop ack, and `15.89 ms` Cancel ack. DeskDive compiles to a single **16.3 MB** native Rust binary with no Electron or Chromium shell. Local desktop operations run in milliseconds: **under 6 ms** 1080p capture (`5.74 ms` p50), **10–15 ms** real-desktop clicks and emergency stop (`10.74 ms`), **49 ms/step (~20 actions/sec)** full desktop control loops, and **under 25 ms/step (~40 steps/sec)** local GPU pointer control with `Dexter-1-0.8B` on an RTX 4090. Bring **any model** (`DeepSeek`, `Gemini 4 Live`, `Ollama`, local GPU workers, or any OpenAI-compatible API), or attach `deskdive mcp` straight to Claude Code, Codex, Cursor, or OpenCode. Common everyday tasks: - Ask by voice or text to inspect an open window, summarize a UI error, or fill out a form across desktop apps. - Point a coding agent at your live browser via MCP to reproduce a layout bug, apply a fix, and verify the rendered result",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面控制 agent，支援 DeepSeek 與 MCP"
+  },
+  "scores": [
+   77,
+   78
+  ],
+  "score": 77,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZSeven-W/craft-flow",
+  "url": "https://github.com/ZSeven-W/craft-flow",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 268,
+  "language": "JavaScript",
+  "topics": [
+   "ai-native",
+   "ai-video",
+   "antigravity",
+   "creative-studio",
+   "flow-music",
+   "gemini",
+   "google-antigravity",
+   "google-flow",
+   "image-generation",
+   "lyria-4",
+   "mcp",
+   "mcp-app",
+   "mcp-server",
+   "music-generation",
+   "open-source",
+   "svg-editor",
+   "video-editing",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T08:46:08Z",
+  "body": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.\n\nREADME 節錄： Craft Flow AI-native creative studio for Google Antigravity Ask AI to arrange shots or revise a headline in chat. Fine-tune timing and typography in the sidebar. Generate images and videos with your own Google Flow credits. No API key or Chrome extension required for Flow. English &middot; 简体中文 Download Mac 0.3.6 stable ZIP &middot; Mac 0.4.7 preview &middot; Offline Mac Demo &middot; Creative Tools &amp; Gallery &middot; Mac Setup &middot; Windows x64 Preview &middot; ZSeven-W Ecosystem The paper boat was created in Google Flow. The account and credit quote shown here are examples. ## Why Craft Flow **You and your AI assistant edit the same project.** Once you have a paper boat image and a video, try asking Antigravity for a rough cut. > In Craft Flow, show the paper boat image for two seconds, then play the video with its original sound. Open the timeline for me and hold off on exporting. In **Scene Builder**, rearrange the shots and adjust the crossfade yourself, or ask the assistant to “skip the first second of the video.” Editing existing clips this way uses no Flow credits. To create new images or videos with **Google Flow credits**, sign in through regular Chrome. Check the price and confirm generation in the **Google Flow** panel. Import",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影像與影片生成創意工作室開源專案"
+  },
+  "scores": [
+   51,
+   45
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Own Your Phone",
+  "url": "https://www.ownyourphone.org",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T19:58:25.000Z",
+  "body": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 762 # Comments: 239",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅有標題與連結，看不出是否與開發相關"
+  },
+  "scores": [
+   25,
+   38
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette 1.0a49",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T05:30:37.000Z",
+  "body": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request. Tags: datasette , annotated-release-notes",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源資料工具 Datasette 新版發布與 API 功能"
+  },
+  "scores": [
+   35,
+   36
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Assign code scanning alerts to agentic autofix via REST API",
+  "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T19:42:21.000Z",
+  "body": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 以 API 指派程式碼掃描警報給 agentic autofix，屬開發工具與 coding agent"
+  },
+  "scores": [
+   25,
+   22
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "huami1314/Facet",
+  "url": "https://github.com/huami1314/Facet",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1166,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-12T11:38:12Z",
+  "body": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)\n\nREADME 節錄： Facet English · 简体中文 An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by huamidev. ## Features | Category | Tools | | --- | --- | | Wallet Card Face | Browse Wallet passes, card detail page, interactive drag & pinch-to-zoom crop (`1536×969`), automatic backup, backup history & one-tap restore | | Custom App Icons | Replace Home Screen app icons with square drag/zoom crop, auto-hide original apps in place, single or full layout restore | | App Badges | Customize any app's Home Screen red badge (number or text), or clear all badges at once | | Status Bar | Carrier name (dual-SIM), network type (`5G` / `5GA` / `5G+` / `4G` / `LTE` / Satellite, iOS 27+), cellular bars, clock text, battery percentage, Wi-Fi bars, hide system icons (VPN, Location, Rotation Lock, Alarm, Silent Bell, Focus, Bluetooth on iOS 27+), one-tap restore | | Camera | Verified native Camera switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video) | | System Tweaks | Show seconds in system time (`HH:mm:ss`, Date & Time — does not affect status bar), status bar build version, freeze Clock icon second hand, Metal performance HUD, accessory developer mode | | Ca",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 系統客製化工具，與開發工具相關"
+  },
+  "scores": [
+   35,
+   32
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ycnaFancy/dshlauncher",
+  "url": "https://github.com/ycnaFancy/dshlauncher",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 253,
+  "language": "C#",
+  "topics": [],
+  "publishedAt": "2026-12-11T12:37:53Z",
+  "body": "\n\nREADME 節錄：# DSH启动器 v5.9.17 双击 `DSH启动器.exe`，把 DeepSeek Harness 拉起来、等界面真正画完、顺手最大化。 只做启动这一件事：不带回收、不带任何隐藏参数。日志区右下角有一只像素吉祥物（clawd / deepy 两套，可切换、可拖动）。 v5.3 感谢页可由底部「感谢页」按钮随时打开，deepy 用 happy 动画循环播放（45ms/帧，流畅不卡）；v5.2 起每个新版本首次启动弹一次（版本变化就重新出现，同一版本重启静默），固定 deepy 感谢页需手动关闭，不挡启动。 v4.1 加了「检查更新」：拉取清单、验证 RSA 签名、按摘要校验下载包，再由一个独立脚本完成版本替换。 默认位置找不到 DSH 时会弹窗让用户选 `DeepSeek Harness.exe`，选择结果写入 `launcher.ini` 的 `dsh_exe`，下次启动直接用。 ## 发布包里有什么 下载到的压缩包解开后是这些（`docs\\` 只在带截图的分发包里有，运行不需要）： ``` DSH启动器.exe 主程序（与下面几项放在同一目录） mem-guard.mjs 内存看门狗脚本（已嵌进 exe，缺失时启动器自动释放一份） launcher.ini 吉祥物配置（首次拖拽或换形象时自动生成） Fancy\\ DSH 的 profile（Chromium 用户数据目录，首次运行自动建出） DSH-Launch.log 运行日志，首次运行自动生成，每次启动追加 docs\\ 截图与图标样张（说明用，运行不需要） ``` 仓库里则是 `src\\`（C# 源码）、`mascot\\`（图标与吉祥物素材，编译时嵌进 exe）、`.github\\workflows\\`（CI）加根目录几个文档， 不含任何预编译的 exe。 `Fancy\\` 目录与 exe 待在一起。exe 靠 `Application.ExecutablePath` 定位同目录，首次运行会自己建出空的 `Fancy\\`； 把别处的 `Fancy\\`（或旧版的 `C\\`）整个拷进来就能继承会话。 `mem-guard.mjs` 已经作为资源嵌进 exe：同目录下不存在（或为空）时，启动瞬间自动释放一份（`Cfg.EnsureGuardFile()`）； 存在则原样使用，方便改了脚本直接替换、不用重编译。 吉祥物素材全部嵌在 exe 里，所以包里没有素材目录；`launcher.ini` 与 `DSH-Launch.log` 都是首次运行才生成，删掉即恢复默认。 需要从源码重新编译的，见 BUILD.md —— 一条 `build.bat`，不需要 Visual Studio。 ## 吉祥物 界内日志区右下角那只就是。逐帧像素画，全部嵌在 exe 里，包内不带素材目录。 | 操作 | 效果 | | --- | --- | | 不操作 | idle 循环：每 3.2 秒换一个 idle 变体，每 2.2 秒播一条随机动画 | | 单击 | 随机播一条本形象的状态动画（clawd 14 态 / deepy 16 态），播完回 idle | | 拖动 | 鼠标按住精灵可在**整个窗口内**任意拖动（不只是日志区），位置记进 `launcher.ini`，下次启动回到原位 | | 下方「换形象」按钮 | 在 clawd（橙色小狼）与 deepy（蓝色鲸）之间切换，同时换 exe 图标、标题栏图标、任务栏图标 | 右键与双击不绑定任何动作（曾经的双击切形象、右键菜单已移除，避",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 第三方啟動器與更新工具，屬開發工具"
+  },
+  "scores": [
+   48,
+   34
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T19:19:40.000Z",
+  "body": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 354 # Comments: 100",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "iOS 相機權限漏洞屬一般科技安全新聞，非 AI 或開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-15T23:54:07.000Z",
+  "body": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing , datasette , fly , datasette-agent",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱執行與開發工具外掛"
+  },
+  "scores": [
+   50,
+   39
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "MCP Apps in the GitHub Copilot app",
+  "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:50:08.000Z",
+  "body": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 支援 MCP Apps，屬 coding agent 與 MCP 開發生態"
+  },
+  "scores": [
+   33,
+   48
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/awesome-chatgpt-trading",
+  "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1153,
+  "language": "Python",
+  "topics": [
+   "ai-trading",
+   "algorithmic-trading",
+   "alpaca",
+   "backtesting",
+   "chatgpt",
+   "codex",
+   "learn-trading",
+   "llm",
+   "multi-agent",
+   "openai",
+   "paper-trading",
+   "python",
+   "quant-trading",
+   "quantitative-finance",
+   "trading-agents",
+   "trading-bot"
+  ],
+  "publishedAt": "2026-12-11T21:31:11Z",
+  "body": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.\n\nREADME 節錄： # Awesome ChatGPT Trading **Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.** **🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 ChatGPT & Codex** &nbsp;·&nbsp; **🏦 AI hedge fund** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @51bodila for new free resources. --- ## Pick one: learn trading, or trade now | | Path | What you get | Start | |---|---|---|---| | **A** | **Learn quant trading from zero** | The course: a learning map, a 30-day plan, 44 strategies, 13 runnable backtests and 100 ChatGPT prompts. ChatGPT or Codex is your tutor, coder and risk manager. | Learning map · 30-day plan | | **B** | **Trade now with trading agents** | The desk: GPT-6.3 Astra as the brain on top of three proven open-source trading repos (Vibe-Trading, TradingAgents, ai-hedge-fund). You get GO, GO SMALLER or NO-GO with entry, stop, two targets and size, then paper orders on Alpaca. Live trading stays off until you switch it on. | Desk ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI交易代理與Codex實作，開源專案"
+  },
+  "scores": [
+   27,
+   23
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+  "url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 249,
+  "language": "JavaScript",
+  "topics": [
+   "ai-companion",
+   "anime",
+   "antigravity",
+   "coding-companion",
+   "desktop-pet",
+   "electron",
+   "gemini"
+  ],
+  "publishedAt": "2026-12-07T12:33:57Z",
+  "body": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.\n\nREADME 節錄： Gemini-chan for Google Antigravity English · Tiếng Việt She follows your builds, blushes when you pet her, and takes low quota personally. ## Highlights - **Native sidebar + optional floating desktop pet.** Uses Antigravity’s official plugin format (`plugin.json`, six lifecycle hooks in `hooks.json`, and an auxiliary-pane sidecar), plus an optional always-on-top Electron desktop pet. Gemini-chan is an unofficial fan project. - **37 WebM animated states.** The sidebar and floating desktop pet share 37 bundled transparent VP9 WebM animations, with PNG frames as fallback. - **Live Model Quota & Context (CTX) dual rings.** Tracks your native Gemini and Claude/GPT weekly & 5-hour quotas alongside live per-conversation context usage (`used / limit` & cache hit rate) with zero token cost. Click any quota row in the sidebar to bind the desktop Quota ring, and click either desktop ring to toggle its detail card. - **Weekly quota segments and today’s floor.** In sidebar **Settings → General → Weekly quota segments**, choose **Weekly days**, **Custom segments**, or **Off**. Weekly days starts with all seven days selected. Toggle the days you use, and the bars and desktop Weekly ring will show one segment per selected day. The marker shows what to keep for the selected days still ahead. The reset day counts when the",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Antigravity 編碼助手外掛，含額度與上下文監控等開發功能"
+  },
+  "scores": [
+   43,
+   62
+  ],
+  "score": 52,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The end of Anna's Archive",
+  "url": "https://annas-archive.gl",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T18:58:40.000Z",
+  "body": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2491 # Comments: 613",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "盜版電子書站新聞，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-agent-sandbox-sprites 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-15T22:58:14.000Z",
+  "body": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱外掛，開發工具"
+  },
+  "scores": [
+   40,
+   48
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "New IP ranges for GitHub Enterprise Importer",
+  "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:11:41.000Z",
+  "body": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "企業遷移IP白名單設定，與讀者開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ShintoKosei/Opusetta",
+  "url": "https://github.com/ShintoKosei/Opusetta",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1032,
+  "language": "Kotlin",
+  "topics": [
+   "android",
+   "claude",
+   "jetpack-compose",
+   "kotlin",
+   "libxposed",
+   "lsposed",
+   "miuix",
+   "privacy",
+   "region-spoofing",
+   "xposed"
+  ],
+  "publishedAt": "2026-12-11T22:53:47Z",
+  "body": "LSPosed (API 102) Device Region & Environment Guard Module for Android\n\nREADME 節錄：# Opusetta **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · English 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI 引擎（Miuix / Material 3 Expressive）。 > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块不足 4 MB、克制利落的体量。 --- ## 界面预览 --- ## 核心特性 - **8 组独立信号开关（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、时区、语言 / Configuration（时区与语言独立解耦，并内置 Google / Gemini 语言兼容豁免）、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。 - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。 - **无锁配置实时生效与双框架原生适配**：依托 `libxposed` API 102 服务通道，运行期配置基于无锁内存快照在目标进程内实时生效（零主线程 I/O 阻塞，仅修改 `Build.*` 静态机型字段需重启目标应用）；主页支持 **LSPosed** 与 **Vector** 双向秒级激活状态检测、框架名称自动识别与一键作用域管理。 - **本机 IP 与环境体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区，并内置**伴随域名路由规则一键导出（Clash · Mihomo / Sing-box / v2rayNG）**；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。 - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支持完整 JSON 导入/导出、应用内更新（普通更新轻量弹窗提醒、多源并发优选与官方签名证书强校验），以及零敏感信息诊断快照与本地日志即时清理。 - **双 UI 引擎、动态取色与预测性返回**：支持 **Miuix**（含液态玻璃与实时高斯模糊）与 **Material 3 Expressive** 双界面引擎实时切换，内置莫奈 HCT 动态取色（Spec 2021 / Spec 2025）、10 种",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Android LSPosed 模組，繞過 Claude 地區限制，與 AI 可用性相關"
+  },
+  "scores": [
+   32,
+   40
+  ],
+  "score": 36,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "emo-xiaoyu/Phasor",
+  "url": "https://github.com/emo-xiaoyu/Phasor",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 197,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-05T06:38:41Z",
+  "body": "\n\nREADME 節錄： # Phasor **Local-First Cross-Platform Multi-Agent Orchestration & Delivery Workbench** English · 简体中文 Downloads · Walkthroughs · Features · Agent Matrix · MCP &amp; Skills · Quick Start · Community --- ## 📦 Multi-Platform Downloads Download ready-to-run desktop installers (bundled with the standalone local background Daemon) from **GitHub Releases**: | Platform | Architecture | Format | Download | | :--- | :--- | :--- | :--- | | **Windows** | `x64` | `.exe` (NSIS Installer) | Download for Windows | | **macOS** | `Apple Silicon (arm64)` / `Intel (x64)` | `.dmg` / `.zip` | Download for macOS | | **Linux** | `x64` | `.AppImage` / `.deb` | Download for Linux | > **macOS First Launch**: If macOS Gatekeeper warns about an unverified developer, run `xattr -cr /Applications/Phasor.app` in Terminal and reopen Phasor. > **Language**: Phasor automatically follows your system/browser locale (English by default on non-Chinese systems, Simplified Chinese on `zh*` locales), with one-click switching in the top bar. --- ## 🎬 Live Walkthroughs ### 1. Inline Multi-Agent Delegation (Antigravity Coordinator · Staged Fan-Out/Fan-In DAG) > Live multi-engine run: **Antigravity (`agy`)** dispatches a **parallel-then-serial diamond DAG** inline via `phasor_delegate_agents` → Stage 1 runs **OMP** and **CodeBuddy** concurrently → optical convergence curves stream upstream findings into Stage 2 **Claude Code** → **Antigravity** automatically wakes up to synthesize the final report. Click a",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "多 Agent 編排工作台，支援 Claude Code、Codex、MCP 與技能"
+  },
+  "scores": [
+   48,
+   65
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T18:45:47.000Z",
+  "body": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 283 # Comments: 79",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Redis 資安外洩事件屬一般科技新聞，與開發主題無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-agent-sandbox 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-15T22:50:58.000Z",
+  "body": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette Agent 沙箱工具開源發布"
+  },
+  "scores": [
+   16,
+   18
+  ],
+  "score": 17,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Download GitHub Enterprise Server licenses with the REST API",
+  "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T14:49:35.000Z",
+  "body": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub REST API 開發工具更新"
+  },
+  "scores": [
+   15,
+   8
+  ],
+  "score": 11,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zhenbai123/GPT-code-video-skills",
+  "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1024,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-12T08:03:30Z",
+  "body": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本\n\nREADME 節錄：# GPT代码生成视频技能包 > **GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 全平台都适用！** > 一站式 **AI 编程做视频、视频逆向拆解反推提示词与纯代码动画导演 Agent Skill** —— 全量收录 **662 个开源 AI 视频技能与工具包**、**10 大官方分类手册**、**16 项端到端实测基准**，并深度内嵌融合 **视频逆向拆解与提示词反推源码（源自 `rea-video` + 开放 `VIDEO.md` 规范）**、**零依赖本地切镜抽帧/检索脚本**与**纯代码自主出片导演 SOP**。 > 完整兼容 **GPT（Codex / ChatGPT）**、**Claude（Claude Code / Claude Desktop）**、**Gemini（Antigravity / Gemini CLI）**、**Muse**、**豆包**、**千问（Qwen）**、**MiniMax** 以及 Cursor / Windsurf 等国内外主流 AI 模型与编程助手。 --- ## 核心功能介绍 本技能包（主技能名：`video-code-studio`）采用 **渐进式披露（Progressive Disclosure）** 架构，将海量行业知识、逆向拆解源码与工程脚本清晰分层，既不浪费上下文 Token，又能在任意 AI 编程助手中即装即用，核心提供 **五大能力**： 1. **视频逆向拆解与「反推视频提示词」（深度内嵌 `rea-video` 技能源码）** - 输入任意一条参考视频（MP4 / MOV 等），即可通过内置的零依赖探针脚本 `scripts/reverse_video_probe.py` 自动完成**元数据检测 → 智能切镜 → 生成全片故事板 `storyboard.jpg` 与逐镜首中尾三联帧 `shots/shot_XXX.jpg` → 响度/静音检测 → 输出标准 `VIDEO.md` 拆片骨架**。 - 完整内嵌 **11 类底层画面分类法**（实拍 / 影视片段 / AI 视频 / 数字人 / 3D / 2D 动画 / 定格 / 代码渲染 / 录屏 / 静图推拉 / 静帧）、**7 类实拍 AI 二次加工检测**、**12 组易混画面对照**与**10 类转场及声音来源判别规范**。 - **直接反推三类高可用视频提示词**： - **AI 文生图 / 图生视频 Prompt**（`image_prompt` + 中英双语 `video_prompt`，带角色/场景 `cast` 锁定、多镜头合并生成单元、首帧精简运动描写与包装层隔离）； - **纯代码动画复刻规格**（精确到原片 `@帧号` 的节奏表、配色 Hex、元素层级与缓动曲线，可直接交由 GPT / Claude / Gemini / Muse / 豆包 / 千问 / MiniMax 写 Canvas / Remotion / HyperFrames 代码还原）； - **换主体二创改编模板**（`intent.yaml` + `adapt` 物理动作合理性校验，换产品/换主角不穿帮）。 2. **全量 662 个开",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 视频生成技能包，含提示词反推与 ffmpeg 脚本，属 Agent 技能与影像工具"
+  },
+  "scores": [
+   61,
+   68
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "adam0307a/freemux",
+  "url": "https://github.com/adam0307a/freemux",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 185,
+  "language": "Rust",
+  "topics": [
+   "ai-agents",
+   "claude-desktop",
+   "codex",
+   "gemini-cli",
+   "kilocode",
+   "mcp",
+   "mcp-server",
+   "opencode",
+   "ratatui",
+   "rust",
+   "subagents",
+   "tui"
+  ],
+  "publishedAt": "2026-12-07T22:17:10Z",
+  "body": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.\n\nREADME 節錄：# freemux **The orchestration & shared-memory layer above your coding CLIs — not another coding agent.** Download one ~12 MB Rust binary, run `fmx` (short for `freemux tui`), and orchestrate **10 coding CLI agents** (**OpenCode**, **Kilo**, **Claude Code**, **Codex**, **Cline**, **DeepSeek Harness**, **GitHub Copilot CLI**, **Devin CLI**, **Kiro CLI**, and **Antigravity CLI**) from a single terminal UI — with **no MCP or config files required**. *`freemux tui` opens directly into multi-turn **Chat** (press `F5` / `Ctrl+P` for Run Options, `F7` / `Ctrl+T` for 22 themes, `F10` for transparency, or `F12` / `Ctrl+B` / `--wallpaper` for background images).* --- ## 30-Second Quick Start (No MCP, No Config Files) **Windows (PowerShell):** ```powershell irm https://raw.githubusercontent.com/adam0307a/freemux/main/scripts/install.ps1 | iex ``` **macOS / Linux:** ```bash curl -fsSL https://raw.githubusercontent.com/adam0307a/freemux/main/scripts/install.sh | sh ``` *(Both installers verify release archives against `SHA256SUMS.txt` fail-closed. You can also download binaries from GitHub Releases or build with `cargo build --release`.)* Launch the terminal UI or run one-shot commands directly from your shell: ```bash fmx # Launch TUI (shortcut for `freemux tui`) freemux attac",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 MCP 編排工具，整合多個 coding CLI，與開發者實質相關"
+  },
+  "scores": [
+   67,
+   61
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:23:17.000Z",
+  "body": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 389 # Comments: 177",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 對問題解決研究的影響，與 AI 應用相關"
+  },
+  "scores": [
+   35,
+   36
+  ],
+  "score": 35,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-secrets 0.3a1",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-15T22:27:05.000Z",
+  "body": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 外掛更新，屬開發工具與開源專案"
+  },
+  "scores": [
+   25,
+   18
+  ],
+  "score": 21,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Weekly scheduled AI scans for repositories",
+  "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T11:50:25.000Z",
+  "body": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 排程 AI 程式碼掃描，屬開發工具更新"
+  },
+  "scores": [
+   22,
+   22
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 961,
+  "language": "Python",
+  "topics": [
+   "agent-skill",
+   "cc0",
+   "gamedev",
+   "godot",
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
+  ],
+  "publishedAt": "2026-12-13T03:00:55Z",
+  "body": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.\n\nREADME 節錄：# 🎨 Nano Banana 3 Pixel Character Craft **V2** (`nb3-pixel-character-craft`) > **V2 (`v2.0.1`) — Now Supporting 3 Camera Perspectives: Isometric 8-Dir (`iso8`) · Top-Down 4-Dir (`topdown4`) · 🆕 2D Side-Scroller Chibi (`side2`, MapleStory Style)!** > **Pick a Studio Style Starter → Restyle into Your Character in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker.** > **V2 重磅升级：新增「2D 横版萌系视角（`side2` / 冒险岛风格）」——头身解耦 + 1px 对称轻弹步态 + 原生像素步距自动提取器，只需 1 次 1×4 生图即可自动镜像出左右双向完整行走动画！** --- ## 🆕 What's New in **V2** (`v2.0.1`)? 1. **🍄 New 3rd Camera Perspective — `side2` 2D Side-Scroller Chibi (`side_chibi_64`, MapleStory Style)**: - **Decoupled Head & Body Kinematics**: Cute `24°` 3/4 face (both big glossy eyes clearly visible) paired with a flat `72°` 2D side-scroller body (`pitch = 0`, flat horizontal shoes locked on `y = 58–59`). - **Authentic Symmetric `1px` Bounce (`180ms/frame`) & Protruding Chubby Hands**: `f0 / f2` lift `+1px` with BOTH hands clearly outside hair/clothes so dark outfits or long wavy hair never bury the front fist; `f1 / f3` drop `-1px` into crisp horizontal scissor strides. - **4 Full CC0 Action Cycles",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Agent Skill 生成像素遊戲角色素材，與遊戲開發相關"
+  },
+  "scores": [
+   72,
+   83
+  ],
+  "score": 77,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Fanzy27/AnywhereAI",
+  "url": "https://github.com/Fanzy27/AnywhereAI",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 176,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agent",
+   "claude-code",
+   "codex",
+   "electron",
+   "local-first",
+   "markdown",
+   "mcp",
+   "personal-ai",
+   "self-hosted",
+   "typescript"
+  ],
+  "publishedAt": "2026-12-05T11:20:23Z",
+  "body": "Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live Markdown vault, and proactive inbox across desktop, web & mobile.\n\nREADME 節錄： &nbsp; AnywhereAI English · 简体中文 Stop juggling AI tabs. Meet your personal AI chief. AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents. It watches the emails and chats you choose, routes tasks to the right projects and sessions, brings finished work back to one Inbox with review deliverables, and keeps everything in a synced Markdown vault you own. Download: macOS (Apple Silicon) · macOS (Intel) · Windows · Linux · Android · iOS / 24/7 Server Or paste this repo URL into your agent and ask it to follow the install guide https://github.com/user-attachments/assets/ca95bc86-0481-4672-b91d-ef61bebe47b3 42-second 1080p promo trailer · unmute in the bottom-right corner for sound --- ## Why AnywhereAI Once you run several AI tools alongside your email, chats, and notes, most of your time goes into switching tabs, copying context, and checking finished sessions one by one: | Everyday friction | With AnywhereAI | | --- | --- | | Tasks and commitments pop up across email, Feishu, Slack, WeChat, and meeting notes, leaving you to copy them by hand | **Watches built-in and custom sources** — filters chat noise, logs calendar events and to-dos, and routes real work to the right project | | Running half a dozen Claude Code / Codex sessions means remembering which t",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "自架 AI 工作區，整合 Claude Code／Codex 與多個 coding agent"
+  },
+  "scores": [
+   56,
+   53
+  ],
+  "score": 54,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:22:03.000Z",
+  "body": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 436 # Comments: 335",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "保險公司遭AI攻擊的資安新聞，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Secret scanning adds detectors for Datadog and Siemens",
+  "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T02:20:04.000Z",
+  "body": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 秘密掃描新增偵測器，屬開發工具"
+  },
+  "scores": [
+   18,
+   12
+  ],
+  "score": 15,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "hejingzhouai/geminidock",
+  "url": "https://github.com/hejingzhouai/geminidock",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 849,
+  "language": "Python",
+  "topics": [
+   "ai-coding",
+   "antigravity",
+   "claude-code",
+   "codex",
+   "cursor",
+   "gemini",
+   "geminidock",
+   "macos",
+   "mcp",
+   "subagent",
+   "swift"
+  ],
+  "publishedAt": "2026-12-12T03:51:51Z",
+  "body": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI\n\nREADME 節錄： # GeminiDock **把 macOS 原生 Gemini.app（任务模式）封装成纯后台、零弹窗的 CLI 与标准 MCP 子代理工具。** _零反代 · 零弹窗 · 原生 Swift `AXUIElement` · 并发非阻塞 stdio MCP · 可选 Colab GPU 算力扩展_ 简体中文 · English · 安装手册 · 宿主接入 · Colab GPU · CLI 与 MCP 参考 · 更新日志 --- **GeminiDock（`v1.4.0`）** 是 MIT 开源的本地子代理桥接工具。它不抓包、不反代、不提取 Cookie/Token，仅通过 macOS 官方辅助功能 API（`AXUIElement`）与预建的**复用会话池**，把独立编码、写测试、文档与仓内调研任务后台投递给本机已登录的 `/Applications/Gemini.app`，自动回收 ` /.gemini-task/ /result.md` 并支持在同一对话内追问——全程不抢前台、不盖窗口、不动鼠标键盘与剪贴板。 > [!IMPORTANT] > **平台限制**：核心功能强依赖 Google 官方 macOS 客户端 `/Applications/Gemini.app`，因此**仅支持 Apple Silicon（M1–M4+ `arm64`）与 macOS 15 (Sequoia)+**，不支持 Intel x86 Mac，暂不支持 Windows（Windows 用户可参考基于 Gemini 网页端的方案，如 GemLatch）。可选的 Colab GPU 扩展 不依赖 `Gemini.app`，可在 Intel Mac / Linux 单独使用。 --- ## 核心特性 - **真后台、零弹窗复用池** — 原生 Swift 助手（`ax_helper.swift`）配合预建会话池（`conv_pool.json`）在后台完成侧边栏切换与发送，彻底移除 `AXRaise` / `activate` 与 `ConnectedFolderNSMenu` 弹窗；支持 `--model` / `GEMINI_APP_DEFAULT_MODEL` / MCP `model` 通过菜单栏「下一个模型」零弹窗后台切模型。 - **并发非阻塞 MCP 服务** — 零第三方依赖的 stdio MCP（`mcp_server.py`）支持 `background=true`、防 3 分钟客户端硬超时的 `wait_seconds`（超时不杀进程平滑返回 `running`）、`timeout_min` 显式分钟别名与 `status(task_id=...)` 按 ID 回收；工作线程并发响应，长任务等待期间同一连接的 `status` 与 `ping` 立即返回。 - **四重防串话与多账号隔离** — `dispatch.lock` 原子租用并绑定存活 PID；实时检查侧边栏忙碌/确认态与正文 `stop_button`；完整规范路径消歧并自动标脏失效槽位",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "MCP 子代理工具，供 Codex／Claude Code 等調用"
+  },
+  "scores": [
+   58,
+   38
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A7s-AI/a7s-builder",
+  "url": "https://github.com/A7s-AI/a7s-builder",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 161,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "cloudflare-d1",
+   "cloudflare-workers",
+   "codex",
+   "mcp",
+   "saas-starter",
+   "tanstack-start",
+   "typescript",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-12-14T15:33:41Z",
+  "body": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)\n\nREADME 節錄： # a7S Builder **Turn a single wish into a production-ready AI product on Cloudflare.** 简体中文 · Agent Guide (`START.md`) · **Project Overview** · Sponsors · Architecture · Starter Comparison · Quick Start · About --- Copy one sentence into **Codex · Orca · Claude Code · Antigravity** and preview your product locally at **$0**: ```text Please read https://builder.a7s.ai/start.md first, then turn “Create a poster and a narrated, captioned 15-second video from one product description” into a production-ready product. Show me a preview first. ``` > **Recommended Model & Harness (Updated Dec 2026)** > - **Best Model**: **`GPT-6.3-Astra`** — consistently strongest on long-horizon architecture decomposition, Cloudflare resource binding, and multi-module verification. > - **Best Harness**: **Codex** or **Orca** (Git worktree-isolated multi-agent execution & clean diff review; also fully compatible with **Claude Code** and **Antigravity**). > - *Frontier models evolve quickly — we continuously benchmark and update this recommendation.* > Build in your own coding agent using `start.md` to preview locally in minutes with zero Docker setup, or try all three login-free interactive product demos right on builder.a7s.ai. --- ## Sponsors a7S Builder recommends and pre-wires our official sponsors across **AI Models** (**BF16.ai** + **EvoLink",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 全端建置工具，與 MCP、Claude Code 開發流程直接相關"
+  },
+  "scores": [
+   32,
+   43
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T16:03:28.000Z",
+  "body": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 648 # Comments: 306",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Gemini 新模型發布，與 AI 模型相關"
+  },
+  "scores": [
+   56,
+   45
+  ],
+  "score": 50,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "On-demand secret scanning expands to VS Code Chat",
+  "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-16T02:12:13.000Z",
+  "body": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Copilot 程式代理加入密鑰掃描，屬開發工具"
+  },
+  "scores": [
+   15,
+   25
+  ],
+  "score": 20,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "SamG-Coder/ProcThreeTree",
+  "url": "https://github.com/SamG-Coder/ProcThreeTree",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 842,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-12-11T20:35:36Z",
+  "body": "\n\nREADME 節錄： TreeGen Studio Make procedural trees, plants and whole scenes in your browser, then take them to Unity, Unreal Engine, Godot, Blender or Three.js. Open Studio &nbsp;·&nbsp; Docs &nbsp;·&nbsp; First tutorial &nbsp;·&nbsp; Downloads &nbsp;·&nbsp; v2.17.3 Every tree comes from a recipe, so you can change its height, age, branches, bark and leaves and keep the result editable. Geometry and textures are generated on your computer. Nothing is uploaded, and there is an offline version. ## What you can do | | | | --- | --- | | **Pick from 1,538 models** | 693 trees plus shrubs, flowers, crops, ferns, fungi and rocks, including Michigan native plants. | | **Shape and draw trees** | Draw branches, grow a tree over time, or describe it in English. | | **Paint bark and leaves** | Project strokes onto a tree or edit shared textures in 2D with automatic material maps. | | **Style materials** | Procedural bark and leaves, with a shader graph for anything from PBR to anime. | | **Build scenes** | Sculpt terrain, paint grass, plant forests, cut logs and light it all. | | **Add behaviour** | Visual scripting that also runs in Unity, Unreal and Godot. | | **Export anywhere** | LODs, wind, collision, Nanite, rigs, sprites, GLB, FBX, OBJ, USDZ and Roblox. | ## Start here Studio follows your browser language. Open **Settings → Language** in either workspace and choose **Save settings** to remember a language in this browser. Choose **Automatic** to follow the browser again. Library se",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "瀏覽器程序化3D樹木生成工具，可匯出Unity等引擎"
+  },
+  "scores": [
+   74,
+   70
+  ],
+  "score": 72,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "11wonder/poe2-foundry",
+  "url": "https://github.com/11wonder/poe2-foundry",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 155,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-07T12:14:23Z",
+  "body": "P2F (PoE2 Foundry) — Local-first Domain Agent Harness & Offline Atlas for Path of Exile 2\n\nREADME 節錄： &nbsp; &nbsp; &nbsp; &nbsp; P2F（PoE2 Foundry） 是一个面向《流放之路 2》的 本地优先（Local-First）领域 Agent Harness 与全量离线图鉴工作台 。 零第三方依赖，纯 Python 标准库驱动；将全量装备词缀、暗金、技能等级表、天赋树图算法与多专家 AI 协作融为一体。 --- ## 界面预览 多专家并发构筑 + 图鉴实时联动 ：4 位领域专家并发查库汇总，回复自动提取暗金/技能标签并锚定右侧详情卡 交互式天赋规划器 ：4,600+ 节点点击加点/退点，123 天赋点 + 8 升华点，右侧实时汇总已激活的属性与词条，支持涂油标记 全量技能库 & 1–40 级数值表 ：覆盖 1,119 颗技能/辅助宝石，内置推荐辅助（T1–T5）与 Supported By 反向关联 Harness 参数设置中心 ：18 项返回上限、最大步数、上下文窗口、温度与首步强制查库均可在 UI 内实时热调 自定义服务商 & 任意模型 ：一键接入第三方中转站 / Ollama / Kimi 等 OpenAI 兼容接口，支持测试连接自动拉取模型列表，API Key 按服务商独立隔离 在线热更新 & 桌面快捷方式 ：自动检测新版并保留个人配置；一键在 macOS / Windows / Linux 桌面生成带 P2F 图标的启动快捷方式 --- ## 核心特性 - **为什么不做普通 RAG，而是做 Agent Harness？** - PoE2 构筑涉及严格的**全库召回**（不能漏掉《献祭之心》《盾墙》等关键机制件）、**精确数值排序**（40 级技能倍率排行）、**图论最短路**（BFS 天赋算点）与**权重概率计算**。 - P2F 将全量结构化 JSONL 驻留内存，把模型不擅长的检索、排序、算点与概率全部接管为**确定性 Python 工具**，并通过 `require_tool_first`（首步强制查库）从根源压制幻觉。 - **双模式 AI 协作引擎（模型无关）** - **经典单 Agent**：单轮快速精确查库、机制答疑、算点与词缀权重计算。 - **多专家深度构筑**：4 位专家（`机制专家` / `技能与连线专家` / `装备与做装专家` / `天赋树专家`）并发查库，最后由主控汇总为完整 BD 方案；支持配置任意 OpenAI 兼容接口（DeepSeek / 通义千问 / 硅基流动 / OpenAI / 中转站 / 本地 Ollama 等），支持「＋ 自定义服务商」与**手动输入任意模型名**，也可选填独立 Fast Model 加速子专家查库。 - **内置自动检测更新 & 弹窗通告 & 一键原地热更新（无需 Git，下载压缩包也能持续升级）** - 每次打开网页后台自动对比 GitHub 最新 Release；发现新版时**自动弹出更新通告窗**展示版本对比与完整更新日志，提供 **「立即更新」** 与 **「稍后更新」**（左下角同步保留 `发现新版 vX.Y.Z · 一键更新` 入口）。 - 点击 **「立即更新」** 或 **「一键更新并重启」** 后，纯 Python 自动下载最新整合包（直连失败自动切换国内加速镜像兜底），安全覆盖代码与最新赛季离线图鉴后自动热重启并刷新网",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Agent Harness 專案，支援多模型協作"
+  },
+  "scores": [
+   47,
+   52
+  ],
+  "score": 49,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]
