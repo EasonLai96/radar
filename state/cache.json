@@ -1,190 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/7/llm": {
-  "v": {
-   "label": "PASS",
-   "reason": "LLM CLI 工具新功能，開發者實用"
-  },
-  "at": "2026-12-08T08:23:40.476Z"
- },
- "prefilter:d2932bff:deepseek:https://huggingface.co/blog/ssh-post-quantum": {
-  "v": {
-   "label": "PASS",
-   "reason": "HF Hub SSH 開發存取相關"
-  },
-  "at": "2026-12-08T08:23:40.814Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/wrong-nebula/sculta": {
-  "v": {
-   "label": "PASS",
-   "reason": "純Rust 3D建模引擎，含MCP server、CLI與AI agent工具"
-  },
-  "at": "2026-12-08T08:23:42.468Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/7/transcribe-2": {
-  "v": {
-   "label": "PASS",
-   "reason": "Cohere語音轉錄模型與Claude建構的網頁應用，涉及AI模型與開發工具"
-  },
-  "at": "2026-12-08T08:23:43.451Z"
- },
- "prefilter:d2932bff:deepseek:https://mrbruh.com/zoom": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "一般資安新聞，與AI或開發工具無實質關聯"
-  },
-  "at": "2026-12-08T08:23:45.181Z"
- },
- "prefilter:d2932bff:deepseek:https://latent.space/p/multiply": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "細胞治療機器人製造，與AI開發無關"
-  },
-  "at": "2026-12-08T08:23:46.094Z"
- },
- "prefilter:d2932bff:deepseek:https://twitter.com/__alpoge__/status/2130080183470411888": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "純數學猜想證明，與開發工具無關"
-  },
-  "at": "2026-12-08T08:23:46.409Z"
- },
- "prefilter:d2932bff:deepseek:https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
-  "v": {
-   "label": "PASS",
-   "reason": "Linux 核心防火牆繞過漏洞，與開發者伺服器安全相關"
-  },
-  "at": "2026-12-08T08:23:50.852Z"
- },
- "prefilter:d2932bff:deepseek:https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "企業高層談系統中斷，非開發工具或 AI 技術"
-  },
-  "at": "2026-12-08T08:23:51.601Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/AmajinXLab/gemini-pc-agent": {
-  "v": {
-   "label": "PASS",
-   "reason": "MCP 伺服器工具，讓 Gemini 控制電腦，與 Agent 開發相關"
-  },
-  "at": "2026-12-08T08:23:53.347Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
-  "v": {
-   "label": "PASS",
-   "reason": "談 LLM 生成 UI 的常見模式與 agent 稽核用法，屬開發工具"
-  },
-  "at": "2026-12-08T08:23:53.969Z"
- },
- "prefilter:d2932bff:deepseek:https://www.openwall.com/lists/oss-security/2026/12/07/3": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "Linux核心漏洞屬一般資安新聞，與開發工具無直接關係"
-  },
-  "at": "2026-12-08T08:23:57.846Z"
- },
- "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50798828": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "个人数学学习经历分享，与AI或开发工具无关"
-  },
-  "at": "2026-12-08T08:24:00.115Z"
- },
- "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50797973": {
-  "v": {
-   "label": "PASS",
-   "reason": "討論 AI 寫程式對開發者學習與技能的衝擊"
-  },
-  "at": "2026-12-08T08:24:04.297Z"
- },
- "prefilter:d2932bff:deepseek:https://cohere.com/blog/transcribe-2": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源語音辨識模型，屬 AI 模型與開發工具"
-  },
-  "at": "2026-12-08T08:24:10.966Z"
- },
- "prefilter:d2932bff:deepseek:https://defyallchallenges.com": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "網域註冊趣聞，屬一般科技新聞，與開發工具無關"
-  },
-  "at": "2026-12-08T08:24:12.143Z"
- },
- "prefilter:d2932bff:deepseek:https://fig.blue/posts/they-are-vibecoding-in-the-field": {
-  "v": {
-   "label": "PASS",
-   "reason": "Vibecoding 與 AI 編程相關"
-  },
-  "at": "2026-12-08T08:24:13.594Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源 LLM 外掛更新，涉及模型管理"
-  },
-  "at": "2026-12-08T08:24:20.449Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
-  "v": 22,
-  "at": "2026-12-08T08:24:49.232Z"
- },
- "scoreB:118d0780:glm:https://huggingface.co/blog/ssh-post-quantum": {
-  "v": 14,
-  "at": "2026-12-08T08:24:49.964Z"
- },
- "scoreB:118d0780:glm:https://github.com/wrong-nebula/sculta": {
-  "v": 72,
-  "at": "2026-12-08T08:24:51.530Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/7/transcribe-2": {
-  "v": 68,
-  "at": "2026-12-08T08:24:51.719Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/7/llm": {
-  "v": 68,
-  "at": "2026-12-08T08:24:52.205Z"
- },
- "scoreB:118d0780:glm:https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
-  "v": 18,
-  "at": "2026-12-08T08:24:52.912Z"
- },
- "scoreB:118d0780:glm:https://github.com/AmajinXLab/gemini-pc-agent": {
-  "v": 62,
-  "at": "2026-12-08T08:24:53.398Z"
- },
- "scoreB:118d0780:glm:https://cohere.com/blog/transcribe-2": {
-  "v": 58,
-  "at": "2026-12-08T08:24:57.079Z"
- },
- "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
-  "v": 76,
-  "at": "2026-12-08T08:24:57.113Z"
- },
- "scoreB:118d0780:glm:https://news.ycombinator.com/item?id=50797973": {
-  "v": 48,
-  "at": "2026-12-08T08:24:57.983Z"
- },
- "scoreB:118d0780:glm:https://fig.blue/posts/they-are-vibecoding-in-the-field": {
-  "v": 40,
-  "at": "2026-12-08T08:24:59.168Z"
- },
- "write:2d964375:claude:https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
-  "v": {
-   "title": "LLM 生成介面的常見破綻清單",
-   "summary": "Taylor Finley 整理 LLM 做 UI 的常見破綻，如全大寫小標、多餘的「本機處理」文案，清單可貼給 agent 跑檢查。",
-   "why": "網頁小遊戲或工具做完後，貼給 AI 跑一次，找出自己漏掉的 AI 味。"
-  },
-  "at": "2026-12-08T08:25:08.547Z"
- },
- "write:2d964375:claude:https://github.com/wrong-nebula/sculta": {
-  "v": {
-   "title": "Sculta：給AI用的3D建模引擎",
-   "summary": "Sculta 是純 Rust 的無頭 3D 建模引擎，附 CLI、WASM 與 MCP server，原生檔約 1.7 MB。",
-   "why": "想讓 AI 幫你生成 3D 模型，或在網頁裡跑建模，可以參考它的做法。"
-  },
-  "at": "2026-12-08T08:25:10.962Z"
- },
  "prefilter:d2932bff:deepseek:https://openai.com/index/vulnerability-response-with-ai": {
   "v": {
    "label": "PASS",
@@ -4515,5 +4329,222 @@
  "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
   "v": 43,
   "at": "2026-12-18T02:33:09.782Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/human-oversight-of-ai-research": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenAI 研究 Codex 代理與人類監督，與 coding agent 相關"
+  },
+  "at": "2026-12-19T02:25:02.640Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+  "v": {
+   "label": "PASS",
+   "reason": "NVIDIA ASR 模型與提示語言實作，屬 AI 模型應用"
+  },
+  "at": "2026-12-19T02:25:04.243Z"
+ },
+ "prefilter:d2932bff:deepseek:https://modulovalue.com/blog/bugs-in-a-verified-parser": {
+  "v": {
+   "label": "PASS",
+   "reason": "Anthropic 解析器技術與開發工具相關"
+  },
+  "at": "2026-12-19T02:25:05.461Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/search-open-data-portals": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開源資料工具與新外掛，屬開發工具"
+  },
+  "at": "2026-12-19T02:25:06.013Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/anthropics/rattle": {
+  "v": {
+   "label": "PASS",
+   "reason": "Anthropic 開源形式驗證程式語言與編譯器，屬開發工具"
+  },
+  "at": "2026-12-19T02:25:08.846Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/databricks-unity-ontology": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 Agent 上下文層，與 AI Agent 開發相關"
+  },
+  "at": "2026-12-19T02:25:09.604Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/rustyardorg/rustyard": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 Rust 套件管理器含 MCP server、CLI 與開發工具，與 coding agent 生態相關"
+  },
+  "at": "2026-12-19T02:25:11.545Z"
+ },
+ "prefilter:d2932bff:deepseek:https://huggingface.co/blog/qwen4-harness-adapters": {
+  "v": {
+   "label": "PASS",
+   "reason": "Qwen4 代理編程 LoRA 適配器，與 AI 開發工具相關"
+  },
+  "at": "2026-12-19T02:25:12.034Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/datasette-import-from-url": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開源外掛新版，屬開發工具"
+  },
+  "at": "2026-12-19T02:25:13.462Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Actions 與 GitHub Apps 的憑證安全更新，屬開發工具"
+  },
+  "at": "2026-12-19T02:25:13.764Z"
+ },
+ "prefilter:d2932bff:deepseek:https://immich.app/blog/v4.0.0-release": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源自架相簿專案大版本發布，屬開源工具"
+  },
+  "at": "2026-12-19T02:25:15.676Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/atlassian": {
+  "v": {
+   "label": "PASS",
+   "reason": "討論 AI 全自動軟體工廠與 agent 寫程式，與開發工具相關"
+  },
+  "at": "2026-12-19T02:25:15.878Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/how-we-built-intelligent-ui": {
+  "v": {
+   "label": "PASS",
+   "reason": "ChatGPT 智慧 UI 技術架構，與開發工具相關"
+  },
+  "at": "2026-12-19T02:25:17.095Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+  "v": {
+   "label": "PASS",
+   "reason": "企業用ChatGPT與Codex自動化並建工具"
+  },
+  "at": "2026-12-19T02:25:18.940Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot 整合 Gemini 模型做 agentic coding，與開發工具相關"
+  },
+  "at": "2026-12-19T02:25:21.315Z"
+ },
+ "prefilter:d2932bff:deepseek:https://portwatch-vi.xyz": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "一般遊戲消費新聞，與開發無關"
+  },
+  "at": "2026-12-19T02:25:21.737Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/ijson-pyodide": {
+  "v": {
+   "label": "PASS",
+   "reason": "Pyodide/WebAssembly 套件發布，與開發工具相關"
+  },
+  "at": "2026-12-19T02:25:24.234Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-claude-conjectures": {
+  "v": {
+   "label": "PASS",
+   "reason": "Anthropic Claude 相關 AI 模型與研究動態"
+  },
+  "at": "2026-12-19T02:25:24.251Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026": {
+  "v": {
+   "label": "PASS",
+   "reason": "Copilot 模型下架，直接影響 coding agent 模型可用性"
+  },
+  "at": "2026-12-19T02:25:25.457Z"
+ },
+ "prefilter:d2932bff:deepseek:https://knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub 供應鏈安全事件，與開發工具及開源相關"
+  },
+  "at": "2026-12-19T02:25:30.901Z"
+ },
+ "prefilter:d2932bff:deepseek:https://dev.meta.ai/models/muse-glimmer": {
+  "v": {
+   "label": "PASS",
+   "reason": "Meta 釋出新開源模型，與 AI 模型可用性直接相關"
+  },
+  "at": "2026-12-19T02:25:33.516Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開發用外掛，屬開源開發工具"
+  },
+  "at": "2026-12-19T02:25:34.620Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/business/customer-stories/qodo": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI程式碼審查與模型效能"
+  },
+  "at": "2026-12-19T02:25:37.057Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/market-beyond-your-means": {
+  "v": {
+   "label": "PASS",
+   "reason": "OpenAI 行銷外掛，屬 AI 工具應用"
+  },
+  "at": "2026-12-19T02:25:39.101Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.cockroachlabs.com/blog/source-code-protection": {
+  "v": {
+   "label": "PASS",
+   "reason": "資料庫開源轉閉源，屬開發工具與開源專案變動"
+  },
+  "at": "2026-12-19T02:25:43.101Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub Copilot 行動版企業政策，屬開發工具消息"
+  },
+  "at": "2026-12-19T02:25:44.209Z"
+ },
+ "prefilter:d2932bff:deepseek:https://openai.com/index/faster-inference-with-etched": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI 模型推論加速與 kernel 優化，與開發實務相關"
+  },
+  "at": "2026-12-19T02:25:45.868Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/datasette-open-data-search": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開源外掛發布，屬開發工具"
+  },
+  "at": "2026-12-19T02:25:46.333Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/51bodila/101-percent-of-astra-6.3": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "灌星炒作repo，假模型名與求星誘導，屬SEO垃圾"
+  },
+  "at": "2026-12-19T02:25:52.072Z"
+ },
+ "prefilter:d2932bff:deepseek:https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ": {
+  "v": {
+   "label": "PASS",
+   "reason": "GitHub AI 掃描開發工具"
+  },
+  "at": "2026-12-19T02:25:54.529Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/18/hang-xu": {
+  "v": {
+   "label": "PASS",
+   "reason": "談 AI 設計工具與 coding agent 工作流，與開發實質相關"
+  },
+  "at": "2026-12-19T02:25:59.086Z"
  }
 }

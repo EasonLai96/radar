@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T02:33:09.782Z",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T02:26:01.973Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -16,12 +16,6 @@
    "url": "https://github.com/HKUDS/Game-Anything",
    "score": 64,
    "source": "GitHub DSH 生態"
-  },
-  {
-   "title": "zhenbai123/GPT-code-video-skills",
-   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-   "score": 64,
-   "source": "GitHub 新專案"
   },
   {
    "title": "adam0307a/freemux",
@@ -53,31 +47,31 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 15,
+    "count": 18,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 8,
+    "count": 10,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 5,
+    "count": 2,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 2,
+    "count": 7,
     "error": null
    },
    {
@@ -89,27 +83,27 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 10,
+    "count": 8,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 4,
+    "count": 3,
     "error": null
    }
   ],
   "candidates": 60,
-  "prefilterPass": 54,
-  "scored": 24,
+  "prefilterPass": 48,
+  "scored": 11,
   "picked": 0,
   "llm": {
-   "calls": 61,
+   "calls": 49,
    "failures": 18,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 43
+    "owob:deepseek-v4.1-flash": 31
    },
-   "tokens": 32087
+   "tokens": 17580
   }
  }
 }
