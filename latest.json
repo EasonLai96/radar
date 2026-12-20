@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T02:26:01.973Z",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T02:05:13.429Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,12 +11,6 @@
  },
  "items": [],
  "nearMiss": [
-  {
-   "title": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "score": 64,
-   "source": "GitHub DSH 生態"
-  },
   {
    "title": "adam0307a/freemux",
    "url": "https://github.com/adam0307a/freemux",
@@ -47,31 +41,31 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 4,
+    "count": 3,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 18,
+    "count": 8,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 10,
+    "count": 3,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 2,
+    "count": 0,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 7,
+    "count": 0,
     "error": null
    },
    {
@@ -83,27 +77,27 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 8,
+    "count": 0,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 1,
     "error": null
    }
   ],
-  "candidates": 60,
-  "prefilterPass": 48,
-  "scored": 11,
+  "candidates": 49,
+  "prefilterPass": 27,
+  "scored": 9,
   "picked": 0,
   "llm": {
-   "calls": 49,
-   "failures": 18,
+   "calls": 33,
+   "failures": 20,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 31
+    "owob:deepseek-v4.1-flash": 13
    },
-   "tokens": 17580
+   "tokens": 10765
   }
  }
 }
