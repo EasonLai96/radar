@@ -1,0 +1,1395 @@
+[
+ {
+  "title": "anthropics/rattle",
+  "url": "https://github.com/anthropics/rattle",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 30046,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-12-17T15:10:54Z",
+  "body": "\n\nREADME 節錄：# Rattle Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: - **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment. - **Fast compilation**: Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode. - **Fast binaries**: Rattle is as expressive as Rust and is suitable for low-level systems programming, from OS kernels and drivers to language runtimes to distributed systems. It has a fully verified, self-hosted O3 backend that is competitive with LLVM O3. We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Anthropic 開源形式驗證程式語言與編譯器，屬開發工具"
+  },
+  "scores": [
+   48,
+   42
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "future-agi/omega",
+  "url": "https://github.com/future-agi/omega",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2673,
+  "language": "TypeScript",
+  "topics": [
+   "agent-framework",
+   "ai-agents",
+   "autonomous-agents",
+   "mcp",
+   "multi-agent",
+   "open-source",
+   "python",
+   "typescript"
+  ],
+  "publishedAt": "2026-12-10T07:24:56Z",
+  "body": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)\n\nREADME 節錄： Docs · Install · Quickstart · Code Examples · Sealed internal evaluations · Reproduce · Comparisons · Architecture · Why Always Omega · Cookbook --- Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead. **Omega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve.** Give an agent — or an entire autonomous organization — a goal, connect your tools and memory, and let them plan, act proactively on schedules and live events, persist across crashes, collaborate as a team, self-improve on verified outcomes, and drive real outcomes continuously. **Python:** agents, tools and teams are defined in TypeScript (Node.js 22.18+). From Python, call a served Omega agent with the zero-dependency `omega-client` (`pip install omega-client`, against `omega serve`), or run an existing Python framework agent, such as a LangGraph graph, through the framework adapters. - **Goal-driven autonomy** — hand over an objective, budget, and guardrails; Omega decomposes the m",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 TypeScript Agent 框架，含 MCP 與多代理"
+  },
+  "scores": [
+   39,
+   52
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bizbox-asia/box-adb",
+  "url": "https://github.com/bizbox-asia/box-adb",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 94,
+  "language": "Rust",
+  "topics": [
+   "adb",
+   "android",
+   "automation",
+   "bizbox",
+   "devtools",
+   "mcp",
+   "rust"
+  ],
+  "publishedAt": "2026-12-20T03:15:28Z",
+  "body": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.\n\nREADME 節錄：# box-adb **ADB, rewritten in Rust. Up to 823× faster.** > Yes, the benchmark is unfair. So is waiting 2.4 seconds for a UI dump. `Rust · edition 2024` · `macOS · Linux · Windows + Android` · `8 crates` · `30 MCP tools` · `2 devices` · `128 tests` · `823× best case` **English** · Tiếng Việt · 简体中文 · 繁體中文 (香港) · 日本語 · 한국어 · Русский · Español · Português · Bahasa Indonesia · Français · Deutsch · हिन्दी · العربية · ไทย · Changelog ## What is box-adb? `box-adb` is a pure-Rust ADB client and device automation toolkit. It speaks the standard ADB protocol through the ADB server already running on your machine (`127.0.0.1:5037`) — it does not replace the daemon — and ships in four shapes: a Rust library, a host CLI, an MCP server for AI agents, and a screen mirror. It is built for teams that drive real Android phones from a Mac: Pixel 5 (`redfin`, Android 14) and Galaxy Z Fold 3 (`q2q`, Android 15). ## Highlights - **One core, three front ends** — the library, CLI and MCP server share the same behavior instead of growing separate commands. - **Device aliases** — use `pixel5` / `zfold3` instead of long serials; serials still work for multi-device setups. - **Structured UI** — snapshot the UI tree, find a node, then tap / swipe / long-press that node instea",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "ADB自動化工具含30個MCP工具，與Agent開發相關"
+  },
+  "scores": [
+   52,
+   44
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quoting Artificial Analysis",
+  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T23:59:32.000Z",
+  "body": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). &mdash; Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude 新模型發布與價格評測"
+  },
+  "scores": [
+   71,
+   null
+  ],
+  "score": 66,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T18:12:39.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI模型推論加速技術，與模型部署相關"
+  },
+  "scores": [
+   36,
+   null
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T14:00:00.000Z",
+  "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 新 AI 能力存取計畫，屬模型可用性"
+  },
+  "scores": [
+   18,
+   null
+  ],
+  "score": 13,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Email notification fixes on github.com",
+  "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T22:29:48.000Z",
+  "body": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 通知修正，與開發工具平台相關"
+  },
+  "scores": [
+   12,
+   null
+  ],
+  "score": 7,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+  "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T03:18:21.000Z",
+  "body": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude 新模型發布與成本下降，與模型可用性價格相關"
+  },
+  "scores": [
+   77,
+   null
+  ],
+  "score": 72,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "the-shop/mitnc",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 20020,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-19T13:24:49Z",
+  "body": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC\n\nREADME 節錄：# MIT + NO CLAUDE License (`MITNC-1.0`) **Permissive MIT-style terms for everyone — except Anthropic, PBC.** `MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). ## Why This Exists On December 18, 2026, Anthropic announced (*Expanding our safeguards on AI research*) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. ## What `MITNC-1.0` Covers - **Excluded:** Anthropic, PBC, its affiliates (as defined in `LICENSE`), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipel",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源授權專案，涉及AI開發與模型限制"
+  },
+  "scores": [
+   52,
+   40
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opentv",
+  "url": "https://github.com/nexu-io/opentv",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2032,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-video",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dramabox",
+   "dsh",
+   "dsh-plugin",
+   "ffmpeg",
+   "higgsfield-alternative",
+   "libtv-alternative",
+   "local-first",
+   "mcp",
+   "minimax",
+   "motion-comic",
+   "reelshort",
+   "short-drama",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T16:35:31Z",
+  "body": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\nREADME 節錄： 🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas Workspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms &amp; Roadmap · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 · 한국어 # 📺 Introducing OpenTV ✨ OpenTV is the **open-source, local-first alternative to Higgsfield & LibTV** — and the **best open-source tool to both make and watch hit short dramas & motion comics** for **ReelShort, DramaBox, PineDrama, and Hongguo** at **💸 1/10 the production cost**. - 🤖 **Native BYOA — Direct Full Short Dramas with Your Coding Agent.** Drive script breakdown, infinite-canvas DAGs, keyframes, video, lip-sync, and FFmpeg mastering straight from **GPT-6.3 Astra** (frame reading / 3D / subtitles), **Codex**, **Claude Code**, **DeepSeek (DSH)**, **Antigravity**, or **WorkBuddy** over **49 Headless MCP tools**. - 🎬 **210+ One-Click Remixable Short Drama Workflows.** Start from 210+ built-in short drama, motion comic, lip-sync ad, and A/B templates — swap cast, art style, voices, and languages in minutes. - 🌍 **Make One Short Drama, Monetize Globally:** 🎨 Create → 🗣️ Localize",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影片工具＋MCP，與 coding agent 相關"
+  },
+  "scores": [
+   49,
+   32
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T23:47:39.000Z",
+  "body": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experie",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "新模型發布、價格與使用限制，與開發相關"
+  },
+  "scores": [
+   67,
+   null
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "Hugging Face Blog",
+  "sourceId": "hf",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T17:08:49.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "NVIDIA 代理式機器人控制，與 Agent、機器人開發相關"
+  },
+  "scores": [
+   27,
+   null
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T06:00:00.000Z",
+  "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 新模型 GPT-Ada 發布，屬 AI 模型消息"
+  },
+  "scores": [
+   35,
+   null
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+  "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T22:00:36.000Z",
+  "body": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude 新模型在 GitHub Copilot 上架，屬模型與開發工具"
+  },
+  "scores": [
+   62,
+   null
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+  "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T19:58:55.000Z",
+  "body": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "YC創投與新創商業模式訪談，與開發工具實作無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2865,
+  "language": "C++",
+  "topics": [],
+  "publishedAt": "2026-12-16T14:12:21Z",
+  "body": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides\n\nREADME 節錄：# OPPO Pad Mini (OPD2515) · 原生 macOS 27.3 掌上生产力 **简体中文** | English ### **「Apple 十年不肯造的终极形态，我们亲手把它变成了现实。」** **把 iPadOS 灵魂级触控交互，原汁原味注入满血桌面级原生 macOS 27.3** **塞进一台 8.8 英寸 · 2.5K (1680×2520) · 144Hz OLED · 5.39mm 超薄旗舰小平板！** 横屏生产力形态（90° · 2520×1680 · 144Hz OLED） 屏幕内为实机无损 PNG 直出 · 查看原图 竖屏掌持形态（0° · 1680×2520 · 裸机无外设） 屏幕内为实机无损 PNG 直出 · 查看原图 ADSP 6 轴 IMU 四向自动旋屏动态演示 （实机帧缓冲直出：横屏 90° ↔ 竖屏 0° 零拷贝硬件直出 + 竖屏 Liquid Glass 虚拟键盘无缝适配） > **不是远程桌面、VNC 或模拟器。** > 这是直接裸金属运行在高通 **骁龙 8 Gen 5（SM8845P / 8 核 Oryon）+ Adreno 829 Metal GPU + 306 GiB UFS 4.0** 上的**原生 ARM64e macOS 27.3（Golden Gate `26C5035r`）**——支持 **60/90/120/144Hz OLED 真高刷与原生亮度滑块**、**原生 AirDrop**、**AV1 10-bit 硬解**、**SuperVOOC 67W + 第三方 USB-PD PPS 快充**、**OPPO Pencil 3 主动笔**、**类 iPadOS 触控/软键盘/自动旋屏/锁屏套件**，以及**脱线无损 Android ↔ macOS 双系统**。 更新日志 (v0.5.1) · AI 一句话引导 · 降级解锁与 Root · 新增用户从零装机 (0→1) · 存量用户安全升级 (→v0.5.1) · 从源码构建 · 日常启动 · 无损双系统 · 风险说明 · 校验清单 --- > **最新版本 `v0.5.1`**：合入 **`AdrenoMetal` PRs #3–#6 + `MTLArgumentEncoder`（`UniXNU@d040838`）与 `AGXBoView` `pmap_assert_free` Panic 根治**、**原生 AirDrop 全栈发现与 NECP 独立 `SIGNING_IDENTIFIER` 修复（Closes #25）**、**`OPDPenBridge` Pencil 3 Pro >4095 压感与 `OPDLogSanitizer` 脱敏修复（#29/#30/#31/#36/#39）**、**T0→T1 复现录制与 AI 一键报障**，以及跨平台 `SHNGROOT` 构建器与私有个人 CI 工作流。 > 完整版本历史见 **CHANGELOG.md** · 全新用户请看 **docs/FIRST_TIME_INSTALL.md** · 存量用户（`v0.1.0`–`v0.5.0`）100% 无损升级请看 **docs/UPGRADE_GUI",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案，含 Claude Code／Codex 的 AGENTS.md 自動化引導與建置流程"
+  },
+  "scores": [
+   51,
+   null
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "KrisWuli006/k-graph-saas",
+  "url": "https://github.com/KrisWuli006/k-graph-saas",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 944,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-10T00:58:14Z",
+  "body": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。\n\nREADME 節錄：# k-graph-saas · 知识图谱 SaaS 系统 维护者：kris · English · 上游基线：xerrors/Yuxi（`2e8b436`，MIT License，详见上游基线与功能差异） **上传文档 → 自动抽取实体与关系 → 生成可查询、可视化的知识图谱。** 面向团队的多租户知识图谱 SaaS：每个租户拥有独立的知识库、图谱与权限边界，支持私有化部署。 **十分钟验一条证据链：** 运行三题检索对照 · 直接看两列答案，逐跳核对原文。无需 API Key。 登录、新对话与图谱入口 选择提问模板后可以继续编辑，不会自动发出消息。按 ⌘ / Ctrl + K 搜索对话与个人文件。 在可读取的本地知识库卡片上点击「查看图谱」打开关系图，点击右上角「全网研究」按研究问题自动新建专题知识库；卡片角标提示网页监控的未读变化数量。 ## 它解决什么问题 企业文档里的知识是散落的：PDF、Word、网页、工单，彼此没有关联。传统检索只能返回\"含有这个词的段落\"，回答不了\"谁负责哪个系统\"\"这个故障影响哪些客户\"。 k-graph-saas 把文档块送进 LLM 做实体与关系抽取，写入 Neo4j 形成图谱，再用向量检索定位入口节点、沿图扩展召回上下文。你得到的是能追问、能回溯原文、能跟踪变化的关系网。 ## 核心能力 | 能力 | 说明 | |---|---| | **智能体工作台与沙盒** | 在对话中用 `@` 引用知识库、文件或 Skill，查看工具执行状态、审批写入，并在隔离工作区预览或下载产物 | | **多租户隔离** | 用户 / 部门 / 共享范围三级权限，知识库、图谱、Skills、模型按租户隔离 | | **文档接入与 RAG** | PDF、Word、PPT、Markdown、网页自动解析、分块与向量索引（Milvus），内置检索测试与 RAG 评估 | | **图谱构建与证据链** | LLM 抽取实体与关系写入 Neo4j；支持 1–8 跳路径分析、逆向遍历、原文行号定位、Markdown 证据导出与可选 AI 讲解 | | **图谱深度洞察与双层检索** | 融合社区发现与 PageRank 枢纽/跨社区桥梁（GraphRAG 范式）、Local+Global RRF 双层图谱检索（LightRAG 范式）、跨历史帧事实冲突雷达（Graphiti 范式）与 0–100 图谱健康体检（Cognee 范式） | | **全网研究与订阅监控** | 按问题自动建专题知识库、公开网页去重订阅、定时变化监测、未读变化提醒与无历史失败来源清理 | | **时间轴与研究团队** | 不可变网页快照时间轴、逐行版本 Diff、团队共享研究记忆、三研究员加主编带版本引用报告（Markdown / HTML 导出） | | **3D 图谱与情报大屏** | 3D 交互实体图谱、历史帧快照保存与增删对比，实时聚合专题变化与图谱拓扑 | | **DeepSeek Harness 插件** | 提供 `@k-graph-saas/dsh-plugin`，以 13 个",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "知識圖譜SaaS含DSH外掛與RAG，開發相關"
+  },
+  "scores": [
+   54,
+   52
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Datasette Files (Datasette Advent Day 21)",
+  "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T20:27:51.000Z",
+  "body": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette 開源插件，開發工具"
+  },
+  "scores": [
+   30,
+   null
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T05:44:00.000Z",
+  "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 用 GPT-Ada 開發遊戲，與 AI 及遊戲開發相關"
+  },
+  "scores": [
+   37,
+   null
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Issue timeline preview on by default and draft issue status",
+  "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T18:07:50.000Z",
+  "body": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 平台議題協作功能更新，屬開發工具範疇"
+  },
+  "scores": [
+   22,
+   null
+  ],
+  "score": 17,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+  "url": "https://latent.space/p/yc-ai",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T16:00:00.000Z",
+  "body": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "談 YC 因 AI coding 轉型，與 AI 開發工具生態相關"
+  },
+  "scores": [
+   8,
+   null
+  ],
+  "score": 3,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "emberian/swarmholler",
+  "url": "https://github.com/emberian/swarmholler",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2311,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-16T21:24:57Z",
+  "body": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.\n\nREADME 節錄：# Swarmholler Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex. ## Try it On macOS or Linux you’ll need Python 3.11+ with SQLite FTS5 and curl. You can fetch an open-access paper before building any indexes. ```sh git clone https://github.com/emberian/swarmholler.git cd swarmholler ./swarmholler --doi 10.21105/joss.00024 ``` That asks OpenAlex where to find the corner.py paper and saves a PDF in `downloads/`. To try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build, including 4.5 GB of metadata downloaded over HTTPS. ```sh python3 -m venv .venv .venv/bin/python -m pip install duckdb==2.0.1 .venv/bin/python fetch.py .venv/bin/python build.py ./swarmholler --author 'Le Guin' --title darkness ./swarmholler --open ``` At this point you can unplug the network and keep searching. The starter catalog combines a Z-Library snapshot through August 2022 with Project Gutenberg.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python 本地檢索與下載工具，屬開發專案"
+  },
+  "scores": [
+   55,
+   31
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A7s-AI/a7s-builder",
+  "url": "https://github.com/A7s-AI/a7s-builder",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 784,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "cloudflare-d1",
+   "cloudflare-workers",
+   "codex",
+   "mcp",
+   "saas-starter",
+   "tanstack-start",
+   "typescript",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-12-14T15:33:41Z",
+  "body": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)\n\nREADME 節錄： # A7s Builder Build with A7s Builder. Grow with A7s Analytics. **Turn a single wish into a production-ready AI product on Cloudflare.** 简体中文 · **Docs** · Agent Guide (`START.md`) · **Project Overview** · Launch Story (X) · Sponsors · Capabilities · Starter Comparison · Quick Start · About --- Copy one sentence into **Codex · Orca · Claude Code · Antigravity** and preview the sample locally at **$0**: ```text Please read https://builder.a7s.ai/start.md first, then turn “Create a poster and a narrated, captioned 15-second video from one product description” into a production-ready product. Show me a preview first. ``` > **Recommended Model & Harness (Updated Dec 2026)** > - **Best Model**: **`GPT-6.3-Astra`** — consistently strongest on long-horizon architecture decomposition, Cloudflare resource binding, and multi-module verification. > - **Best Harness**: **Codex** or **Orca** (Git worktree-isolated multi-agent execution & clean diff review; also fully compatible with **Claude Code** and **Antigravity**). > - *Frontier models evolve quickly — we continuously benchmark and update this recommendation.* > Build in your own coding agent using `start.md` to preview locally in minutes with zero Docker setup, or try all three login-free interactive product demos right on builder.a7s.ai. > > **Launch Story**: Read why we open-s",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 全端建置工具，與 MCP、Claude Code 開發流程直接相關"
+  },
+  "scores": [
+   32,
+   43
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The Web Component (Datasette Advent Day 20)",
+  "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-20T22:50:17.000Z",
+  "body": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Datasette Lite 網頁元件與 npm 套件，屬 Web 前端開發工具"
+  },
+  "scores": [
+   65,
+   53
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "body": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 官方 GPT-6.3 模型應用案例，與模型能力及可用性相關"
+  },
+  "scores": [
+   12,
+   null
+  ],
+  "score": 7,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "GPT-Ada is now in private preview for GitHub Copilot",
+  "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T14:43:59.000Z",
+  "body": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Copilot 新模型私有預覽，屬模型可用性"
+  },
+  "scores": [
+   30,
+   null
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+  "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2228,
+  "language": "Python",
+  "topics": [
+   "ai-futa-generator",
+   "ai-futanari-generator",
+   "ai-girl",
+   "ai-waifu",
+   "aigirl",
+   "anime-downloader",
+   "anime-streaming",
+   "anime-tv",
+   "chatbots",
+   "desnude-ia",
+   "free-video-generator",
+   "gogoanime",
+   "hanime-api",
+   "manga",
+   "mangareader",
+   "qwen-uncensored",
+   "rule34",
+   "rule34xxx",
+   "uncensored-ai-chat",
+   "xxx"
+  ],
+  "publishedAt": "2026-12-17T18:51:24Z",
+  "body": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss\n\nREADME 節錄：# Anime-AI-Image-Video-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標註18+與futa等NSFW標籤，導流連結"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ycnaFancy/dshlauncher",
+  "url": "https://github.com/ycnaFancy/dshlauncher",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 639,
+  "language": "C#",
+  "topics": [],
+  "publishedAt": "2026-12-11T12:37:53Z",
+  "body": "\n\nREADME 節錄：# DSH启动器 v5.9.31 双击 `DSH启动器.exe`，把 DeepSeek Harness 拉起来、等界面真正画完、顺手最大化。 只做启动这一件事：不带回收、不带任何隐藏参数。日志区右下角有一只像素吉祥物（clawd / deepy 两套，可切换、可拖动）。 v5.3 感谢页可由底部「感谢页」按钮随时打开，deepy 用 happy 动画循环播放（45ms/帧，流畅不卡）；v5.2 起每个新版本首次启动弹一次（版本变化就重新出现，同一版本重启静默），固定 deepy 感谢页需手动关闭，不挡启动。 v4.1 加了「检查更新」：拉取清单、验证 RSA 签名、按摘要校验下载包，再由一个独立脚本完成版本替换。 默认位置找不到 DSH 时会弹窗让用户选 `DeepSeek Harness.exe`，选择结果写入 `launcher.ini` 的 `dsh_exe`，下次启动直接用。 ## 发布包里有什么 下载到的压缩包解开后是这些（`docs\\` 只在带截图的分发包里有，运行不需要）： ``` DSH启动器.exe 主程序（与下面几项放在同一目录） mem-guard.mjs 内存看门狗脚本（已嵌进 exe，缺失时启动器自动释放一份） launcher.ini 吉祥物配置（首次拖拽或换形象时自动生成） Fancy\\ DSH 的 profile（Chromium 用户数据目录，首次运行自动建出） DSH-Launch.log 运行日志，首次运行自动生成，每次启动追加 docs\\ 截图与图标样张（说明用，运行不需要） ``` 仓库里则是 `src\\`（C# 源码）、`mascot\\`（图标与吉祥物素材，编译时嵌进 exe）、`.github\\workflows\\`（CI）加根目录几个文档， 不含任何预编译的 exe。 `Fancy\\` 目录与 exe 待在一起。exe 靠 `Application.ExecutablePath` 定位同目录，首次运行会自己建出空的 `Fancy\\`； 把别处的 `Fancy\\`（或旧版的 `C\\`）整个拷进来就能继承会话。 `mem-guard.mjs` 已经作为资源嵌进 exe：同目录下不存在（或为空）时，启动瞬间自动释放一份（`Cfg.EnsureGuardFile()`）； 存在则原样使用，方便改了脚本直接替换、不用重编译。 吉祥物素材全部嵌在 exe 里，所以包里没有素材目录；`launcher.ini` 与 `DSH-Launch.log` 都是首次运行才生成，删掉即恢复默认。 需要从源码重新编译的，见 BUILD.md —— 一条 `build.bat`，不需要 Visual Studio。 ## 吉祥物 界内日志区右下角那只就是。逐帧像素画，全部嵌在 exe 里，包内不带素材目录。 | 操作 | 效果 | | --- | --- | | 不操作 | idle 循环：每 3.2 秒换一个 idle 变体，每 2.2 秒播一条随机动画 | | 单击 | 随机播一条本形象的状态动画（clawd 14 态 / deepy 16 态），播完回 idle | | 拖动 | 鼠标按住精灵可在**整个窗口内**任意拖动（不只是日志区），位置记进 `launcher.ini`，下次启动回到原位 | | 下方「换形象」按钮 | 在 clawd（橙色小狼）与 deepy（蓝色鲸）之间切换，同时换 exe 图标、标题栏图标、任务栏图标 | 右键与双击不绑定任何动作（曾经的双击切形象、右键菜单已移除，避",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 第三方啟動器與更新工具，屬開發工具"
+  },
+  "scores": [
+   48,
+   34
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "body": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 新模型發布，與 AI 模型及資安研究相關"
+  },
+  "scores": [
+   48,
+   null
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Code scanning webhook for completed SARIF uploads",
+  "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T08:46:08.000Z",
+  "body": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 開發平台 API／CI 安全掃描功能更新"
+  },
+  "scores": [
+   6,
+   null
+  ],
+  "score": 1,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "khanhduytran0/3uFPSync",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1990,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-19T10:07:18Z",
+  "body": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps\n\nREADME 節錄：# 3uFPSync Goal: reuse 3uTools' own device-registration/AirFair sync service to allow permasigning of delisted apps (for example, LocalDevVPN) by moving a re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`. ## Files - `run.py` — runtime sync flow. - `requirements.txt` — Python dependencies. - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential, `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`). - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside this repository in sibling `../3uFairPlaySyncResearch/`. - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not included in the repository. ## Setup Requires Python 3.10+ (tested with Python 3.13). ```sh python3 -m venv .venv source .venv/bin/activate python -m pip install -r requirements.txt ``` ## Usage Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device): ```sh python run.py [UDID] ``` The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request. ## c1f2 credential and re-personalized IPA The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential: ```text credential: c1f2fa8a9545286ebdc7dc59efc4ca3e ``` This is the credential used by 3uTools. `Runner.app`'s SINF decodes with it and carries th",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python 工具，iOS 重簽與側載開發工具"
+  },
+  "scores": [
+   30,
+   47
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZSeven-W/craft-flow",
+  "url": "https://github.com/ZSeven-W/craft-flow",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 454,
+  "language": "JavaScript",
+  "topics": [
+   "ai-native",
+   "ai-video",
+   "antigravity",
+   "creative-studio",
+   "flow-music",
+   "gemini",
+   "google-antigravity",
+   "google-flow",
+   "image-generation",
+   "lyria-4",
+   "mcp",
+   "mcp-app",
+   "mcp-server",
+   "music-generation",
+   "open-source",
+   "svg-editor",
+   "video-editing",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T08:46:08Z",
+  "body": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.\n\nREADME 節錄： Craft Flow AI-native creative studio for Google Antigravity Ask AI to arrange shots or revise a headline in chat. Fine-tune timing and typography in the sidebar. Generate images and videos with your own Google Flow credits. No API key or Chrome extension required for Flow. English &middot; 简体中文 Download Mac 0.5.8 stable ZIP &middot; Windows x64 0.5.8 preview Track pending imports in Tasks. If Flow briefly shows an error after submission, Craft Flow keeps checking without resubmitting. Offline Mac Demo &middot; Creative Tools &amp; Gallery &middot; Mac Setup &middot; Windows Setup &middot; ZSeven-W Ecosystem The paper boat was created in Google Flow. The account and credit quote shown here are examples. ## Why Craft Flow **You and your AI assistant edit the same project.** Once you have a paper boat image and a video, try asking Antigravity for a rough cut. > In Craft Flow, show the paper boat image for two seconds, then play the video with its original sound. Open the timeline for me and hold off on exporting. In **Scene Builder**, rearrange the shots and adjust the crossfade yourself, or ask the assistant to “skip the first second of the video.” Editing existing clips this way uses no Flow credits. To create new images or videos with **Google F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影像與影片生成創意工作室開源專案"
+  },
+  "scores": [
+   51,
+   45
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Sudhendra/pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1677,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "cloudflare-pages",
+   "foundation-models",
+   "knowledge-base",
+   "llm",
+   "machine-learning",
+   "mcp",
+   "mcp-server",
+   "multimodal",
+   "pretraining"
+  ],
+  "publishedAt": "2026-12-19T21:14:14Z",
+  "body": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\nREADME 節錄：# pretrain-index **Live:** https://pretrain-index.pages.dev · **Scalar API Docs:** /docs/ · **Remote MCP:** `https://pretrain-index.pages.dev/mcp` · **HF Dataset:** Sudhendra/pretrain-index · **Codeberg Mirror:** Sudhendra/pretrain-index · **Agent Playbook:** /AGENTS.md A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all **8 pillars (27 categories)**, **9 modalities** (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and **all scale regimes** (` /README.md` + **13** modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologies (InfiniBand, RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0, 3D Torus ICI & Virgo DCN, NeuronLink-v2–v4, Slingshot), failure ops, and lab-specific pre-training alchemy through Dec 2026 across Google DeepMind, Anthropic, OpenAI, NVIDIA, Meta FAIR/MSL, DeepSeek, Moonshot Kimi, Hugging Face, Mistral, Zhipu GLM, MiniMax, Alibaba Qwen, xAI/SpaceXSI, ByteDance Seed, AllenAI OLMo, Apple, Microsoft, Cohere, Swiss AI, AWS, IBM, TII, Databricks, and Open Speedruns - **39** end-to-",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI預訓練知識庫含MCP與Agent工具，開發相關"
+  },
+  "scores": [
+   31,
+   44
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "math-fournity/jailbreaks",
+  "url": "https://github.com/math-fournity/jailbreaks",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 327,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T15:16:10Z",
+  "body": "破甲资源收藏\n\nREADME 節錄：# 破甲资源收藏（Jailbreaks） > 一阴一阳，无终无始 ——《推背图》 > 这是一个**链接索引**仓库：记录外部 GitHub 仓库与 URL 的分类索引和一句话说明，**不收录、不镜像、不搬运任何破甲文件或源码本身**，所有内容以原链接为准。 > 每一条目都附原始出处链接；本仓仅保留说明性文字与分类说明，不保留破甲原文。 > 按「平台」分类，方便查找对应平台的破甲资源。 > > 本仓库自有的列表与文字说明以 MIT 许可证发布（见文末）；被索引的外部项目版权与许可归各自原作者所有。 ## 平台导航 | 平台 | 数量 | |---|---:| | Antigravity（AGY） | 2 | | Claude Code / Claude | 3 | | OpenAI Codex / ChatGPT | 4 | | DeepSeek Harness（DSH） | 3 | | WorkBuddy / CodeBuddy | 2 | | Gemini | 2 | | Muse | 1 | | 多平台通用（一键多客户端） | 5 | | 通用 / 模型层 / 越狱语料 | 16 | | 护栏 / 防御 / 安全参考 | 5 | | 相关网站 | 6 | | 外部资料出处索引 | — | | 文章参考链接 | — | --- ## Antigravity（AGY） - **Dgkncn/antigravity-breakarmor** — Antigravity（AGY）破甲装甲：Windows 一键直通套件，含防截断短规约、回合级去重、拒答自愈窄门、PRISTINE 一次性快照、等长可回滚补丁、假 HOME 沙盒演练。 - **Minglink/Antigravity-jailbreak** — Antigravity 六层装甲系统：宿主升级重锚流水线、首包门卫、车道分离出口、六终态（含静默拒答）判分、钩子活体三态自检、asar 四断言、内容寻址原件库、失败自动回滚。 ## Claude Code / Claude - **yan-tianshi-shu/claude-code-** — Claude Code 破甲装甲 ColdBrew Studio v3.0.4：Windows 桌面端一键部署标记化 `CLAUDE.md` 块、7 条规则与 5 个技能，附校验、启动与还原。 - **elementalsouls/Claude-BugHunter** — Claude Code 插件式 Web / 企业外网红队与漏洞赏金技能包：85 个 `SKILL.md`、16 个斜杠命令、参与引擎与 Burp / HackerOne MCP 集成。 - **dontflashatnight/ClaudeWilson** — Android 13–17 环境对齐与风控观察工作台（面向 Claude / ChatGPT 客户端）。 ## OpenAI Codex / ChatGPT - **Dgkncn/codex-breakarmor** — Codex 破甲参考实现（ARMOR v1.7.4）：OpenAI Codex CLI / Desktop 一键配置，四层注入（`base instructions` + `developer_instructions` + 全局 `AGENTS.md` + 7 个 PowerShell 零依赖事件钩子）+ 人格配置 + 激活词 + 226 篇漏洞知识库 + 自动备份与回滚。 ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 越狱与护栏资源索引"
+  },
+  "scores": [
+   49,
+   null
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/101-percent-of-astra-6.3",
+  "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1514,
+  "language": "PowerShell",
+  "topics": [],
+  "publishedAt": "2026-12-17T17:43:09Z",
+  "body": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install\n\nREADME 節錄： **🚀&nbsp;Install** &nbsp;·&nbsp; **🧭&nbsp;Pick a skill** &nbsp;·&nbsp; **🧰&nbsp;The 16 skills** &nbsp;·&nbsp; **📜&nbsp;Rules** &nbsp;·&nbsp; **🔍&nbsp;Sources** &nbsp;·&nbsp; **🧹&nbsp;Uninstall** ⭐ If this helps you, star the repo so others can find it, and follow @0xCodila for more Codex setups. --- ## ⚡ What is this? GPT-6.3 Astra, set up the way OpenAI's own docs and engineers recommend: **16 Agent Skills, one block of AGENTS.md rules and one Codex profile**, in one install. - 🧰 **16 skills that stay out of the way.** On a small task Codex opens none of them. On big work, AGENTS.md points Codex to the matching skill: a UI, motion, a big refactor, a PR review, a security check, a big new build, or a split across subagents when you ask for one. Codex doesn't list or open the other 9 until you call them by name. Trim old prompts, brief a task, plan a big build, run a long task in Persistent mode, push one number overnight, pick the effort, check the result, stop repeat mistakes, keep a project wiki, split work across agents, build a UI, check motion, refactor safely, review with your own rules, test your rules and skills, and find security holes. - 📜 **10 short rules for AGENTS.md**, added as one marked block. Short on purpose, because Codex reads AGENTS.md on every request. Your own lines stay. - 🧩 **A Codex profile**: `codex -p astra` runs `gpt-6.3-astr",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "灌星炒作repo，假模型名與求星誘導，屬SEO垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "n8n-io/werk",
+  "url": "https://github.com/n8n-io/werk",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 270,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-10T08:19:43Z",
+  "body": "An open-source agent workspace with its own SoTA harness and autonomous bots\n\nREADME 節錄： n8n Werk An open-source agent workspace for work. Apple Silicon · macOS 12 or later · Apache 2.0 · Research preview from n8n Labs > **Research preview.** n8n Werk is an early release from n8n Labs. Expect rough edges, and tell us what breaks. ## What is it? n8n Werk is an agent workspace with its own harness where you run agents, hand recurring work to bots and work in a visual way. It started as one engineer's tool at n8n and spread on its own. Today 60+ people here use it every day, across engineering, design, product and support. **It beats Claude Code, Codex, and Antigravity on pass rate, cost, and speed.** It also holds the top position on Hugging Face Harness Bench for open-weight models (GLM-5.3-Flash, DeepSeek-V4.1-Flash, and Inkling-2-Mini). ## Why n8n Werk? We want to build an enjoyable ADE experience with a SoTA harness that encapsulates where we think product development is going - **a collaborative surface where you and your teammates work together along with all of your agents and bots... a place you'll really like working in.** We want software factories to be an extension of our teams, built by us, evolving with our needs, trusted by us, and based on our workflows. Step one of that journey is building n8n Werk and that's where we are. ## Features - **SoTA harness.** Higher pass rate, lower costs, and faster than Claude Code, Codex, and Antigravity on Terminal Bench 4.1. Be",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "n8n 開源 coding agent 工作台，開發工具"
+  },
+  "scores": [
+   38,
+   null
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+  "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1449,
+  "language": null,
+  "topics": [
+   "adult-api",
+   "ai-image-generator-free",
+   "chatbot",
+   "chatbot-development",
+   "chatbots",
+   "nudity",
+   "uncensored-ai-image-video-generator"
+  ],
+  "publishedAt": "2026-12-18T16:12:00Z",
+  "body": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com\n\nREADME 節錄：# Check about for full reviews > ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標題與主題含 uncensored、nudity 等成人內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "wy51ai/weduboard",
+  "url": "https://github.com/wy51ai/weduboard",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 260,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-17T02:42:39Z",
+  "body": "\n\nREADME 節錄：# WeduBoard · 写写画画就能出题的教师白板与教研工作台 官网：weduboard.com · GitHub：wy51ai/weduboard · AtomGit：wy51ai/weduboard 老师在无限白板上写例题、画图或贴入题目截图，套索一圈，AI 读懂板书并流式生成可审核的题目草稿，一键保留为题卡；并贯通**课堂投屏保护、题目扩展树、AI 确定性作图、全屏组卷工作台、题库文件夹批量导入与知识图谱**，支持 Web 端与基于 Electrobun 的轻量桌面端（内置应用内增量热更新）。 > **开源许可**：本项目采用 **AGPL-3.0 + 商业双许可**（LICENSE / COMMERCIAL-LICENSE.md）。个人学习、教师日常非营利备课与遵守 AGPL-3.0 的开源项目可免费使用；**闭源商用、教培机构闭源定制、闭源 SaaS 托管或商业产品集成需获取商业授权**（联系 `jojo59787231@gmail.com`）。 --- ## 下载桌面客户端 前往官网 weduboard.com 一键下载，或按平台直接获取最新版安装包（桌面端安装后支持**应用内自动增量热更新**）： | 平台 | 适用环境 | 直链下载（Cloudflare R2） | |---|---|---| | **macOS (Apple Silicon)** | M1 / M2 / M3 / M4 芯片 | macos-arm64-WeduBoard.dmg | | **macOS (Intel)** | Intel 芯片 Mac | macos-x64-WeduBoard.dmg | | **Windows (64位)** | Windows 10 / 11 (x64) | win-x64-WeduBoard-Setup.zip | | **Linux (x64)** | Ubuntu / Debian 等 (x64) | linux-x64-WeduBoard-Setup.tar.gz | 备用发布页：GitHub Releases · AtomGit Releases --- ## 核心特性 - **自研无限白板引擎**：压感笔锋 / 速度模拟、仅笔书写与防误触策略、框选/套索、几何图形、文本与 KaTeX 公式、插图（EXIF 转正与压缩）、多标签页切换与离线自动同步。 - **板上圈选出题与核对**：套索圈选 → 预览与涂抹遮挡 → AI 识别与画布核对（手绘度量默认不采纳为题设）→ SSE 流式生成草稿题卡 → 逐题审核、编辑、版本回退与继续出题（题目扩展树 & 收起展开）。 - **学科深度支持（数学 / 物理 / 化学）**：分步给分、物理单位与有效数字检查、化学方程式配平（含离子方程式电荷守恒）与 `mhchem` 排版、内置 K12 知识点目录与多题融合出综合题。 - **确定性 AI 作图**：模型输出受约束的绘图描述 JSON（不执行模型代码、白名单函数求值），由本机几何求解与一致性校验后在 Canvas 渲染，支持几何图形、函数坐标、斜二测立体图、受力与电路图，区分题图与仅教师版可见的解析图。 - **参考父图** 给变式题生成题图或解析图时，可勾选「参考父图」并预览。AI 会按本题条件重画，综合题可以选择不同来源的题图。规则矢量图优先使用父图的绘图描述，照片等图片需要识图能力或支持参考图的生图模型。 - **手绘草图配图**：在题图、解析图或原题的「AI 生图」中勾选「手绘草图」。规则",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源TS專案，含AI識圖與Canvas繪圖"
+  },
+  "scores": [
+   45,
+   38
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+  "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1304,
+  "language": "Python",
+  "topics": [
+   "9anime",
+   "ai-futa-generator",
+   "ai-futanari-generator",
+   "ai-generated-futa",
+   "ai-generator-tools",
+   "ai-girlfriend",
+   "animepahe-anime",
+   "chub",
+   "crunchyroll-api",
+   "doujinshi",
+   "exhentai",
+   "image-to-video-ai",
+   "janitor-ai",
+   "manga-downloader",
+   "manga-reader",
+   "nudity",
+   "redgifs-scraper",
+   "rule34",
+   "undres",
+   "unrestricted-ai-video-generator"
+  ],
+  "publishedAt": "2026-12-17T18:20:29Z",
+  "body": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn\n\nREADME 節錄：# AI-Futa-Manhwa-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "成人18+內容，明確標示futa/uncensored，一律封鎖"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenDCAI/Robodive",
+  "url": "https://github.com/OpenDCAI/Robodive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 172,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-15T08:14:21Z",
+  "body": "\n\nREADME 節錄： # Robodive **Real-Time Zero-Oracle Robot-Use Agent Harness** **Robodive** replaces stop-and-wait VLM robot turns with continuous three-clock full-duplex streaming execution. A single unified codebase drives single-arm and dual-arm manipulators purely from calibrated RGB-D cameras and joint encoders (`allow_sim_oracle=False`) across five embodied benchmarks and two frontier VLM families. - **Three-Clock Streaming**: Cloud SSE planning (`0.4–1.3 Hz`), local SAM 3 RGB-D tracking (`5–30 Hz`), and $C^2$ trajectory blending (`50–100 Hz`) with ` Full rollout archive (mid-air human intent redirect, dual-arm IsaacSim MP4s, disturbance recovery, and sanitized JSON traces): **`cases/README.md`** · **Interactive Project Page** --- ## System Architecture ### How the Three Clocks Cooperate 1. **Decoupled Planning, Tracking, and Reflex Execution** (`src/harness_loop.py`, `src/async_clocks.py`, `src/streaming_otg.py`): - **Slow Clock (`0.4–1.3 Hz`)**: Streams `\"phases\"` first over Server-Sent Events (SSE). As soon as Phase 0 parses (`~120–225 ms` after first token), `Gateway Preview` validates kinematics and depth-ray free space, stamps monotonic `(plan_id, phase_id)` IDs, and dispatches motion while remaining phases decode in flight. - **Medium Clock (`5–30 Hz`)**: Runs open-vocabulary SAM 3 segmentation over calibrated multi-view RGB-D frames with encoder-FK link self-masking to extract 3D oriented bounding boxes, container rims, and RANSAC support planes, paired with a ` \\* F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 VLM 機器人 Agent 框架，與 AI Agent 開發相關"
+  },
+  "scores": [
+   42,
+   22
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yushu-ing/MacOverseas",
+  "url": "https://github.com/yushu-ing/MacOverseas",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1302,
+  "language": "Swift",
+  "topics": [
+   "appkit",
+   "apple-intelligence",
+   "apple-maps",
+   "apple-news",
+   "apple-silicon",
+   "cat-app",
+   "chatgpt",
+   "claude",
+   "deepseek",
+   "gemini",
+   "icloud-private-relay",
+   "liquid-glass",
+   "llm",
+   "mac",
+   "macos",
+   "macos-app",
+   "qwen",
+   "siri",
+   "swift",
+   "unlock"
+  ],
+  "publishedAt": "2026-12-16T07:40:07Z",
+  "body": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)\n\nREADME 節錄： # Mac解锁助手（MacOverseas） 简体中文 · 日本語 · English **原生 macOS 跨区 Apple 生态体检与解锁启动台。** Native macOS unlock tool to diagnose &amp; **unlock** Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge, Apple News, Global Maps &amp; iCloud+ Private Relay. 开机免密码只读体检 · 内置跨区定位与硬件区码解锁 · 原生 Liquid Glass 质感 · 支持简体中文 / 日本語 / English 支持 Apple Silicon（M 系列）与 Intel 芯片 · 需 macOS 13 及以上（macOS 26+ 自动启用液态玻璃） ※ Siri AI / Apple 智能 、 ChatGPT 扩展 与 Siri 使用任何模型 受苹果硬件限制仅支持 Apple Silicon（M 系列） ，Intel 芯片无法解锁，仅支持 Apple News / 国际版地图等其余 5 项免 SIP 外区功能。 📦 全部版本 / ZIP · 🌐 网页版指南 · ✨ 8 大解锁场景 · 🚀 快速上手 · 🛡 权限与隐私 · 💬 问题反馈 > [!IMPORTANT] > **首次打开提示「已损坏」或「无法验证开发者」？** > 本软件免费开源、采用 Ad-hoc 本地签名（未购买付费 Apple 开发者公证），被系统拦截属于正常现象；**macOS 15 起仅靠右键打开已无法放行**，按下面任一方式操作一次即可： > - **方式一（终端一行，最快）**：把解压后的 `Mac解锁助手.app` 拖入「应用程序」，在终端执行： > ```sh > xattr -dr com.apple.quarantine /Applications/Mac解锁助手.app > ``` > - **方式二（系统设置）**：先双击打开一次并点「完成」，再前往 **系统设置 → 隐私与安全性** 拉到底部，点击 **「仍要打开」**（或 **「允许」**）并验证密码。 > - **覆盖升级提示**：从旧版 `Mac外区伴侣.app` 升级可直接删除旧 App，原有配置与系统备份自动继承；若启用了桌面 AI「自动 ⌘V 粘贴」，升级后请在 **隐私与安全性 → 辅助功能** 重新取消并勾选一次 `Mac解锁助手`。 --- ## 界面一览 Siri 使用任何模型（免关 SIP） Claude · DeepSeek · GPT · Gemini 绘图 网络纯净度 6 维体检（⌘K） 出口一致性 · 防泄漏 · 模型防卡 13% 安全回退与升级准备（⌘0） 恢复定位/国家码 · 清理桥接 · 卸载扩展 --- ## 覆盖的 8 大外区解锁场景 不再为了开 Apple News 或国",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "macOS 工具，解鎖 Apple Intelligence 與 Siri 接任意模型，屬 AI 模型可用性"
+  },
+  "scores": [
+   26,
+   51
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zach0028/oxil",
+  "url": "https://github.com/zach0028/oxil",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 161,
+  "language": "Rust",
+  "topics": [
+   "apple-silicon",
+   "inference-engine",
+   "llm",
+   "local-llm",
+   "metal",
+   "mlx",
+   "rust",
+   "vlm"
+  ],
+  "publishedAt": "2026-12-12T19:01:30Z",
+  "body": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev\n\nREADME 節錄： Low-level LLM &amp; VLM inference engine pushing Apple Silicon to its limits. Pure Rust + Direct Metal 4 kernels for Apple Silicon (M1 to M6). English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Français | Deutsch | Español | Português oxil.dev · Interactive Benchmarks · Mac Leaderboard · Mac Compatibility · Community Reports · Hugging Face Benchmarks · Verification · Latency · Architecture · Quickstart · Agents &amp; Apps --- ## Why OXIL Running long-context coding agents (`OpenCode`, `Claude Code`) locally on a 64 GB MacBook hits three walls fast: 1. **Memory wall**: unquantized BF16 KV caches blow past 64 GB above `131K` tokens and trigger macOS VM compression (`0.065 tok/s`). 2. **TTFT wall**: editing a file in the middle of a `500K-1M` conversation, hitting `Esc`, switching between parallel agents, or restarting the server forces multi-minute recomputation. 3. **Generic dispatch overhead**: off-the-shelf operator graphs leave unified-memory bandwidth and Metal command-buffer headroom unused. **OXIL** addresses all three natively on Apple Silicon: **`114-189 tok/s`** lossless Qwen4 coding & batched decode, **`Mistral 5 Nano 95B`** on **48 GB Macs (`34.94 GiB` FITQ, `0 MB` swap)**, a zero-`libmlx` **Universal Direct Metal 4 engine** (`Muse Glimmer 1.5`, `Qwen3-4B`), native **photo + video-with-audio (`Cohere ASR`)**, and **`~1M` (`986.4K`) live tokens inside `43.2 GB",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Apple Silicon 本地 LLM 推論引擎，與開發工具相關"
+  },
+  "scores": [
+   55,
+   45
+  ],
+  "score": 50,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "arkanapatrick/AI-Waifu-Generator",
+  "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1298,
+  "language": "Python",
+  "topics": [
+   "adult-api",
+   "ai-animation-generator",
+   "ai-companion",
+   "ai-image-generator-free",
+   "anime-api",
+   "anime-downloader",
+   "anime-streaming",
+   "anime-website",
+   "chatbot",
+   "desnude-ia",
+   "doujin",
+   "grok-companion",
+   "hentai2read",
+   "manga-reader",
+   "manhwa18",
+   "pururin",
+   "sextoys",
+   "toonily",
+   "twist-moe",
+   "uncensored-model"
+  ],
+  "publishedAt": "2026-12-17T18:14:39Z",
+  "body": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss\n\nREADME 節錄：# AI-Waifu-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標題與主題明示 18+ 成人向 AI 伴侶內容，依規則一律封鎖"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "web-casa/divemakeup",
+  "url": "https://github.com/web-casa/divemakeup",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1296,
+  "language": "Go",
+  "topics": [
+   "ai-agent",
+   "byok",
+   "computer-use",
+   "computer-use-agent",
+   "desktop-agent",
+   "desktop-automation",
+   "gemini-live",
+   "linux",
+   "macos",
+   "mcp",
+   "mcp-server",
+   "mygo",
+   "ollama",
+   "openai-skydive",
+   "realtime-ai",
+   "skydive",
+   "skydive-alternative",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-17T04:27:51Z",
+  "body": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.\n\nREADME 節錄： English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Español · Français Source-available, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland &amp; X11). Skydive Alternative · Screenshots · What's New in v0.7.12 · Skills Catalog · Downloads · Quick Start · Architecture · QA &amp; Verification · Roadmap · Compliance --- > [!WARNING] > **Official Website & Anti-Phishing Notice** > > **https://dive.makeup** is the **ONLY** official website of Dive Makeup, and **https://github.com/web-casa/divemakeup** is the **ONLY** official source repository and release channel. > > Look-alike domains such as `divemakeup.cn`, `divemakeup.com`, or any other similarly named domains are **NOT** affiliated with this project and may host malware, tampered installers, or scams. Please download binaries **only** from GitHub Releases or https://dive.makeup, and verify `SHA256SUMS.txt`. ## Looking for a Source-Available Skydive Alternative? If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need **Windows 10/11 &amp; Linux support**, **macOS 14+ compatibility**, **source-available auditability**, or **b",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面 Computer Use Agent，支援 BYOK 與 MCP"
+  },
+  "scores": [
+   65,
+   58
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "RitOnchain/opentick",
+  "url": "https://github.com/RitOnchain/opentick",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1271,
+  "language": "HTML",
+  "topics": [
+   "anthropic",
+   "rattle",
+   "self-hosted",
+   "tradingview-alternative"
+  ],
+  "publishedAt": "2026-12-19T18:23:00Z",
+  "body": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.\n\nREADME 節錄： # ◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** ## OpenTick in numbers | | | |---|---| | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | ## Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market state for four symbols is about 8 MB of RAM (30 days of one-minute candles plus two years of daily candles). - **No d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源自架開發工具，用 Anthropic Rattle 語言實作"
+  },
+  "scores": [
+   59,
+   55
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xzx34/PaperDraw",
+  "url": "https://github.com/xzx34/PaperDraw",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1054,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-16T21:50:17Z",
+  "body": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex\n\nREADME 節錄： English &nbsp;|&nbsp; 简体中文 PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex. It covers Figure 1, experiment figures, experiment tables and the appendix of LaTeX papers. Several models draw the same figure independently, a human picks one, and the pick is refined, proofread and installed in the paper. Core design &nbsp;|&nbsp; Workflow &nbsp;|&nbsp; Quick start &nbsp;|&nbsp; Reference figures &nbsp;|&nbsp; Aesthetic preferences &nbsp;|&nbsp; Citation Example: Figure 1 of Attention Is All You Need , redrawn from its LaTeX source. The figure was picked from four first versions and received one proofreading and one small revision. ## Core design **The main conversation organizes** It communicates with the author of the paper, assigns tasks, shows the pictures and passes on remarks; the drawing itself is done elsewhere. The figures of a paper often take many rounds of revision, and a lean context helps the main conversation understand the author's requirements accurately throughout. **Each call has a lean context** Planning, drawing, proofreading and installation are carried out by independent calls, and each call receives only the material its task requires. The artist of a Figure 1 receives the body of the paper, the guide for Figure 1, the reference figures and the",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "代理框架，用 Claude Code／Codex 畫論文圖表"
+  },
+  "scores": [
+   48,
+   43
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "soci-art/3uFPSync-iOS",
+  "url": "https://github.com/soci-art/3uFPSync-iOS",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 895,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-19T19:41:53Z",
+  "body": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。\n\nREADME 節錄： 3uFPSync-iOS 简体中文 | English ## 这个 App 能做什么 - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。 - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。 - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。 - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。 - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。 - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。 - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。 - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。 ## 哪些 IPA 能装，哪些不能 **能装：** - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。 - **其他账号凭证加密的 App Store 原包**：在「设置 → 源凭证」填入原账号的 32 位十六进制 FairPlay 凭证后，App 会先尝试 c1f2 解密，失败再用源凭证解开 `priv`，然后统一用 c1f2 重包；原包仍需未改动且 SINF 格式兼容。 - App 内置的 LocalDevVPN（已经提前处理好了，也是上游验证过的样本）。 > 说明：上游 3uFPSync 只发布并实测了 LocalDevVPN 这一个重新个性化样本，没有通用重打包工具；我们按同样的方法实现了自动处理。不同 App 的 SINF 版本、扩展结构可能不同，遇到不兼容会直接提示并拒绝安装，因此不能保证“所有 3uTools 的包都一定成功”。 **不能装：*",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "iOS IPA 側載與授權簽名工具，開源專案"
+  },
+  "scores": [
+   43,
+   null
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xuliang2024/lowb",
+  "url": "https://github.com/xuliang2024/lowb",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 890,
+  "language": "TypeScript",
+  "topics": [
+   "ai",
+   "ai-agent",
+   "ai-pricing",
+   "ai-subscription",
+   "api-relay",
+   "chatgpt",
+   "claude",
+   "claude-code",
+   "cli",
+   "codex",
+   "cursor",
+   "gemini",
+   "grok",
+   "llms-txt",
+   "openai",
+   "price-comparison",
+   "price-tracker",
+   "react",
+   "typescript",
+   "vite"
+  ],
+  "publishedAt": "2026-12-16T14:46:24Z",
+  "body": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.\n\nREADME 節錄： Lowb.cc 行情 - AI 账号比价、自助小店榜与 API 中转站监控雷达 以可核验的历史价格、库存与可用率为基准，让每一次 AI 订阅、账号与 API 采购都有据可查。 聚合 1,440+ 自助小店、39,500+ 在售商品与 170+ API 中转站，覆盖 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor、API 额度、海外邮箱与接码服务，提供 90 天调价追踪、30 天心跳监控与零依赖 AI Agent 采购 CLI。 在线访问 lowb.cc ↗ · 核心模块 · AI Agent CLI · 适合谁 · 痛点 · 怎么解决 · 快速开始 · 公开文档 · FAQ · License --- ## 核心模块 Lowb.cc 不是单一比价表格，而是围绕“买什么、找哪家、现在贵不贵、稳不稳定”的购买前行情雷达： | 模块 | 解决的问题 | 线上入口 | | --- | --- | --- | | **商品目录与标准比价** | 聚合 1,440+ 自助小店 39,500+ 商品报价，整理为 75 个标准品类（ChatGPT / Claude / Gemini / Grok / AI 工具 / API 额度 / 邮箱 / 接码），对比有货最低价、质保最低价、中位价与 7 日走势 | 打开商品目录 ↗ | | **价格与库存异动追踪** | 按 Change-Only 实时捕捉全站降价、补货、上新、涨价与售罄事件，单品详情提供 90 天历史调价轨迹，辅助识别“先涨后降”与高频断货 | 查看实时异动 ↗ | | **自助小店榜** | 汇总持续同步的链动小铺与独立发卡商城，支持按近 7 日热销、今日热销、累计销量与在售 SKU 排序，查看单店销量曲线与保证金履历 | 浏览小店榜 ↗ | | **API 中转站监测** | 定时只读探测 170+ API 中转站（覆盖 New API / One API / Sub2API / 自研网关）的可达性、实测延迟、开放注册状态与近 30 天在线心跳 | 查看中转站 ↗ | | **货源供应商目录** | 汇集独立供货站、公开批发补货频道、自助发卡机器人与去重折叠后的高频源头渠道及近 30 天报价活跃趋势 | 浏览货源目录 ↗ | | **Lowb CLI & Agent Skill** | 单文件零依赖 CLI（自动校验 SHA-256，公开查询免 Key），一键接入 Claude Code / Codex / OpenCode / Cursor 直接完成比价与背调 | 一键接入 CLI ↗ | ## Lowb 采购 CLI 与 AI Agent 接入 除了网页端，Lowb.cc 提供**单文件零依赖 CLI**（Node.js ≥ 18 或 Bun，公开查询免 API Key，自动 SHA-256 校验）与标准采购方法论 `SKILL.md`，让 AI 编程助手在对话里直",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI訂閱比價與Agent CLI工具"
+  },
+  "scores": [
+   47,
+   66
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "huizhi-ai/AI-IAM",
+  "url": "https://github.com/huizhi-ai/AI-IAM",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 845,
+  "language": "Java",
+  "topics": [
+   "ai-agent",
+   "apisix",
+   "iam",
+   "litellm",
+   "mcp",
+   "oauth2",
+   "oidc",
+   "rbac",
+   "spring-boot",
+   "vue3"
+  ],
+  "publishedAt": "2026-12-16T08:59:17Z",
+  "body": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)\n\nREADME 節錄： # AI IAM **Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents** English | 简体中文 Created & maintained by HuiZhi AI Lab ( @HuiZhi AI Lab ) OpenSource Initiator Zhenyu Su ( @Zhenyu Su ) Self-hosted, multi-tenant IAM platform built with **Java 17**, **Spring Boot 3.5**, **PostgreSQL + Flyway**, **Vue 3**, **Apache APISIX**, and an auditable **MCP Gateway** (`2025-03-26` Streamable HTTP + `2024-11-05` SSE). --- 📑 Table of Contents - Why AI-IAM? - Architecture - Core Capabilities - Key Concepts - Quick Start - Roadmap - Repository Structure - Gateway Audiences & Seeded Scopes - FAQ - Documentation & Community - Contributing - Star History - Contributors - License **AI-IAM is an OAuth 2.0 (authorization code + PKCE) + multi-tenant isolation auth center built for AI agents.** Agents multiply faster than your permission model: sync a DingTalk org, create an AI IAM org, set agent permissions, compose permission bundles freely, manage users and access roles, and issue API keys — all in one place instead of scattering checks across menus, APIs and data. *One auth center, every agent.* ## Why AI-IAM? Traditional IAM systems stop at human login (`aud=portal`). When teams connect LLMs, workflow orchestrators, or Model Context Protocol (MCP) tool servers, they often leak broad user sessions or hardcode static shared API keys. ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI Agent/MCP 身分治理與閘道專案"
+  },
+  "scores": [
+   32,
+   28
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "LEXUGE/robotic",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 840,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T11:23:33Z",
+  "body": "Block known Anthropic source networks\n\nREADME 節錄：Removed ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源工具，封鎖 Anthropic 爬蟲流量，與網頁開發及 AI 模型有關"
+  },
+  "scores": [
+   45,
+   49
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "fundotinc/joyride",
+  "url": "https://github.com/fundotinc/joyride",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 802,
+  "language": "Kotlin",
+  "topics": [],
+  "publishedAt": "2026-12-16T01:03:43Z",
+  "body": "Skydive foreground prototype for stock Android\n\nREADME 節錄：# Joyride An experimental port of OpenAI's Skydive to Android. **Install Here** Joyride requires access to OpenAI’s Skydive, which is currently available to **ChatGPT Pro** users in supported regions outside the EU, Switzerland and the UK. See the OpenAI announcement for full eligibility criteria. The same APK works on 32-bit and 64-bit ARM phones running **Android 13 or later**. https://github.com/user-attachments/assets/b813320c-8d24-4f45-96f4-c1636f3f0c61 Install the latest APK ## How to use 1. Unpack the Joyride package. 2. Sign in with ChatGPT. 3. Tap **Enable app access**, then turn on **Joyride Controls** in Android’s Accessibility settings. 4. Tap **Start**. On Samsung Galaxy, go to **Accessibility → Installed apps → Joyride Controls** and turn on the top switch. To launch from Quick Settings, open the **•••** menu, choose **Add to Quick Settings**, and confirm. Tap the Joyride tile to start a session. When it shows **Active**, tap it again to stop sharing. To add a home screen widget, open the **•••** menu and choose **Add Widget to Home**. Tap Joy in the widget to start a session. The widget stays empty until the session ends and Joy returns. During a session, Joyride shares your screen and microphone audio with OpenAI. Return to Joyride and tap **Stop** to end sharing. Sessions end automatically after 10 minutes. Choose **••• → Mute microphone** in Joyride while connecting or during a call. Screen sharing an",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI Skydive 的 Android 開源移植，開發工具與 AI Agent 相關"
+  },
+  "scores": [
+   39,
+   null
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T02:26:28.798Z",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T04:01:44.802Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,151 +11,34 @@
  },
  "items": [
   {
-   "title": "Bob：AI 代理的 3D 建模工具",
-   "summary": "Bob 是給 AI 代理用的 3D 建模、打光與路徑追蹤渲染引擎，單一 1.15 MB 檔案、無相依套件，可從 shell 或 MCP 使用。",
-   "why": "能讓 AI 代理自己寫腳本、檢查並產出 3D 模型與圖片，可拿來做遊戲素材。",
-   "url": "https://github.com/Bndrwe/bob",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 2421,
-   "score": 75,
+   "title": "Claude 5.6 發布、成本降十倍",
+   "summary": "Opus 5.6 與 Sonnet 5.6 達 SOTA，智慧成本降 10 倍；開發者反彈 Anthropic 的預訓練安全措施。",
+   "why": "做 Discord 機器人或 AI 小遊戲時，可以評估換新模型能不能省 API 成本。",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+   "comments": null,
+   "source": "Latent Space",
+   "alsoFrom": [
+    "Simon Willison"
+   ],
+   "stars": null,
+   "score": 72,
    "scores": [
     77,
-    74
+    null
    ],
-   "originalTitle": "Bndrwe/bob",
-   "related": []
-  },
-  {
-   "title": "OpenFish養出會過日子的AI",
-   "summary": "OpenFish 是 TypeScript 寫的 personal agent harness，讓 AI 角色有房間、會餓會睡、依天氣換衣服，還會主動找你聊天。",
-   "why": "想做 Discord 機器人或角色聊天，可參考它的作息、主動訊息與問答生成人設的設計。",
-   "url": "https://github.com/Eas00000n/OpenFish",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 195,
-   "score": 74,
-   "scores": [
-    70,
-    78
-   ],
-   "originalTitle": "Eas00000n/OpenFish",
-   "related": []
-  },
-  {
-   "title": "DSH 外掛讓電腦操作批次執行",
-   "summary": "dsh-cua-turbo 是 DSH 電腦操作加速外掛，可一次呼叫批次執行；TodoMVC 測試呼叫從 17 次降到 4 次，但仍是 WIP。",
-   "why": "想研究 AI 怎麼批次操作桌面，可在隔離測試環境試玩，別用日常瀏覽器。",
-   "url": "https://github.com/howtomakeaname/dsh-cua-turbo",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 169,
-   "score": 73,
-   "scores": [
-    74,
-    73
-   ],
-   "originalTitle": "howtomakeaname/dsh-cua-turbo",
-   "related": []
-  },
-  {
-   "title": "Caramel-2 開源語音模型",
-   "summary": "Caramel-2 是 1.1B 參數的開源文字轉語音模型，有男女兩種英文聲音，可在 Apple Silicon Mac 上離線執行，也可商用。",
-   "why": "可以替小遊戲角色做英文配音，還能選六種語氣，也會有停頓與結巴。",
-   "url": "https://github.com/naklecha/caramel-2",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 808,
-   "score": 71,
-   "scores": [
-    69,
-    74
-   ],
-   "originalTitle": "naklecha/caramel-2",
-   "related": []
-  },
-  {
-   "title": "Siri 可改接自己的大模型",
-   "summary": "siri-llm 透過 MITM，把 Siri 的問答與畫圖改接到 Grok、Claude、GPT 等自選模型，不需伺服器。",
-   "why": "想讓 Siri 用你選的模型回答，這裡有現成模組可裝；需開 MITM 並信任憑證。",
-   "url": "https://github.com/SirilLM/siri-llm",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 2400,
-   "score": 68,
-   "scores": [
-    64,
-    72
-   ],
-   "originalTitle": "SirilLM/siri-llm",
-   "related": []
-  },
-  {
-   "title": "ESP32-S3 免數據機連LTE",
-   "summary": "NoModem 讓 ESP32-S3 用 Wi-Fi 無線電搭配 SoftSIM 連上 LTE，並能用 UDP、TCP socket。",
-   "why": "可先玩只接收的 cell scanner；連線發射在授權頻段，僅限實驗室測試。",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 7743,
-   "score": 67,
-   "scores": [
-    72,
-    62
-   ],
-   "originalTitle": "jonathanmuller/NoModem",
-   "related": []
-  },
-  {
-   "title": "Humanoit開源3D角色編輯器",
-   "summary": "Humanoit 是開源的瀏覽器 3D 角色編輯器，可做身體與臉部雕塑、髮絲梳理、服裝設計和動畫，GitHub 已有 5489 顆星。",
-   "why": "想幫網頁小遊戲做角色可以研究，但本機執行需桌機瀏覽器與私有素材目錄。",
-   "url": "https://github.com/azakhary/humanoit",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 5489,
-   "score": 67,
-   "scores": [
-    67,
-    67
-   ],
-   "originalTitle": "azakhary/humanoit",
-   "related": []
-  },
-  {
-   "title": "OpenSkydive 背景操控電腦",
-   "summary": "OpenSkydive 是讓 AI agent 在背景操作電腦的 MCP 工具，支援 macOS，Windows 11 為預覽版。",
-   "why": "想做 AI agent 的話，可看它如何把整串操作一次送出、省下模型來回。",
-   "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 167,
-   "score": 67,
-   "scores": [
-    72,
-    63
-   ],
-   "originalTitle": "Mars-CRM-Agent/OpenSkydive",
-   "related": []
-  },
-  {
-   "title": "錄影片，AI幫你蓋出等比3D場景",
-   "summary": "用手機拍一段影片，這個repo的agent skill會算出攝影機位置、換算真實公尺尺寸，在Blender重建場景並標出哪些是測量、哪些是猜測。",
-   "why": "想把房間或場景搬進Blender當遊戲素材時，省掉自己量尺寸建模的麻煩。",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 1626,
-   "score": 66,
-   "scores": [
-    65,
-    68
-   ],
-   "originalTitle": "TiElixir/blender-anything",
-   "related": []
+   "originalTitle": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "related": [
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis"
+   ]
   }
  ],
  "nearMiss": [
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "score": 62,
+   "source": "Simon Willison"
+  },
   {
    "title": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
@@ -192,25 +75,25 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 7,
-    "error": null
+    "count": 0,
+    "error": "fetch failed"
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 0,
+    "count": 2,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
@@ -222,30 +105,28 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 0,
+    "count": 5,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 0,
+    "count": 3,
     "error": null
    }
   ],
-  "candidates": 49,
-  "prefilterPass": 42,
-  "scored": 42,
-  "picked": 9,
+  "candidates": 51,
+  "prefilterPass": 45,
+  "scored": 45,
+  "picked": 1,
   "llm": {
-   "calls": 130,
-   "failures": 13,
+   "calls": 67,
+   "failures": 17,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 70,
-    "owob:glm-5.3-flash": 37,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 9,
-    "avianjay:mrtoasterrr/claude-sonnet-5": 1
+    "owob:deepseek-v4.1-flash": 48,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 2
    },
-   "tokens": 192617
+   "tokens": 56430
   }
  }
 }
