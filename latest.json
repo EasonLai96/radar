@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T04:01:44.802Z",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T03:27:58.006Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,29 +9,7 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "Claude 5.6 發布、成本降十倍",
-   "summary": "Opus 5.6 與 Sonnet 5.6 達 SOTA，智慧成本降 10 倍；開發者反彈 Anthropic 的預訓練安全措施。",
-   "why": "做 Discord 機器人或 AI 小遊戲時，可以評估換新模型能不能省 API 成本。",
-   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
-   "comments": null,
-   "source": "Latent Space",
-   "alsoFrom": [
-    "Simon Willison"
-   ],
-   "stars": null,
-   "score": 72,
-   "scores": [
-    77,
-    null
-   ],
-   "originalTitle": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-   "related": [
-    "https://simonwillison.net/2026/Dec/21/artificial-analysis"
-   ]
-  }
- ],
+ "items": [],
  "nearMiss": [
   {
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -44,12 +22,6 @@
    "url": "https://github.com/web-casa/divemakeup",
    "score": 61,
    "source": "GitHub 新專案"
-  },
-  {
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
-   "score": 59,
-   "source": "Simon Willison"
   }
  ],
  "stats": {
@@ -75,58 +47,55 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 0,
-    "error": "fetch failed"
+    "count": 15,
+    "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 4,
+    "count": 6,
     "error": null
    },
    {
     "id": "hf",
     "name": "Hugging Face Blog",
-    "count": 2,
+    "count": 0,
     "error": null
    },
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 5,
+    "count": 3,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 5,
+    "count": 4,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 1,
     "error": null
    }
   ],
-  "candidates": 51,
-  "prefilterPass": 45,
-  "scored": 45,
-  "picked": 1,
+  "candidates": 60,
+  "prefilterPass": 22,
+  "scored": 22,
+  "picked": 0,
   "llm": {
-   "calls": 67,
-   "failures": 17,
-   "byRoute": {
-    "owob:deepseek-v4.1-flash": 48,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 2
-   },
-   "tokens": 56430
+   "calls": 23,
+   "failures": 23,
+   "byRoute": {},
+   "tokens": 0
   }
  }
 }

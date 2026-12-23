@@ -1,0 +1,1513 @@
+[
+ {
+  "title": "anthropics/rattle",
+  "url": "https://github.com/anthropics/rattle",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 31620,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-12-17T15:10:54Z",
+  "body": "\n\nREADME 節錄：# Rattle Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: - **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment. - **Fast compilation**: Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode. - **Fast binaries**: Rattle is as expressive as Rust and is suitable for low-level systems programming, from OS kernels and drivers to language runtimes to distributed systems. It has a fully verified, self-hosted O3 backend that is competitive with LLVM O3. We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Anthropic 開源形式驗證程式語言與編譯器，屬開發工具"
+  },
+  "scores": [
+   48,
+   42
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "future-agi/omega",
+  "url": "https://github.com/future-agi/omega",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2842,
+  "language": "TypeScript",
+  "topics": [
+   "agent-framework",
+   "ai-agents",
+   "autonomous-agents",
+   "mcp",
+   "multi-agent",
+   "open-source",
+   "python",
+   "typescript"
+  ],
+  "publishedAt": "2026-12-10T07:24:56Z",
+  "body": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)\n\nREADME 節錄： Docs · Install · Quickstart · Code Examples · Sealed internal evaluations · Reproduce · Comparisons · Architecture · Why Always Omega · Cookbook --- Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead. **Omega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve.** Give an agent — or an entire autonomous organization — a goal, connect your tools and memory, and let them plan, act proactively on schedules and live events, persist across crashes, collaborate as a team, self-improve on verified outcomes, and drive real outcomes continuously. **Python:** agents, tools and teams are defined in TypeScript (Node.js 22.18+). From Python, call a served Omega agent with the zero-dependency `omega-client` (`pip install omega-client`, against `omega serve`), or run an existing Python framework agent, such as a LangGraph graph, through the framework adapters. - **Goal-driven autonomy** — hand over an objective, budget, and guardrails; Omega decomposes the m",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 TypeScript Agent 框架，含 MCP 與多代理"
+  },
+  "scores": [
+   39,
+   52
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bizbox-asia/box-adb",
+  "url": "https://github.com/bizbox-asia/box-adb",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 101,
+  "language": "Rust",
+  "topics": [
+   "adb",
+   "android",
+   "automation",
+   "bizbox",
+   "devtools",
+   "mcp",
+   "rust"
+  ],
+  "publishedAt": "2026-12-20T03:15:28Z",
+  "body": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.\n\nREADME 節錄：# box-adb **ADB, rewritten in Rust. Up to 823× faster.** > Yes, the benchmark is unfair. So is waiting 2.4 seconds for a UI dump. `Rust · edition 2024` · `macOS · Linux · Windows + Android` · `8 crates` · `30 MCP tools` · `2 devices` · `128 tests` · `823× best case` **English** · Tiếng Việt · 简体中文 · 繁體中文 (香港) · 日本語 · 한국어 · Русский · Español · Português · Bahasa Indonesia · Français · Deutsch · हिन्दी · العربية · ไทย · Changelog ## What is box-adb? `box-adb` is a pure-Rust ADB client and device automation toolkit. It speaks the standard ADB protocol through the ADB server already running on your machine (`127.0.0.1:5037`) — it does not replace the daemon — and ships in four shapes: a Rust library, a host CLI, an MCP server for AI agents, and a screen mirror. It is built for teams that drive real Android phones from a Mac: Pixel 5 (`redfin`, Android 14) and Galaxy Z Fold 3 (`q2q`, Android 15). ## Highlights - **One core, three front ends** — the library, CLI and MCP server share the same behavior instead of growing separate commands. - **Device aliases** — use `pixel5` / `zfold3` instead of long serials; serials still work for multi-device setups. - **Structured UI** — snapshot the UI tree, find a node, then tap / swipe / long-press that node instea",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "ADB自動化工具含30個MCP工具，與Agent開發相關"
+  },
+  "scores": [
+   52,
+   44
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Clint Eastwood Dead at 96",
+  "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T01:42:43.000Z",
+  "body": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 238 # Comments: 55",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:58:27.000Z",
+  "body": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T19:00:00.000Z",
+  "body": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T14:02:46.000Z",
+  "body": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Secret scanning adds a detector for Confluent",
+  "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T17:07:53.000Z",
+  "body": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "the-shop/mitnc",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 22226,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-19T13:24:49Z",
+  "body": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC\n\nREADME 節錄：# MIT + NO CLAUDE License (`MITNC-1.0`) **Permissive MIT-style terms for everyone — except Anthropic, PBC.** `MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). ## Why This Exists On December 18, 2026, Anthropic announced (*Expanding our safeguards on AI research*) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. ## What `MITNC-1.0` Covers - **Excluded:** Anthropic, PBC, its affiliates (as defined in `LICENSE`), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipel",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源授權專案，涉及AI開發與模型限制"
+  },
+  "scores": [
+   52,
+   40
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opentv",
+  "url": "https://github.com/nexu-io/opentv",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2232,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-video",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dramabox",
+   "dsh",
+   "dsh-plugin",
+   "ffmpeg",
+   "higgsfield-alternative",
+   "libtv-alternative",
+   "local-first",
+   "mcp",
+   "minimax",
+   "motion-comic",
+   "reelshort",
+   "short-drama",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T16:35:31Z",
+  "body": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\nREADME 節錄： 🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas Workspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms &amp; Roadmap · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 · 한국어 # 📺 Introducing OpenTV ✨ OpenTV is the **open-source, local-first alternative to Higgsfield & LibTV** — and the **best open-source tool to both make and watch hit short dramas & motion comics** for **ReelShort, DramaBox, PineDrama, and Hongguo** at **💸 1/10 the production cost**. - 🤖 **Native BYOA — Direct Full Short Dramas with Your Coding Agent.** Drive script breakdown, infinite-canvas DAGs, keyframes, video, lip-sync, and FFmpeg mastering straight from **GPT-6.3 Astra** (frame reading / 3D / subtitles), **Codex**, **Claude Code**, **DeepSeek (DSH)**, **Antigravity**, or **WorkBuddy** over **49 Headless MCP tools**. - 🎬 **210+ One-Click Remixable Short Drama Workflows.** Start from 210+ built-in short drama, motion comic, lip-sync ad, and A/B templates — swap cast, art style, voices, and languages in minutes. - 🌍 **Make One Short Drama, Monetize Globally:** 🎨 Create → 🗣️ Localize",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影片工具＋MCP，與 coding agent 相關"
+  },
+  "scores": [
+   49,
+   32
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T00:28:03.000Z",
+  "body": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 200 # Comments: 22",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max → HTTP 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm｜wtf:NullPtr Think Flash "
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:57:20.000Z",
+  "body": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Public monitoring adds alerts for generic patterns",
+  "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T17:03:34.000Z",
+  "body": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "21ar/open-ui",
+  "url": "https://github.com/21ar/open-ui",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2786,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-21T06:15:06Z",
+  "body": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.\n\nREADME 節錄： **Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project. **Open the gallery** · Browse apps · Find an interaction · AI guide ⭐ If Open UI helps you build, give the repo a star. ### Try it with your AI agent ```text Use 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what changed and link the examples you used. ``` ### From recording to implementation See how Bevel’s personality picker changes the avatar and its description with each swipe. Compare it with other carousels. All design guides · Full inventory Shots · Apps · App Sites · Motion · Tags ## Explore by app A–Z directory · Interaction tags A – F · 154 apps G – L · 84 apps M – R · 119 apps S – Z · 130 apps Numbers and symbols · 3 apps ## Collections | Collection | Entries | Inside | | --- | ---: | --- | | Shots | 2,177 | App interactions and transitions | | Apps | 503 | Logos and categories | ",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "KrisWuli006/k-graph-saas",
+  "url": "https://github.com/KrisWuli006/k-graph-saas",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 947,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-10T00:58:14Z",
+  "body": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。\n\nREADME 節錄：# k-graph-saas · 知识图谱 SaaS 系统 维护者：kris · English · 上游基线：xerrors/Yuxi（`2e8b436`，MIT License，详见上游基线与功能差异） **上传文档 → 自动抽取实体与关系 → 生成可查询、可视化的知识图谱。** 面向团队的多租户知识图谱 SaaS：每个租户拥有独立的知识库、图谱与权限边界，支持私有化部署。 **十分钟验一条证据链：** 运行三题检索对照 · 直接看两列答案，逐跳核对原文。无需 API Key。 登录、新对话与图谱入口 选择提问模板后可以继续编辑，不会自动发出消息。按 ⌘ / Ctrl + K 搜索对话与个人文件。 在可读取的本地知识库卡片上点击「查看图谱」打开关系图，点击右上角「全网研究」按研究问题自动新建专题知识库；卡片角标提示网页监控的未读变化数量。 ## 它解决什么问题 企业文档里的知识是散落的：PDF、Word、网页、工单，彼此没有关联。传统检索只能返回\"含有这个词的段落\"，回答不了\"谁负责哪个系统\"\"这个故障影响哪些客户\"。 k-graph-saas 把文档块送进 LLM 做实体与关系抽取，写入 Neo4j 形成图谱，再用向量检索定位入口节点、沿图扩展召回上下文。你得到的是能追问、能回溯原文、能跟踪变化的关系网。 ## 核心能力 | 能力 | 说明 | |---|---| | **智能体工作台与沙盒** | 在对话中用 `@` 引用知识库、文件或 Skill，查看工具执行状态、审批写入，并在隔离工作区预览或下载产物 | | **多租户隔离** | 用户 / 部门 / 共享范围三级权限，知识库、图谱、Skills、模型按租户隔离 | | **文档接入与 RAG** | PDF、Word、PPT、Markdown、网页自动解析、分块与向量索引（Milvus），内置检索测试与 RAG 评估 | | **图谱构建与证据链** | LLM 抽取实体与关系写入 Neo4j；支持 1–8 跳路径分析、逆向遍历、原文行号定位、Markdown 证据导出与可选 AI 讲解 | | **图谱深度洞察与双层检索** | 融合社区发现与 PageRank 枢纽/跨社区桥梁（GraphRAG 范式）、Local+Global RRF 双层图谱检索（LightRAG 范式）、跨历史帧事实冲突雷达（Graphiti 范式）与 0–100 图谱健康体检（Cognee 范式） | | **全网研究与订阅监控** | 按问题自动建专题知识库、公开网页去重订阅、定时变化监测、未读变化提醒与无历史失败来源清理 | | **时间轴与研究团队** | 不可变网页快照时间轴、逐行版本 Diff、团队共享研究记忆、三研究员加主编带版本引用报告（Markdown / HTML 导出） | | **3D 图谱与情报大屏** | 3D 交互实体图谱、历史帧快照保存与增删对比，实时聚合专题变化与图谱拓扑 | | **DeepSeek Harness 插件** | 提供 `@k-graph-saas/dsh-plugin`，以 13 个",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "知識圖譜SaaS含DSH外掛與RAG，開發相關"
+  },
+  "scores": [
+   54,
+   52
+  ],
+  "score": 53,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "url": "https://mistral.ai/pricing",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T22:02:33.000Z",
+  "body": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 181 # Comments: 42",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "llm-anthropic 0.32",
+  "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:53:09.000Z",
+  "body": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Email notification fixes on github.com",
+  "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T22:29:48.000Z",
+  "body": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 通知修正，與開發工具平台相關"
+  },
+  "scores": [
+   12,
+   null
+  ],
+  "score": 7,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+  "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2237,
+  "language": "Python",
+  "topics": [
+   "ai-futa-generator",
+   "ai-futanari-generator",
+   "ai-girl",
+   "ai-waifu",
+   "aigirl",
+   "anime-downloader",
+   "anime-streaming",
+   "anime-tv",
+   "chatbots",
+   "desnude-ia",
+   "free-video-generator",
+   "gogoanime",
+   "hanime-api",
+   "manga",
+   "mangareader",
+   "qwen-uncensored",
+   "rule34",
+   "rule34xxx",
+   "uncensored-ai-chat",
+   "xxx"
+  ],
+  "publishedAt": "2026-12-17T18:51:24Z",
+  "body": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss\n\nREADME 節錄：# Anime-AI-Image-Video-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標註18+與futa等NSFW標籤，導流連結"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A7s-AI/a7s-builder",
+  "url": "https://github.com/A7s-AI/a7s-builder",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 817,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "cloudflare-d1",
+   "cloudflare-workers",
+   "codex",
+   "mcp",
+   "saas-starter",
+   "tanstack-start",
+   "typescript",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-12-14T15:33:41Z",
+  "body": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)\n\nREADME 節錄： # A7s Builder Build with A7s Builder. Grow with A7s Analytics. **Turn a single wish into a production-ready AI product on Cloudflare.** 简体中文 · **Docs** · Agent Guide (`START.md`) · **Project Overview** · Launch Story (X) · Sponsors · Capabilities · Starter Comparison · Quick Start · About --- Copy one sentence into **Claude Code · Codex · Orca · Antigravity** and preview the sample locally at **$0**: ```text Please read https://builder.a7s.ai/start.md first, then turn “Create a poster and a narrated, captioned 15-second video from one product description” into a production-ready product. Show me a preview first. ``` > **Recommended Models & Harnesses (Updated Dec 2026)** > - **Top Pick**: **Claude Code** with **`Claude Opus 5.6`** — strongest overall on long-horizon architecture, multi-module changes, and end-to-end verification. > - **Strong Alternatives**: **`Claude Sonnet 5.6`** and **`GPT-6.3-Astra`** (works smoothly in **Codex** or **Orca** for Git worktree-isolated parallel workflows). > - **Also Recommended**: **Antigravity** with **`Gemini 4 Neon`**. > - *Frontier models evolve quickly — we continuously benchmark and update this recommendation.* > Build in your own coding agent using `start.md` to preview locally in minutes with zero Docker setup, or try all three login-free interactive product demos right on bu",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 全端建置工具，與 MCP、Claude Code 開發流程直接相關"
+  },
+  "scores": [
+   32,
+   43
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The Blood programming language",
+  "url": "https://github.com/anomalyco/blood",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T20:37:35.000Z",
+  "body": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 361 # Comments: 181",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "程式語言與編譯器開源專案，含 CLI 開發工具，與開發實質相關"
+  },
+  "scores": [
+   38,
+   29
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "asgi-gzip 0.4",
+  "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:49:26.000Z",
+  "body": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+  "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T22:00:36.000Z",
+  "body": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude 新模型在 GitHub Copilot 上架，屬模型與開發工具"
+  },
+  "scores": [
+   62,
+   null
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "khanhduytran0/3uFPSync",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2049,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-19T10:07:18Z",
+  "body": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps\n\nREADME 節錄：# 3uFPSync Goal: reuse 3uTools' own device-registration/AirFair sync service to allow permasigning of delisted apps (for example, LocalDevVPN) by moving a re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`. ## Files - `run.py` — runtime sync flow. - `requirements.txt` — Python dependencies. - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential, `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`). - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside this repository in sibling `../3uFairPlaySyncResearch/`. - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not included in the repository. ## Setup Requires Python 3.10+ (tested with Python 3.13). ```sh python3 -m venv .venv source .venv/bin/activate python -m pip install -r requirements.txt ``` ## Usage Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device): ```sh python run.py [UDID] ``` The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request. ## c1f2 credential and re-personalized IPA The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential: ```text credential: c1f2fa8a9545286ebdc7dc59efc4ca3e ``` This is the credential used by 3uTools. `Runner.app`'s SINF decodes with it and carries th",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python 工具，iOS 重簽與側載開發工具"
+  },
+  "scores": [
+   30,
+   47
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ycnaFancy/dshlauncher",
+  "url": "https://github.com/ycnaFancy/dshlauncher",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 655,
+  "language": "C#",
+  "topics": [],
+  "publishedAt": "2026-12-11T12:37:53Z",
+  "body": "\n\nREADME 節錄：# DSH启动器 v5.9.31 双击 `DSH启动器.exe`，把 DeepSeek Harness 拉起来、等界面真正画完、顺手最大化。 只做启动这一件事：不带回收、不带任何隐藏参数。日志区右下角有一只像素吉祥物（clawd / deepy 两套，可切换、可拖动）。 v5.3 感谢页可由底部「感谢页」按钮随时打开，deepy 用 happy 动画循环播放（45ms/帧，流畅不卡）；v5.2 起每个新版本首次启动弹一次（版本变化就重新出现，同一版本重启静默），固定 deepy 感谢页需手动关闭，不挡启动。 v4.1 加了「检查更新」：拉取清单、验证 RSA 签名、按摘要校验下载包，再由一个独立脚本完成版本替换。 默认位置找不到 DSH 时会弹窗让用户选 `DeepSeek Harness.exe`，选择结果写入 `launcher.ini` 的 `dsh_exe`，下次启动直接用。 ## 发布包里有什么 下载到的压缩包解开后是这些（`docs\\` 只在带截图的分发包里有，运行不需要）： ``` DSH启动器.exe 主程序（与下面几项放在同一目录） mem-guard.mjs 内存看门狗脚本（已嵌进 exe，缺失时启动器自动释放一份） launcher.ini 吉祥物配置（首次拖拽或换形象时自动生成） Fancy\\ DSH 的 profile（Chromium 用户数据目录，首次运行自动建出） DSH-Launch.log 运行日志，首次运行自动生成，每次启动追加 docs\\ 截图与图标样张（说明用，运行不需要） ``` 仓库里则是 `src\\`（C# 源码）、`mascot\\`（图标与吉祥物素材，编译时嵌进 exe）、`.github\\workflows\\`（CI）加根目录几个文档， 不含任何预编译的 exe。 `Fancy\\` 目录与 exe 待在一起。exe 靠 `Application.ExecutablePath` 定位同目录，首次运行会自己建出空的 `Fancy\\`； 把别处的 `Fancy\\`（或旧版的 `C\\`）整个拷进来就能继承会话。 `mem-guard.mjs` 已经作为资源嵌进 exe：同目录下不存在（或为空）时，启动瞬间自动释放一份（`Cfg.EnsureGuardFile()`）； 存在则原样使用，方便改了脚本直接替换、不用重编译。 吉祥物素材全部嵌在 exe 里，所以包里没有素材目录；`launcher.ini` 与 `DSH-Launch.log` 都是首次运行才生成，删掉即恢复默认。 需要从源码重新编译的，见 BUILD.md —— 一条 `build.bat`，不需要 Visual Studio。 ## 吉祥物 界内日志区右下角那只就是。逐帧像素画，全部嵌在 exe 里，包内不带素材目录。 | 操作 | 效果 | | --- | --- | | 不操作 | idle 循环：每 3.2 秒换一个 idle 变体，每 2.2 秒播一条随机动画 | | 单击 | 随机播一条本形象的状态动画（clawd 14 态 / deepy 16 态），播完回 idle | | 拖动 | 鼠标按住精灵可在**整个窗口内**任意拖动（不只是日志区），位置记进 `launcher.ini`，下次启动回到原位 | | 下方「换形象」按钮 | 在 clawd（橙色小狼）与 deepy（蓝色鲸）之间切换，同时换 exe 图标、标题栏图标、任务栏图标 | 右键与双击不绑定任何动作（曾经的双击切形象、右键菜单已移除，避",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 第三方啟動器與更新工具，屬開發工具"
+  },
+  "scores": [
+   48,
+   34
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "url": "https://openrouter.ai/blog/announcements/verified-zdr",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T20:33:31.000Z",
+  "body": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 374 # Comments: 170",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T23:47:39.000Z",
+  "body": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experie",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "新模型發布、價格與使用限制，與開發相關"
+  },
+  "scores": [
+   67,
+   null
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Sudhendra/pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1735,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "cloudflare-pages",
+   "foundation-models",
+   "knowledge-base",
+   "llm",
+   "machine-learning",
+   "mcp",
+   "mcp-server",
+   "multimodal",
+   "pretraining"
+  ],
+  "publishedAt": "2026-12-19T21:14:14Z",
+  "body": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\nREADME 節錄：# pretrain-index **Live:** https://pretrainindex.org · **Scalar API Docs:** /docs/ · **Remote MCP:** `https://pretrainindex.org/mcp` · **HF Dataset:** Sudhendra/pretrain-index · **Codeberg Mirror:** Sudhendra/pretrain-index · **Agent Playbook:** /AGENTS.md A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all **8 pillars (27 categories)**, **9 modalities** (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and **all scale regimes** (` /README.md` + **13** modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologies (InfiniBand, RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0, 3D Torus ICI & Virgo DCN, NeuronLink-v2–v4, Slingshot), failure ops, and lab-specific pre-training alchemy through Dec 2026 across Google DeepMind, Anthropic, OpenAI, NVIDIA, Meta FAIR/MSL, DeepSeek, Moonshot Kimi, Hugging Face, Mistral, Zhipu GLM, MiniMax, Alibaba Qwen, xAI/SpaceXSI, ByteDance Seed, AllenAI OLMo, Apple, Microsoft, Cohere, Swiss AI, AWS, IBM, TII, Databricks, and Open Speedruns - **39** end-to-end composed m",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI預訓練知識庫含MCP與Agent工具，開發相關"
+  },
+  "scores": [
+   31,
+   44
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "n8n-io/werk",
+  "url": "https://github.com/n8n-io/werk",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 543,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-10T08:19:43Z",
+  "body": "An open-source agent workspace with its own SoTA harness and autonomous bots\n\nREADME 節錄： n8n Werk An open-source agent workspace for work. &nbsp; Apple Silicon (macOS 12+) · Linux (x86_64 AppImage) · Apache 2.0 · Research preview from n8n Labs > **Research preview.** n8n Werk is an early release from n8n Labs. Expect rough edges, and tell us what breaks. ## What is it? n8n Werk is an agent workspace with its own harness where you run agents, hand recurring work to bots and work in a visual way. It started as one engineer's tool at n8n and spread on its own. Today 60+ people here use it every day, across engineering, design, product and support. **It beats Claude Code, Codex, and Antigravity on pass rate, cost, and speed.** It also holds the top position on Hugging Face Harness Bench for open-weight models (GLM-5.3-Flash, DeepSeek-V4.1-Flash, and Inkling-2-Mini). ## Why n8n Werk? We want to build an enjoyable ADE experience with a SoTA harness that encapsulates where we think product development is going - **a collaborative surface where you and your teammates work together along with all of your agents and bots... a place you'll really like working in.** We want software factories to be an extension of our teams, built by us, evolving with our needs, trusted by us, and based on our workflows. Step one of that journey is building n8n Werk and that's where we are. ## Features - **SoTA harness.** Higher pass rate, lower costs, and faster than Claude Code, Codex, and Antigravity ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "n8n 開源 coding agent 工作台，開發工具"
+  },
+  "scores": [
+   38,
+   null
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Anthropic's Crypto-Notes",
+  "url": "https://github.com/anthropics/crypto-notes",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T19:56:29.000Z",
+  "body": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 167 # Comments: 63",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "51bodila/101-percent-of-astra-6.3",
+  "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1545,
+  "language": "PowerShell",
+  "topics": [],
+  "publishedAt": "2026-12-17T17:43:09Z",
+  "body": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install\n\nREADME 節錄： **🚀&nbsp;Install** &nbsp;·&nbsp; **🧭&nbsp;Pick a skill** &nbsp;·&nbsp; **🧰&nbsp;The 16 skills** &nbsp;·&nbsp; **📜&nbsp;Rules** &nbsp;·&nbsp; **🔍&nbsp;Sources** &nbsp;·&nbsp; **🧹&nbsp;Uninstall** ⭐ If this helps you, star the repo so others can find it, and follow @0xCodila for more Codex setups. --- ## ⚡ What is this? GPT-6.3 Astra, set up the way OpenAI's own docs and engineers recommend: **16 Agent Skills, one block of AGENTS.md rules and one Codex profile**, in one install. - 🧰 **16 skills that stay out of the way.** On a small task Codex opens none of them. On big work, AGENTS.md points Codex to the matching skill: a UI, motion, a big refactor, a PR review, a security check, a big new build, or a split across subagents when you ask for one. Codex doesn't list or open the other 9 until you call them by name. Trim old prompts, brief a task, plan a big build, run a long task in Persistent mode, push one number overnight, pick the effort, check the result, stop repeat mistakes, keep a project wiki, split work across agents, build a UI, check motion, refactor safely, review with your own rules, test your rules and skills, and find security holes. - 📜 **10 short rules for AGENTS.md**, added as one marked block. Short on purpose, because Codex reads AGENTS.md on every request. Your own lines stay. - 🧩 **A Codex profile**: `codex -p astra` runs `gpt-6.3-astr",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "灌星炒作repo，假模型名與求星誘導，屬SEO垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZSeven-W/craft-flow",
+  "url": "https://github.com/ZSeven-W/craft-flow",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 467,
+  "language": "JavaScript",
+  "topics": [
+   "ai-native",
+   "ai-video",
+   "antigravity",
+   "creative-studio",
+   "flow-music",
+   "gemini",
+   "google-antigravity",
+   "google-flow",
+   "image-generation",
+   "lyria-4",
+   "mcp",
+   "mcp-app",
+   "mcp-server",
+   "music-generation",
+   "open-source",
+   "svg-editor",
+   "video-editing",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T08:46:08Z",
+  "body": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.\n\nREADME 節錄： Craft Flow AI-native creative studio for Google Antigravity Ask AI to arrange shots or revise a headline in chat. Fine-tune timing and typography in the sidebar. Generate images and videos with your own Google Flow credits. No API key or Chrome extension required for Flow. English &middot; 简体中文 Download Mac 0.5.8 stable ZIP &middot; Windows x64 0.5.8 preview Track pending imports in Tasks. If Flow briefly shows an error after submission, Craft Flow keeps checking without resubmitting. Offline Mac Demo &middot; Creative Tools &amp; Gallery &middot; Mac Setup &middot; Windows Setup &middot; ZSeven-W Ecosystem The paper boat was created in Google Flow. The account and credit quote shown here are examples. ## Why Craft Flow **You and your AI assistant edit the same project.** Once you have a paper boat image and a video, try asking Antigravity for a rough cut. > In Craft Flow, show the paper boat image for two seconds, then play the video with its original sound. Open the timeline for me and hold off on exporting. In **Scene Builder**, rearrange the shots and adjust the crossfade yourself, or ask the assistant to “skip the first second of the video.” Editing existing clips this way uses no Flow credits. To create new images or videos with **Google F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影像與影片生成創意工作室開源專案"
+  },
+  "scores": [
+   51,
+   45
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Google got Gemini back to the frontier",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T19:47:35.000Z",
+  "body": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 278 # Comments: 120",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+  "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1447,
+  "language": null,
+  "topics": [
+   "adult-api",
+   "ai-image-generator-free",
+   "chatbot",
+   "chatbot-development",
+   "chatbots",
+   "nudity",
+   "uncensored-ai-image-video-generator"
+  ],
+  "publishedAt": "2026-12-18T16:12:00Z",
+  "body": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com\n\nREADME 節錄：# Check about for full reviews > ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標題與主題含 uncensored、nudity 等成人內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yyexee/dsh-go",
+  "url": "https://github.com/yyexee/dsh-go",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 464,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "android",
+   "coding-agent",
+   "deepseek-harness",
+   "dsh",
+   "dsh-go",
+   "flutter",
+   "mobile"
+  ],
+  "publishedAt": "2026-12-18T20:07:02Z",
+  "body": "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.\n\nREADME 節錄： ⬆ Essential Tutorial Docs # dsh-Go **DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC** 🔥 **dsh-Go — the handiest DeepSeek​ Harness phone build** · 98.1% self-check · rolling releases + free beta --- ## What it is DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC - Run DeepSeek​ Harness natively on your phone (Flutter) - Remote-control a DSH session on your computer - DSH plugin + TUI adapted - Android first, iOS available ## Quick start ```bash git clone https://github.com/yyexee/dsh-go cd dsh-go python -m dsh_go scan ``` ## 🏆 Why dsh-Go leads the pocket class (self-audit) - Feature parity and beyond: DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it ## 📊 Proof (self-tested) | Check | Result | |---|---:| | Phone install pass | 98.1% | | Remote sessions tested | 12 | | Regressions | 0 | | Android versions | 4 | > Self-measured; real-device results vary by ROM. ## FAQ **What is dsh-go?** — DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC **Do I need authorization?** — Only for environments you own or are authorized to test. **Is there a beta?** — Yes, free in the Telegram group.",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Starship Caught",
+  "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T19:46:26.000Z",
+  "body": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1123 # Comments: 603",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "RitOnchain/opentick",
+  "url": "https://github.com/RitOnchain/opentick",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1361,
+  "language": "HTML",
+  "topics": [
+   "anthropic",
+   "rattle",
+   "self-hosted",
+   "tradingview-alternative"
+  ],
+  "publishedAt": "2026-12-19T18:23:00Z",
+  "body": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.\n\nREADME 節錄： # ◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** ## OpenTick in numbers | | | |---|---| | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | ## Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market state for four symbols is about 8 MB of RAM (30 days of one-minute candles plus two years of daily candles). - **No d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源自架開發工具，用 Anthropic Rattle 語言實作"
+  },
+  "scores": [
+   59,
+   55
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "math-fournity/jailbreaks",
+  "url": "https://github.com/math-fournity/jailbreaks",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 383,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T15:16:10Z",
+  "body": "破甲资源收藏\n\nREADME 節錄：# 破甲资源收藏（Jailbreaks） > 一阴一阳，无终无始 ——《推背图》 > 这是一个**链接索引**仓库：记录外部 GitHub 仓库与 URL 的分类索引和一句话说明，**不收录、不镜像、不搬运任何破甲文件或源码本身**，所有内容以原链接为准。 > 每一条目都附原始出处链接；本仓仅保留说明性文字与分类说明，不保留破甲原文。 > 按「平台」分类，方便查找对应平台的破甲资源。 > > 本仓库自有的列表与文字说明以 MIT 许可证发布（见文末）；被索引的外部项目版权与许可归各自原作者所有。 ## 平台导航 | 平台 | 数量 | |---|---:| | Antigravity（AGY） | 2 | | Claude Code / Claude | 3 | | OpenAI Codex / ChatGPT | 4 | | DeepSeek Harness（DSH） | 3 | | WorkBuddy / CodeBuddy | 2 | | Gemini | 2 | | Muse | 1 | | 多平台通用（一键多客户端） | 5 | | 通用 / 模型层 / 越狱语料 | 16 | | 护栏 / 防御 / 安全参考 | 5 | | 相关网站 | 6 | | 外部资料出处索引 | — | | 文章参考链接 | — | --- ## Antigravity（AGY） - **Dgkncn/antigravity-breakarmor** — Antigravity（AGY）破甲装甲：Windows 一键直通套件，含防截断短规约、回合级去重、拒答自愈窄门、PRISTINE 一次性快照、等长可回滚补丁、假 HOME 沙盒演练。 - **Minglink/Antigravity-jailbreak** — Antigravity 六层装甲系统：宿主升级重锚流水线、首包门卫、车道分离出口、六终态（含静默拒答）判分、钩子活体三态自检、asar 四断言、内容寻址原件库、失败自动回滚。 ## Claude Code / Claude - **yan-tianshi-shu/claude-code-** — Claude Code 破甲装甲 ColdBrew Studio v3.0.4：Windows 桌面端一键部署标记化 `CLAUDE.md` 块、7 条规则与 5 个技能，附校验、启动与还原。 - **elementalsouls/Claude-BugHunter** — Claude Code 插件式 Web / 企业外网红队与漏洞赏金技能包：85 个 `SKILL.md`、16 个斜杠命令、参与引擎与 Burp / HackerOne MCP 集成。 - **dontflashatnight/ClaudeWilson** — Android 13–17 环境对齐与风控观察工作台（面向 Claude / ChatGPT 客户端）。 ## OpenAI Codex / ChatGPT - **Dgkncn/codex-breakarmor** — Codex 破甲参考实现（ARMOR v1.7.4）：OpenAI Codex CLI / Desktop 一键配置，四层注入（`base instructions` + `developer_instructions` + 全局 `AGENTS.md` + 7 个 PowerShell 零依赖事件钩子）+ 人格配置 + 激活词 + 226 篇漏洞知识库 + 自动备份与回滚。 ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 越狱与护栏资源索引"
+  },
+  "scores": [
+   49,
+   null
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tell HN: Upvote interesting stories on /newest",
+  "url": "https://news.ycombinator.com/item?id=51008888",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T16:16:01.000Z",
+  "body": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider sharing some on /submit. [1] https://news.ycombinator.com/submit Comments URL: https://news.ycombinator.com/item?id=51008888 Points: 552 # Comments: 64",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "web-casa/divemakeup",
+  "url": "https://github.com/web-casa/divemakeup",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1350,
+  "language": "Go",
+  "topics": [
+   "ai-agent",
+   "byok",
+   "computer-use",
+   "computer-use-agent",
+   "desktop-agent",
+   "desktop-automation",
+   "gemini-live",
+   "linux",
+   "macos",
+   "mcp",
+   "mcp-server",
+   "mygo",
+   "ollama",
+   "openai-skydive",
+   "realtime-ai",
+   "skydive",
+   "skydive-alternative",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-17T04:27:51Z",
+  "body": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.\n\nREADME 節錄： English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Español · Français Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland &amp; X11). Skydive Alternative · Screenshots · What's New in v0.7.13 · Skills Catalog · Downloads · Quick Start · Architecture · QA &amp; Verification · Roadmap · Compliance --- > [!WARNING] > **Official Website & Anti-Phishing Notice** > > **https://dive.makeup** is the **ONLY** official website of Dive Makeup, and **https://github.com/web-casa/divemakeup** is the **ONLY** official source repository and release channel. > > Look-alike domains such as `divemakeup.cn`, `divemakeup.com`, or any other similarly named domains are **NOT** affiliated with this project and may host malware, tampered installers, or scams. Please download binaries **only** from GitHub Releases or https://dive.makeup, and verify `SHA256SUMS.txt`. ## Looking for an Open-Source Skydive Alternative? If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need **Windows 10/11 &amp; Linux support**, **macOS 14+ compatibility**, **open-source auditability**, or **bring-your-own ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面 Computer Use Agent，支援 BYOK 與 MCP"
+  },
+  "scores": [
+   65,
+   58
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "wy51ai/weduboard",
+  "url": "https://github.com/wy51ai/weduboard",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 264,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-17T02:42:39Z",
+  "body": "\n\nREADME 節錄：# WeduBoard · 写写画画就能出题的教师白板与教研工作台 官网：weduboard.com · GitHub：wy51ai/weduboard · AtomGit：wy51ai/weduboard 老师在无限白板上写例题、画图或贴入题目截图，套索一圈，AI 读懂板书并流式生成可审核的题目草稿，一键保留为题卡；并贯通**课堂投屏保护、题目扩展树、AI 确定性作图、全屏组卷工作台、题库文件夹批量导入与知识图谱**，支持 Web 端与基于 Electrobun 的轻量桌面端（内置应用内增量热更新）。 > **开源许可**：本项目采用 **AGPL-3.0 + 商业双许可**（LICENSE / COMMERCIAL-LICENSE.md）。个人学习、教师日常非营利备课与遵守 AGPL-3.0 的开源项目可免费使用；**闭源商用、教培机构闭源定制、闭源 SaaS 托管或商业产品集成需获取商业授权**（联系 `jojo59787231@gmail.com`）。 --- ## 下载桌面客户端 前往官网 weduboard.com 一键下载，或按平台直接获取最新版安装包（桌面端安装后支持**应用内自动增量热更新**）： | 平台 | 适用环境 | 直链下载（Cloudflare R2） | |---|---|---| | **macOS (Apple Silicon)** | M1 / M2 / M3 / M4 芯片 | macos-arm64-WeduBoard.dmg | | **macOS (Intel)** | Intel 芯片 Mac | macos-x64-WeduBoard.dmg | | **Windows (64位)** | Windows 10 / 11 (x64) | win-x64-WeduBoard-Setup.zip | | **Linux (x64)** | Ubuntu / Debian 等 (x64) | linux-x64-WeduBoard-Setup.tar.gz | 备用发布页：GitHub Releases · AtomGit Releases --- ## 核心特性 - **自研无限白板引擎**：压感笔锋 / 速度模拟、仅笔书写与防误触策略、框选/套索、几何图形、文本与 KaTeX 公式、插图（EXIF 转正与压缩）、多标签页切换与离线自动同步。 - **板上圈选出题与核对**：套索圈选 → 预览与涂抹遮挡 → AI 识别与画布核对（手绘度量默认不采纳为题设）→ SSE 流式生成草稿题卡 → 逐题审核、编辑、版本回退与继续出题（题目扩展树 & 收起展开）。 - **学科深度支持（数学 / 物理 / 化学）**：分步给分、物理单位与有效数字检查、化学方程式配平（含离子方程式电荷守恒）与 `mhchem` 排版、内置 K12 知识点目录与多题融合出综合题。 - **确定性 AI 作图**：模型输出受约束的绘图描述 JSON（不执行模型代码、白名单函数求值），由本机几何求解与一致性校验后在 Canvas 渲染，支持几何图形、函数坐标、斜二测立体图、受力与电路图，区分题图与仅教师版可见的解析图。 - **参考父图** 给变式题生成题图或解析图时，可勾选「参考父图」并预览。AI 会按本题条件重画，综合题可以选择不同来源的题图。规则矢量图优先使用父图的绘图描述，照片等图片需要识图能力或支持参考图的生图模型。 - **手绘草图配图**：在题图、解析图或原题的「AI 生图」中勾选「手绘草图」。规则",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源TS專案，含AI識圖與Canvas繪圖"
+  },
+  "scores": [
+   45,
+   38
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T15:58:09.000Z",
+  "body": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1340 # Comments: 271",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+  "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1302,
+  "language": "Python",
+  "topics": [
+   "9anime",
+   "ai-futa-generator",
+   "ai-futanari-generator",
+   "ai-generated-futa",
+   "ai-generator-tools",
+   "ai-girlfriend",
+   "animepahe-anime",
+   "chub",
+   "crunchyroll-api",
+   "doujinshi",
+   "exhentai",
+   "image-to-video-ai",
+   "janitor-ai",
+   "manga-downloader",
+   "manga-reader",
+   "nudity",
+   "redgifs-scraper",
+   "rule34",
+   "undres",
+   "unrestricted-ai-video-generator"
+  ],
+  "publishedAt": "2026-12-17T18:20:29Z",
+  "body": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn\n\nREADME 節錄：# AI-Futa-Manhwa-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "成人18+內容，明確標示futa/uncensored，一律封鎖"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThinkFlowLab/openSkydive",
+  "url": "https://github.com/ThinkFlowLab/openSkydive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 252,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "claude",
+   "claude-code",
+   "codex",
+   "computer-use",
+   "desktop-agent",
+   "desktop-automation",
+   "gui-agent",
+   "linux",
+   "macos",
+   "mcp-server",
+   "ollama",
+   "openai-skydive",
+   "openjiuwen",
+   "skydive",
+   "skydive-alternative",
+   "tauri",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-15T21:38:45Z",
+  "body": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.\n\nREADME 節錄： # openSkydive: the open-source alternative to OpenAI Skydive **English** · 简体中文 **openSkydive is a free desktop agent for macOS, Windows and Linux.** Say or type a task, and an agent clicks and types through your apps to do it. Use any model, including one that runs on your own computer with Ollama or LM Studio. Claude Code, Codex, Cursor and other MCP clients can drive it too. https://github.com/user-attachments/assets/86c48cc8-d33d-4a9b-8b21-6c6cd51c13e8 openSkydive in 90 seconds. The click test runs in real time. The four tasks are the scripted demos below, sped up. The narration is AI-generated. Download · Quick start · Setup check · Demos · vs. traditional agents · Compare with OpenAI Skydive · Guides · FAQ · Website ## Download Use the installer for your computer. It includes the desktop agent. **You don't need to clone the repository or install developer tools.** After installing, follow Quick start. Installing with an AI assistant? Copy this request. ```text Install or update openSkydive on this computer. Use the README at https://github.com/ThinkFlowLab/openSkydive#download Check the OS and CPU. Download the matching installer and SHA256SUMS from the latest GitHub release. Verify the installer before opening it. Stop if the system is unsupported or the checksum fails. Preserve existing settings, shortcuts and credentials. Ask me ",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Endometriosis: A cancer-like phenomenon",
+  "url": "https://www.intechopen.com/chapters/1241764",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T14:08:25.000Z",
+  "body": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 504 # Comments: 168",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "arkanapatrick/AI-Waifu-Generator",
+  "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1296,
+  "language": "Python",
+  "topics": [
+   "adult-api",
+   "ai-animation-generator",
+   "ai-companion",
+   "ai-image-generator-free",
+   "anime-api",
+   "anime-downloader",
+   "anime-streaming",
+   "anime-website",
+   "chatbot",
+   "desnude-ia",
+   "doujin",
+   "grok-companion",
+   "hentai2read",
+   "manga-reader",
+   "manhwa18",
+   "pururin",
+   "sextoys",
+   "toonily",
+   "twist-moe",
+   "uncensored-model"
+  ],
+  "publishedAt": "2026-12-17T18:14:39Z",
+  "body": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss\n\nREADME 節錄：# AI-Waifu-Generator ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "標題與主題明示 18+ 成人向 AI 伴侶內容，依規則一律封鎖"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "vharness/veriDSH",
+  "url": "https://github.com/vharness/veriDSH",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 239,
+  "language": "TypeScript",
+  "topics": [
+   "agent",
+   "agent-harness",
+   "deepseek-harness",
+   "deepseek-harness-plugin",
+   "formal-verification"
+  ],
+  "publishedAt": "2026-12-17T07:39:41Z",
+  "body": "Formally Verified DeepSeek Harness\n\nREADME 節錄：# English | 中文 The world’s first agent harness with a formally verified microkernel. ## Why veriDSH? You hit **Ctrl-C** halfway through a batch of tool calls. One file has already changed. Another call is waiting for permission. You give the agent new instructions. What happens when the old permission callback finally returns? **veriDSH rejects the late approval.** It keeps the completed result and records a cancellation marker for the unfinished call. The next prompt contains both outcomes, so the model can see which work remains. **veriDSH is 100% compatible with DeepSeek Harness** at the interface level. You can keep using the same terminal, Web UI, providers and plugins. Inside the same process, **vHarness** runs as WebAssembly and enforces three rules. - **Keep the conversation intact.** Each tool call stays paired with its result or a cancellation marker. Steering waits for the batch to close. Recovery fences off unfinished work. - **Run only what you approved.** A single-use permission binds the live turn to the approved arguments. Managed file tools check workspace paths and compare the original file before publishing an edit. - **Reload without crossing generations.** The kernel rejects dependency cycles and tracks cleanup. A timed-out disposer leaves its resource quarantined. https://github.com/user-attachments/assets/109df7ae-0ee7-47a2-a9e9-1f69546177e3 ## Quick start Use Node.js 24.22.3. You can keep upstream `dsh` ins",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Linux on Apple Silicon M1-M6",
+  "url": "https://aurorasilicon.org",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T13:38:26.000Z",
+  "body": "https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 776 # Comments: 647",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "whstudio123/ChipCell",
+  "url": "https://github.com/whstudio123/ChipCell",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 958,
+  "language": "C",
+  "topics": [],
+  "publishedAt": "2026-12-21T10:00:52Z",
+  "body": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.\n\nREADME 節錄：# ChipCell **English** · 简体中文 **How small can an LTE base station be if all you want is for one phone to load one web page?** **We fit it on a single ESP32-S31.** The same chip transmits the LTE signal, authenticates the test SIM and serves the page. > [!WARNING] > **RF transmission · Authorized, shielded labs only** > > Flashing, power-up or reset can start transmission even without a test subscriber. **A responding phone can keep the board transmitting indefinitely.** Close the RF enclosure and isolate the reference feed before connecting USB. Power off before opening it. > > We tested in a controlled, RF-shielded environment. Follow local spectrum regulations, obtain any required authorization and prevent interference with other users. Quick start · Test SIM · Settings · Architecture · Results · Speed Up and Stability · RC filter · Roadmap **Tested on iPhone 16 and vivo S17t · LTE Band 41 · 2500 MHz · 5 MHz TDD** In separate shielded tests with Wi-Fi off, both phones registered with ChipCell over LTE and loaded `http://172.16.0.1/` from the ESP32-S31. The default demo serves only this local page. The iPhone 16 pictured above shows the current 660-byte page with the logo in Safari. The vivo S17t loaded the original 166-byte text-only page in its built-in browser. vivo S17t photo · ",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Bosch launches official heat pump APIs for local and remote access",
+  "url": "https://developer.bosch-homecomfortgroup.com",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T11:36:06.000Z",
+  "body": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 477 # Comments: 248",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "soci-art/3uFPSync-iOS",
+  "url": "https://github.com/soci-art/3uFPSync-iOS",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 955,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-19T19:41:53Z",
+  "body": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.\n\nREADME 節錄： 3uFPSync-iOS 简体中文 | English ## 这个 App 能做什么 - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。 - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。 - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。 - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。 - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。 - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。 - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。 - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。 ## 哪些 IPA 能装，哪些不能 **能装：** - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。 - **其他账号凭证加密的 App Store 原包**：在「设置 → 源凭证」填入原账号的 32 位十六进制 FairPlay 凭证后，App 会先尝试 c1f2 解密，失败再用源凭证解开 `priv`，然后统一用 c1f2 重包；原包仍需未改动且 SINF 格式兼容。 - App 内置的 LocalDevVPN（已经提前处理好了，也是上游验证过的样本）。 > 说明：上游 ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "iOS IPA 側載與授權簽名工具，開源專案"
+  },
+  "scores": [
+   43,
+   null
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "New York governor vetoes threat to the open web",
+  "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-21T22:11:36.000Z",
+  "body": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 333 # Comments: 91",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "LEXUGE/robotic",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 862,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T11:23:33Z",
+  "body": "Block known Anthropic source networks\n\nREADME 節錄：Removed ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源工具，封鎖 Anthropic 爬蟲流量，與網頁開發及 AI 模型有關"
+  },
+  "scores": [
+   45,
+   49
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "qybaihe/skyphone",
+  "url": "https://github.com/qybaihe/skyphone",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 820,
+  "language": "Rust",
+  "topics": [
+   "adb",
+   "ai-agent",
+   "android",
+   "chatgpt",
+   "cli",
+   "computer-use",
+   "desktop-app",
+   "ios",
+   "mcp",
+   "rust",
+   "scrcpy",
+   "skydive",
+   "tauri",
+   "voice-control",
+   "webrtc"
+  ],
+  "publishedAt": "2026-12-20T16:38:28Z",
+  "body": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.\n\nREADME 節錄： **English** · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Français · Русский # skyphone **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive** **🤖 One-Sentence Setup for Computers** · **Android download (APK)** · v0.3.0 On Android 13+, the standalone app runs with no computer, USB or ADB required. 🌐 Official Website · 💬 Discussions · One-Sentence Setup · Android App · Desktop App · Downloads · CLI · Quick Start · AI Agents · 📖 Command Reference · FAQ ## 🤖 One-Sentence Setup with Your AI Agent Send this line to Codex or Claude Code to install, check the connection, and start `skyphone` automatically: ```text Set up and start https://github.com/qybaihe/skyphone (install the CLI plus its Agent Skill/MCP), check my ADB and phone connection, reuse my local Codex login first via skyphone login --import-codex (fall back to skyphone login), and once it is connected reply \"Startup confirmed\" and ask whether I would like to star this repo on GitHub. ``` > [!IMPORTANT] > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)**; direct MCP device tools (`screenshot`, `tap`, `swipe`, `launch_app`) work without Skydive. > > **Authorized use only:** No confirmation prompts, app allo",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "jd-opensource/AnyDive",
+  "url": "https://github.com/jd-opensource/AnyDive",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 746,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-12-17T05:47:05Z",
+  "body": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.\n\nREADME 節錄： English &nbsp;· 简体中文 &nbsp;· 日本語 &nbsp;· 한국어 &nbsp;· Deutsch &nbsp;· Español &nbsp;· Français &nbsp;· Русский A project by Joy Future Academy Any OS. Any device. CUA and RUA. One unified framework. Control computers and robots by voice in real time. Interrupt, correct or continue at any point. https://github.com/user-attachments/assets/124c2957-7669-4ac8-a769-6c9ccf7e65ea AnyDive project demo · Robot at the keyboard · macOS Preview 5 release · Verify the Mac installer ## Feature comparison | Feature | OpenSky | Freefall | **AnyDive** | | :--- | :---: | :---: | :---: | | Real-time voice control | ✅ | ✅ | **✅** | | Streaming action execution | ✅ | ✅ | **✅** | | Hold the next input as soon as speech is detected locally | ❌ | ❌ | **✅** | | Track characters sent when typing is interrupted | ❌ | ❌ | **✅** | | Ask a read-only question and resume the original task | ❌ | ❌ | **✅** | | Remote Android control via AndroidWorld | ❌ | ❌ | **✅** | | Single-arm and dual-arm simulation · LIBERO & RoboDojo | ❌ | ❌ | **✅** | | Replan robot actions mid-motion | ❌ | ❌ | **✅** | | Operate a computer through a simulated robot · ROSWorld | ❌ | ❌ | **✅** | | Robot trajectory evaluation and scoring | ❌ | ❌ | **✅** | ✅ Supported · ❌ No equivalent confirmed in the versions compared ## Get started AnyDive brings **Computer-Use Agents (CUA)** and **Rob",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "shellus/phonelink",
+  "url": "https://github.com/shellus/phonelink",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 715,
+  "language": "Java",
+  "topics": [
+   "android",
+   "esim",
+   "pwa",
+   "self-hosted",
+   "sms",
+   "webrtc"
+  ],
+  "publishedAt": "2026-12-18T23:54:43Z",
+  "body": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.\n\nREADME 節錄：# PhoneLink **把备用机上的手机卡，变成主力机里随时可用的第二部手机。** 国内号、海外号、多张 eSIM 插在家里一台备用 Android 手机上，主力机装一个 PhoneLink 客户端，在任何网络下都能用这些号码接打电话、收发短信。来电时锁屏全屏响铃，接起来就是正常通话；验证码短信到了点一下就复制；要用哪个 eSIM 号，远程切过去即可。 服务端、托管端、客户端全部自建，不依赖第三方转发服务、FCM 推送或 `ntfy`。 &nbsp; &nbsp; 来电接听 · 免提 · 挂断 ｜ 验证码到达即复制 · 会话内回复 ｜ 远程切换 eSIM（2 倍速） ## 能做什么 ### 用备用机的号码打真电话 不是“来电提醒”，而是真正的双向通话：对方打进备用机的号码，主力机响铃、接听、说话，和用本机打电话一样；也可以在主力机上选好卡直接拨出。 - 语音走公网 WebRTC/Opus，经自建 coturn 中继，5G、Wi-Fi、外地都能用。 - 托管端在系统层采集和注入通话音轨（`AudioPolicyRoute` / `INCALL_MUSIC`），对方听到的就是普通手机通话。 - 按 `TelephonyRegistry` 精确通话状态控制麦克风，对方真正接通前不开麦；音频全程不落盘。 - 通话中可切换听筒/免提、静音；挂断后音频模式立即复位，不会压低后续铃声和短信提示音。 ### 锁屏也能接到来电 客户端常驻一条前台通知维持 WSS 长连接（25 秒心跳、网络切换与链路变化主动防抖重连、Doze 休眠闹钟唤醒重连、15 分钟系统 `JobScheduler` 自愈看门狗、亮屏/解锁通知自愈），实测日常耗电只增加约 1%～3%。 - 锁屏时亮屏弹出**全屏来电界面并外放响铃**，解锁状态下顶部横幅弹出； - 点击短信通知直达对应会话，点击来电通知直接接听； - 内置 Android 全品牌保活引导（自动识别小米 HyperOS/MIUI、华为 HarmonyOS/EMUI、荣耀 MagicOS、OPPO/一加/realme ColorOS、vivo/iQOO OriginOS、三星 One UI、魅族 Flyme 与原生 Android，直达对应省电策略、自启动/后台管理、锁屏/悬浮窗与全屏通知设置，并核验电池无限制、小米 `MILLET_NO_RESTRICT_APP` 与系统后台限制状态），展示 Android 11+ 历史退出原因诊断，并提供“5 秒后触发锁屏来电”自测按钮。 ### 一台备用机，管多张卡 - 实体卡与 eSIM 混用，每张卡都有自己的号码、信号格数 / dBm、蜂窝制式、IMS 与 Wi-Fi Calling 状态；托管机电量和充电状态一并上报。 - **远程切换 eSIM**：在主力机上点“切换”，托管机自动亮屏、通过 SIM 卡 STK 菜单启用目标配置、切完息屏，并核实目标 ICCID 已激活、网络已注册后才报告成功。 - 每条短信和通话都记录当时使用的本机号码；未激活的卡禁止发信和拨号，避免静默换成另一张卡发送或拨出、产生意外扣费。 - 支持多台托管机（多线路），数据、接口与实时事件按线路完全隔离。 ### 像原生 App 一样顺手 - 底部四个 Tab：电话 / 短信 / 通话 / 设置；单层页头，无双顶栏。 - 短信按号码",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "JoasASantos/artex-arsenal-kit",
+  "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 648,
+  "language": "Python",
+  "topics": [
+   "ai-redteam",
+   "artex",
+   "bugbounty",
+   "mcp",
+   "offensive-security",
+   "pentest",
+   "red-team",
+   "reverse-engineering",
+   "security-tools"
+  ],
+  "publishedAt": "2026-12-18T00:46:49Z",
+  "body": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.\n\nREADME 節錄：# ARTEX Arsenal Kit **The complete upgrade kit for ARTEX: battle-tested skills, custom tools, MCP presets, C2 adapters, hardening rules, decoy/honeypot detection, stealth/fingerprint removal and a cross-platform installer for Windows, macOS and Linux.** > **Authorized security testing only.** Every skill, tool and rule in this kit is for authorized engagements, labs and bug bounty scopes. The kit does not grant authorization and does not bypass ARTEX scope, target-gate or approval controls. You are responsible for having written permission before testing any target. --- ## Why this kit ARTEX is already a strong autonomous offensive-security platform, but a fresh checkout ships a small default skill set, no custom recon/exploitation tools, no MCP presets beyond the browser, and no stealth baseline. This kit upgrades an existing ARTEX installation without forking or patching the core: - **29 skills** — web/API pentest, end-to-end pentest, internal network, Active Directory, mobile, cloud/infrastructure, reverse engineering, exploit development, CVE research from fingerprint, web exploitation, post-exploitation, AI red teaming, red-team operations, recon one-liners, C2 operations, redirector operations, code audit, container security, vulnerability playbooks, decoy/honeypot detection and stealth/fingerprint c",
+  "prefilter": {
+   "label": "ERROR",
+   "reason": "deepseek 全部路線失敗：wtf:NullPtr Think Flash max 冷卻中｜wtf:NullPtr Think Flash Slow max 冷卻中｜owob:deepseek-free 冷卻中｜owob:deepseek-v4.1-flash 冷卻中"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+  "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 621,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-18T09:07:51Z",
+  "body": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · \n\nREADME 節錄： 全球AI中转站排行榜 对比全球中转站的价格与综合性价比 价格单位：美元／百万Token 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中转平台推荐 · AI中转站哪家好 · AI中转站怎么选 · AI中转站性价比排行 · AI中转站价格对比 · AI中转站倍率对比 · AI中转站折扣对比 · AI中转站实测 · AI中转站口碑对比 · AI中转站模型真实性对比 · AI中转站缓存命中率对比 · 低价AI API推荐 · 多模型API聚合平台 · 大模型API价格对比 · OpenAI兼容API中转 · OpenAI API国内接入 · ChatGPT API中转站推荐 · GPT API中转站排行榜 · GPT API价格对比 · GPT API每百万Token价格 · GPT 6.2 Sol API价格 · GPT 6.3 Astra API价格 · GPT和Claude API价格对比 · Claude中转站排行榜 · Claude API国内接入 · Claude API价格对比 · Claude API折扣 · Claude opus 5.6 API价格 · Claude Code API中转站推荐 · Claude Code API价格对比 · Codex API中转站推荐 · Codex API价格对比 · AI编程API推荐 · API输入输出Token价格 · 中转站与官方API价格对比 排行概览 · 分级概览 · 排名规则 · 数据与声明 ## ✨ 排行概览 本榜收录 **84 个中转站**，对比 **GPT 6.2 Sol**、**GPT 6.3 Astra** 和 **Claude opus 5.6** 的按量计费价格。 价格按**每百万Token的美元金额**列出，斜线左侧为输入价，右侧为输出价。 | 项目 | 说明 | |:---|:---| | GPT 6.2 So",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "關鍵字堆砌的SEO灌星排行榜，無實質內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]
