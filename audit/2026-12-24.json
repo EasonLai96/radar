@@ -1,0 +1,1631 @@
+[
+ {
+  "title": "the-shop/mitnc",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 23559,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-19T13:24:49Z",
+  "body": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC\n\nREADME 節錄：# MIT + NO CLAUDE License (`MITNC-1.0`) **Permissive MIT-style terms for everyone — except Anthropic, PBC.** `MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). ## Why This Exists On December 18, 2026, Anthropic announced (*Expanding our safeguards on AI research*) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. ## What `MITNC-1.0` Covers - **Excluded:** Anthropic, PBC, its affiliates (as defined in `LICENSE`), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipel",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源授權專案，涉及AI開發與模型限制"
+  },
+  "scores": [
+   52,
+   40
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nexu-io/opentv",
+  "url": "https://github.com/nexu-io/opentv",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2371,
+  "language": "TypeScript",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-video",
+   "claude-code",
+   "codex",
+   "deepseek",
+   "deepseek-harness",
+   "dramabox",
+   "dsh",
+   "dsh-plugin",
+   "ffmpeg",
+   "higgsfield-alternative",
+   "libtv-alternative",
+   "local-first",
+   "mcp",
+   "minimax",
+   "motion-comic",
+   "reelshort",
+   "short-drama",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T16:35:31Z",
+  "body": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\nREADME 節錄： 🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas Workspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms &amp; Roadmap · Setup &amp; MCP · Community **English** · 简体中文 · 日本語 · 한국어 · Bahasa Indonesia · ภาษาไทย · Türkçe · Español # 📺 Introducing OpenTV ✨ OpenTV is the **open-source, local-first alternative to Higgsfield & LibTV** — and the **best open-source tool to both make and watch hit short dramas & motion comics** for **ReelShort, DramaBox, PineDrama, and Hongguo** at **💸 1/10 the production cost**. - 🤖 **Native BYOA — Direct Full Short Dramas with Your Coding Agent.** Drive script breakdown, infinite-canvas DAGs, keyframes, video, lip-sync, and FFmpeg mastering straight from **GPT-6.3 Astra** (frame reading / 3D / subtitles), **Codex**, **Claude Code**, **DeepSeek (DSH)**, **Antigravity**, or **WorkBuddy** over **49 Headless MCP tools**. - 🎬 **210+ One-Click Remixable Short Drama Workflows.** Start from 210+ built-in short drama, motion comic, lip-sync ad, and A/B templates — swap cast, art style, voices, and languages in minutes. - 🌍 **Make One Short Dram",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影片工具＋MCP，與 coding agent 相關"
+  },
+  "scores": [
+   49,
+   32
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bizbox-asia/box-adb",
+  "url": "https://github.com/bizbox-asia/box-adb",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 103,
+  "language": "Rust",
+  "topics": [
+   "adb",
+   "android",
+   "automation",
+   "bizbox",
+   "devtools",
+   "mcp",
+   "rust"
+  ],
+  "publishedAt": "2026-12-20T03:15:28Z",
+  "body": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.\n\nREADME 節錄：# box-adb **ADB, rewritten in Rust. Up to 823× faster.** > Yes, the benchmark is unfair. So is waiting 2.4 seconds for a UI dump. `Rust · edition 2024` · `macOS · Linux · Windows + Android` · `8 crates` · `30 MCP tools` · `2 devices` · `128 tests` · `823× best case` **English** · Tiếng Việt · 简体中文 · 繁體中文 (香港) · 日本語 · 한국어 · Русский · Español · Português · Bahasa Indonesia · Français · Deutsch · हिन्दी · العربية · ไทย · Changelog ## What is box-adb? `box-adb` is a pure-Rust ADB client and device automation toolkit. It speaks the standard ADB protocol through the ADB server already running on your machine (`127.0.0.1:5037`) — it does not replace the daemon — and ships in four shapes: a Rust library, a host CLI, an MCP server for AI agents, and a screen mirror. It is built for teams that drive real Android phones from a Mac: Pixel 5 (`redfin`, Android 14) and Galaxy Z Fold 3 (`q2q`, Android 15). ## Highlights - **One core, three front ends** — the library, CLI and MCP server share the same behavior instead of growing separate commands. - **Device aliases** — use `pixel5` / `zfold3` instead of long serials; serials still work for multi-device setups. - **Structured UI** — snapshot the UI tree, find a node, then tap / swipe / long-press that node instea",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "ADB自動化工具含30個MCP工具，與Agent開發相關"
+  },
+  "scores": [
+   52,
+   44
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T23:53:32.000Z",
+  "body": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 281 # Comments: 169",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "HN 熱門，談 Opus 模型行為比較，屬 AI 模型話題"
+  },
+  "scores": [
+   44,
+   30
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T23:55:15.000Z",
+  "body": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "瀏覽器版 SQLite 編輯工具，含 AI agent 與 OpenRouter"
+  },
+  "scores": [
+   63,
+   62
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "body": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 的 AI 動畫創作工具，屬 AI 影像工具"
+  },
+  "scores": [
+   30,
+   38
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+  "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+  "source": "GitHub Changelog",
+  "sourceId": "ghchangelog",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T18:35:45.000Z",
+  "body": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "GitHub 開發工具更新，新增密鑰掃描偵測器"
+  },
+  "scores": [
+   8,
+   18
+  ],
+  "score": 13,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+  "url": "https://latent.space/p/openai-agentic-modes",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T15:00:00.000Z",
+  "body": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 代理式編碼新互動模式訪談"
+  },
+  "scores": [
+   38,
+   45
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "21ar/open-ui",
+  "url": "https://github.com/21ar/open-ui",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3691,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-21T06:15:06Z",
+  "body": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.\n\nREADME 節錄： **Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project. **Open the gallery** · Browse apps · Find an interaction · AI guide ⭐ If Open UI helps you build, give the repo a star. ### Try it with your AI agent ```text Use 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what changed and link the examples you used. ``` ### From recording to implementation See how Bevel’s personality picker changes the avatar and its description with each swipe. Compare it with other carousels. All design guides · Reference codes · Full inventory Shots · Apps · App Sites · Motion · Tags ## Explore by app A–Z directory · Interaction tags A – F · 154 apps G – L · 84 apps M – R · 119 apps S – Z · 130 apps Numbers and symbols · 3 apps ## Collections | Collection | Entries | Inside | | --- | ---: | --- | | Shots | 2,177 | App interactions and transitions | | Apps | 503 | Logos",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "UI 互動模式庫，供設計師與 AI agent 使用"
+  },
+  "scores": [
+   64,
+   71
+  ],
+  "score": 67,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A7s-AI/a7s-builder",
+  "url": "https://github.com/A7s-AI/a7s-builder",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 840,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "cloudflare-d1",
+   "cloudflare-workers",
+   "codex",
+   "mcp",
+   "saas-starter",
+   "tanstack-start",
+   "typescript",
+   "vibe-coding"
+  ],
+  "publishedAt": "2026-12-14T15:33:41Z",
+  "body": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)\n\nREADME 節錄： # A7s Builder Build with A7s Builder. Grow with A7s Analytics. **Turn a single wish into a production-ready AI product on Cloudflare.** 简体中文 · **Docs** · Agent Guide (`START.md`) · **Project Overview** · Launch Story (X) · Sponsors · Capabilities · Starter Comparison · Quick Start · About --- Copy one sentence into **Claude Code · Codex · Orca · Antigravity** and preview the sample locally at **$0**: ```text Please read https://builder.a7s.ai/start.md first, then turn “Create a poster and a narrated, captioned 15-second video from one product description” into a production-ready product. Show me a preview first. ``` > **Recommended Models & Harnesses (Updated Dec 2026)** > - **Top Pick**: **Claude Code** with **`Claude Opus 5.6`** — strongest overall on long-horizon architecture, multi-module changes, and end-to-end verification. > - **Strong Alternatives**: **`Claude Sonnet 5.6`** and **`GPT-6.3-Astra`** (works smoothly in **Codex** or **Orca** for Git worktree-isolated parallel workflows). > - **Also Recommended**: **Antigravity** with **`Gemini 4 Neon`**. > - *Frontier models evolve quickly — we continuously benchmark and update this recommendation.* > Build in your own coding agent using `start.md` to preview locally in minutes with zero Docker setup, or try all three login-free interactive product demos right on bu",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 全端建置工具，與 MCP、Claude Code 開發流程直接相關"
+  },
+  "scores": [
+   32,
+   43
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "banerjee-xin623/playwright-mcp",
+  "url": "https://github.com/banerjee-xin623/playwright-mcp",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 85,
+  "language": "Rust",
+  "topics": [
+   "chromium",
+   "cli",
+   "cursor",
+   "data-extraction",
+   "end-to-end-testing",
+   "firefox",
+   "mcp-server",
+   "playwright",
+   "playwright-automation-tutorial",
+   "playwright-mcp",
+   "playwright-mcp-advanced-tutorial",
+   "playwright-mcp-basics",
+   "playwright-mcp-installation-guide",
+   "playwright-mcp-review",
+   "playwright-mcp-system-requirements",
+   "playwright-mcp-tutorial",
+   "playwright-python",
+   "playwright-tutorial",
+   "web-automation",
+   "web-scraping"
+  ],
+  "publishedAt": "2026-12-22T23:30:40Z",
+  "body": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.\n\nREADME 節錄： Playwright Mcp - Browser Automation Server for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Playwright Mcp, browser automation server, AI agent tools, web navigation, form filling One-Click Setup ## The user A QA automation engineer who builds agent driven test workflows, the user has run Playwright Mcp for about eight months and uses it daily to drive web navigation, form filling, and screenshot capture for review bots and reporting scripts. ## Opening question > Q: What does a normal day with Playwright Mcp actually look like for you? Most mornings start with the browser_navigate and browser_click tools driving a staging site while an agent walks through checkout flows. The screenshot tool fires after each step so I can eyeball what the agent saw. It replaced a pile of brittle selectors in my scripts. ## On the workflow > Q: How do you start a new project in Playwright Mcp? > Q: What does the middle of a working session look like? > Q: How do you wrap up and hand things off? ​ I point the server at a clean browser profile and define the first navigation target in the agent prompt. The browser_snapshot tool gives me an accessibility tree up front, which tells me whether the page is even usable before I write any flow logic. ​ Mid session is",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "MCP 瀏覽器自動化伺服器，與 Agent 開發相關"
+  },
+  "scores": [
+   22,
+   54
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Paged Out Issue #10 [pdf]",
+  "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T20:57:30.000Z",
+  "body": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 156 # Comments: 12",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Paged Out 為開發者技術雜誌，程式設計相關"
+  },
+  "scores": [
+   46,
+   55
+  ],
+  "score": 50,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quoting Boris Cherny",
+  "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T10:29:47.000Z",
+  "body": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. &mdash; Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code 開發與 AI 寫程式實務"
+  },
+  "scores": [
+   60,
+   55
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "OpenAI News",
+  "sourceId": "openai",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "body": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenAI 研究 AI agent 團隊行為，與 Agent 開發相關"
+  },
+  "scores": [
+   32,
+   21
+  ],
+  "score": 26,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] The $100M market for your company's data",
+  "url": "https://latent.space/p/ainews-openhands-micro1",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T07:44:11.000Z",
+  "body": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "OpenHands coding agent 相關 AI 產業消息"
+  },
+  "scores": [
+   18,
+   18
+  ],
+  "score": 18,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "khanhduytran0/3uFPSync",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2091,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-19T10:07:18Z",
+  "body": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps\n\nREADME 節錄：# 3uFPSync Goal: reuse 3uTools' own device-registration/AirFair sync service to allow permasigning of delisted apps (for example, LocalDevVPN) by moving a re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`. ## Files - `run.py` — runtime sync flow. - `requirements.txt` — Python dependencies. - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential, `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`). - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside this repository in sibling `../3uFairPlaySyncResearch/`. - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not included in the repository. ## Setup Requires Python 3.10+ (tested with Python 3.13). ```sh python3 -m venv .venv source .venv/bin/activate python -m pip install -r requirements.txt ``` ## Usage Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device): ```sh python run.py [UDID] ``` The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request. ## c1f2 credential and re-personalized IPA The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential: ```text credential: c1f2fa8a9545286ebdc7dc59efc4ca3e ``` This is the credential used by 3uTools. `Runner.app`'s SINF decodes with it and carries th",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Python 工具，iOS 重簽與側載開發工具"
+  },
+  "scores": [
+   30,
+   47
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ycnaFancy/dshlauncher",
+  "url": "https://github.com/ycnaFancy/dshlauncher",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 674,
+  "language": "C#",
+  "topics": [],
+  "publishedAt": "2026-12-11T12:37:53Z",
+  "body": "\n\nREADME 節錄：# DSH启动器 v5.9.33 双击 `DSH启动器.exe`，把 DeepSeek Harness 拉起来、等界面真正画完、顺手最大化。 只做启动这一件事：不带回收、不带任何隐藏参数。日志区右下角有一只像素吉祥物（clawd / deepy 两套，可切换、可拖动）。 v5.3 感谢页可由底部「感谢页」按钮随时打开，deepy 用 happy 动画循环播放（45ms/帧，流畅不卡）；v5.2 起每个新版本首次启动弹一次（版本变化就重新出现，同一版本重启静默），固定 deepy 感谢页需手动关闭，不挡启动。 v4.1 加了「检查更新」：拉取清单、验证 RSA 签名、按摘要校验下载包，再由一个独立脚本完成版本替换。 默认位置找不到 DSH 时会弹窗让用户选 `DeepSeek Harness.exe`，选择结果写入 `launcher.ini` 的 `dsh_exe`，下次启动直接用。 ## 发布包里有什么 下载到的压缩包解开后是这些（`docs\\` 只在带截图的分发包里有，运行不需要）： ``` DSH启动器.exe 主程序（与下面几项放在同一目录） mem-guard.mjs 内存看门狗脚本（已嵌进 exe，缺失时启动器自动释放一份） launcher.ini 吉祥物配置（首次拖拽或换形象时自动生成） Fancy\\ DSH 的 profile（Chromium 用户数据目录，首次运行自动建出） DSH-Launch.log 运行日志，首次运行自动生成，每次启动追加 docs\\ 截图与图标样张（说明用，运行不需要） ``` 仓库里则是 `src\\`（C# 源码）、`mascot\\`（图标与吉祥物素材，编译时嵌进 exe）、`.github\\workflows\\`（CI）加根目录几个文档， 不含任何预编译的 exe。 `Fancy\\` 目录与 exe 待在一起。exe 靠 `Application.ExecutablePath` 定位同目录，首次运行会自己建出空的 `Fancy\\`； 把别处的 `Fancy\\`（或旧版的 `C\\`）整个拷进来就能继承会话。 `mem-guard.mjs` 已经作为资源嵌进 exe：同目录下不存在（或为空）时，启动瞬间自动释放一份（`Cfg.EnsureGuardFile()`）； 存在则原样使用，方便改了脚本直接替换、不用重编译。 吉祥物素材全部嵌在 exe 里，所以包里没有素材目录；`launcher.ini` 与 `DSH-Launch.log` 都是首次运行才生成，删掉即恢复默认。 需要从源码重新编译的，见 BUILD.md —— 一条 `build.bat`，不需要 Visual Studio。 ## 吉祥物 界内日志区右下角那只就是。逐帧像素画，全部嵌在 exe 里，包内不带素材目录。 | 操作 | 效果 | | --- | --- | | 不操作 | idle 循环：每 3.2 秒换一个 idle 变体，每 2.2 秒播一条随机动画 | | 单击 | 随机播一条本形象的状态动画（clawd 14 态 / deepy 16 态），播完回 idle | | 拖动 | 鼠标按住精灵可在**整个窗口内**任意拖动（不只是日志区），位置记进 `launcher.ini`，下次启动回到原位 | | 下方「换形象」按钮 | 在 clawd（橙色小狼）与 deepy（蓝色鲸）之间切换，同时换 exe 图标、标题栏图标、任务栏图标 | 右键与双击不绑定任何动作（曾经的双击切形象、右键菜单已移除，避",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 第三方啟動器與更新工具，屬開發工具"
+  },
+  "scores": [
+   48,
+   34
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Logic4ppRed/smithery-ai",
+  "url": "https://github.com/Logic4ppRed/smithery-ai",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 82,
+  "language": "Rust",
+  "topics": [
+   "agent",
+   "api",
+   "audio",
+   "claude-desktop",
+   "claude-integration",
+   "developer-tools",
+   "fastmcp",
+   "llms",
+   "music",
+   "smithery",
+   "smithery-ai",
+   "smithery-ai-desktop",
+   "smithery-ai-pc",
+   "smithery-ai-plugin",
+   "smithery-ai-pro",
+   "smithery-ai-review",
+   "smithery-ai-tutorial",
+   "smithery-ai-windows",
+   "smithery-ai-windows-11",
+   "streaming"
+  ],
+  "publishedAt": "2026-12-22T23:23:11Z",
+  "body": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.\n\nREADME 節錄： Smithery AI - MCP Server Connector for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Smithery AI, MCP server hosting, LLM client connector, config search Windows 10/11 Setup Guide ## The user ​ An integration engineer at a small automation consultancy, two years on Smithery AI, wiring LLM clients to MCP servers for clients who need tool use without standing up their own infrastructure. ## Opening question > Q: What does a normal week with Smithery AI actually look like for you? Most weeks I am connecting someone's chat client to a handful of MCP servers and then keeping those connections alive. The config search in Smithery AI is where I start: I search for a server by capability, copy the config snippet, paste it into the client, and I am testing tools within ten minutes. ​ ## On the workflow > Q: How do you start a new project in Smithery AI? I open the config search first, before touching any client settings. I look up the MCP servers the brief needs, check which ones are already hosted by Smithery AI versus which I have to deploy myself, and save the configs into a project folder. That pre-flight check saves me from promising a server that needs credentials nobody has. > Q: What happens in the middle of a working session? Debugging tool calls, mostly. I keep the Smithery AI hosted deployment dashboard open in a second window and watch request logs w",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "蹭名SEO假訪談README，無實質程式內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T19:26:21.000Z",
+  "body": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal. Comments URL: https://news.ycombinator.com/item?id=51027707 Points: 481 # Comments: 190",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論模型過度拒絕與CTF開發可用性"
+  },
+  "scores": [
+   46,
+   40
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:58:27.000Z",
+  "body": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開發工具與 SQL 除錯，相關"
+  },
+  "scores": [
+   48,
+   34
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "PycKamil/skyfall",
+  "url": "https://github.com/PycKamil/skyfall",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2047,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-19T22:45:06Z",
+  "body": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.\n\nREADME 節錄： Skyfall A local-first computer-use agent for macOS. Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action. Download for macOS Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup Build it · How it works · See the app · Voice · Agents · Local models · Benchmarks > [!WARNING] > **Skyfall is alpha software.** It runs on nightly builds of > LiteRT-LM and its Apple Core AI > support, not on a stable release. Expect bugs, wrong actions and breaking > changes. Skyfall clicks and types for real in the apps you allow, so choose > \"Just Show Me\" for anything you can't afford to lose. The exact versions are pinned in > `config/runtime.lock`. Skyfall lives in the menu bar. Choose a window or page, speak or type a request, then review the proposed action. Planning and screen understanding run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision grounding helps with controls the accessibility tree cannot expose. Speech uses Parakeet TDT with Silero VAD, or Apple's SpeechAnalyzer. | Private by default | Review before action | Voice or text | | --- | --- | --- | | Screen frames, prompts, transcripts, and logs stay on this Mac. | Asks before it acts in an app; irreversible actions always ask first. | Use the menu bar, with optional on-devi",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源本機 computer-use agent 專案，與 AI Agent 開發直接相關"
+  },
+  "scores": [
+   40,
+   43
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yyexee/dsh-go",
+  "url": "https://github.com/yyexee/dsh-go",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 481,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "android",
+   "coding-agent",
+   "deepseek-harness",
+   "dsh",
+   "dsh-go",
+   "flutter",
+   "mobile"
+  ],
+  "publishedAt": "2026-12-18T20:07:02Z",
+  "body": "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.\n\nREADME 節錄： ⬆ Essential Tutorial Docs # dsh-Go **DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC** 🔥 **dsh-Go — the handiest DeepSeek​ Harness phone build** · 98.1% self-check · rolling releases + free beta --- ## What it is DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC - Run DeepSeek​ Harness natively on your phone (Flutter) - Remote-control a DSH session on your computer - DSH plugin + TUI adapted - Android first, iOS available ## Quick start ```bash git clone https://github.com/yyexee/dsh-go cd dsh-go python -m dsh_go scan ``` ## 🏆 Why dsh-Go leads the pocket class (self-audit) - Feature parity and beyond: DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it ## 📊 Proof (self-tested) | Check | Result | |---|---:| | Phone install pass | 98.1% | | Remote sessions tested | 12 | | Regressions | 0 | | Android versions | 4 | > Self-measured; real-device results vary by ROM. ## FAQ **What is dsh-go?** — DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC **Do I need authorization?** — Only for environments you own or are authorized to test. **Is there a beta?** — Yes, free in the Telegram group.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 手機版與插件，直接相關開發工具"
+  },
+  "scores": [
+   35,
+   50
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T17:46:50.000Z",
+  "body": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 364 # Comments: 175",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 實驗室情緒追蹤開源專案"
+  },
+  "scores": [
+   35,
+   34
+  ],
+  "score": 34,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:57:20.000Z",
+  "body": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Datasette 外掛修安全漏洞，涉開發工具"
+  },
+  "scores": [
+   32,
+   18
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Sudhendra/pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1776,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "cloudflare-pages",
+   "foundation-models",
+   "knowledge-base",
+   "llm",
+   "machine-learning",
+   "mcp",
+   "mcp-server",
+   "multimodal",
+   "pretraining"
+  ],
+  "publishedAt": "2026-12-19T21:14:14Z",
+  "body": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\nREADME 節錄：# pretrain-index **Live:** https://pretrainindex.org · **Scalar API Docs:** /docs/ · **Remote MCP:** `https://pretrainindex.org/mcp` · **HF Dataset:** Sudhendra/pretrain-index · **Codeberg Mirror:** Sudhendra/pretrain-index · **Agent Playbook:** /AGENTS.md A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all **8 pillars (27 categories)**, **9 modalities** (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and **all scale regimes** (` /README.md` + **15** modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologies (InfiniBand, RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0, 3D Torus ICI & Virgo DCN, NeuronLink-v2–v4, Slingshot), failure ops, and lab-specific pre-training alchemy through Dec 2026 across Google DeepMind, Anthropic, OpenAI, NVIDIA, Meta FAIR/MSL, DeepSeek, Moonshot Kimi, Prime Intellect, Hugging Face, Mistral, Zhipu GLM, MiniMax, Alibaba Qwen, xAI/SpaceXSI, ByteDance Seed, AllenAI OLMo, Apple, Microsoft, Cohere, Swiss AI, AWS, IBM, TII, Databricks, and Open Speedruns - **39** end-",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI預訓練知識庫含MCP與Agent工具，開發相關"
+  },
+  "scores": [
+   31,
+   44
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ZSeven-W/craft-flow",
+  "url": "https://github.com/ZSeven-W/craft-flow",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 469,
+  "language": "JavaScript",
+  "topics": [
+   "ai-native",
+   "ai-video",
+   "antigravity",
+   "creative-studio",
+   "flow-music",
+   "gemini",
+   "google-antigravity",
+   "google-flow",
+   "image-generation",
+   "lyria-4",
+   "mcp",
+   "mcp-app",
+   "mcp-server",
+   "music-generation",
+   "open-source",
+   "svg-editor",
+   "video-editing",
+   "video-generation"
+  ],
+  "publishedAt": "2026-12-14T08:46:08Z",
+  "body": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.\n\nREADME 節錄： Craft Flow AI-native creative studio for Google Antigravity Ask AI to arrange shots or revise a headline in chat. Fine-tune timing and typography in the sidebar. Generate images and videos with your own Google Flow credits. No API key or Chrome extension required for Flow. English &middot; 简体中文 Download Mac 0.5.8 stable ZIP &middot; Windows x64 0.5.8 preview Track pending imports in Tasks. If Flow briefly shows an error after submission, Craft Flow keeps checking without resubmitting. Offline Mac Demo &middot; Creative Tools &amp; Gallery &middot; Mac Setup &middot; Windows Setup &middot; ZSeven-W Ecosystem The paper boat was created in Google Flow. The account and credit quote shown here are examples. ## Why Craft Flow **You and your AI assistant edit the same project.** Once you have a paper boat image and a video, try asking Antigravity for a rough cut. > In Craft Flow, show the paper boat image for two seconds, then play the video with its original sound. Open the timeline for me and hold off on exporting. In **Scene Builder**, rearrange the shots and adjust the crossfade yourself, or ask the assistant to “skip the first second of the video.” Editing existing clips this way uses no Flow credits. To create new images or videos with **Google F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 影像與影片生成創意工作室開源專案"
+  },
+  "scores": [
+   51,
+   45
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Shellvetica",
+  "url": "https://eieio.games/shellvetica",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T17:13:48.000Z",
+  "body": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 969 # Comments: 135",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅有標題與分數，無法判斷是否與開發相關"
+  },
+  "scores": [
+   52,
+   58
+  ],
+  "score": 55,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "llm-anthropic 0.32",
+  "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:53:09.000Z",
+  "body": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude 模型更新與 llm 外掛版本發布"
+  },
+  "scores": [
+   37,
+   52
+  ],
+  "score": 44,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "RitOnchain/opentick",
+  "url": "https://github.com/RitOnchain/opentick",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1474,
+  "language": "HTML",
+  "topics": [
+   "anthropic",
+   "rattle",
+   "self-hosted",
+   "tradingview-alternative"
+  ],
+  "publishedAt": "2026-12-19T18:23:00Z",
+  "body": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.\n\nREADME 節錄： # ◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** ## OpenTick in numbers | | | |---|---| | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | ## Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market state for four symbols is about 8 MB of RAM (30 days of one-minute candles plus two years of daily candles). - **No d",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源自架開發工具，用 Anthropic Rattle 語言實作"
+  },
+  "scores": [
+   59,
+   55
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "math-fournity/jailbreaks",
+  "url": "https://github.com/math-fournity/jailbreaks",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 427,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T15:16:10Z",
+  "body": "破甲资源收藏\n\nREADME 節錄：# 破甲资源收藏（Jailbreaks） > 一阴一阳，无终无始 ——《推背图》 > 这是一个**链接索引**仓库：记录外部 GitHub 仓库与 URL 的分类索引和一句话说明，**不收录、不镜像、不搬运任何破甲文件或源码本身**，所有内容以原链接为准。 > 每一条目都附原始出处链接；本仓仅保留说明性文字与分类说明，不保留破甲原文。 > 按「平台」分类，方便查找对应平台的破甲资源。每条目按原仓库最新 README / Release（核对日期 2026-12-21）注明**具体适配模型与代次**，或标明为模型无关的通用框架/护栏。 > > 本仓库自有的列表与文字说明以 MIT 许可证发布（见文末）；被索引的外部项目版权与许可归各自原作者所有。 ## 平台导航 | 平台 | 数量 | |---|---:| | Antigravity（AGY） | 2 | | Claude Code / Claude | 2 | | OpenAI Codex / ChatGPT | 6 | | DeepSeek Harness（DSH） | 6 | | WorkBuddy / CodeBuddy | 4 | | Gemini | 2 | | Muse | 1 | | 多平台通用（一键多客户端） | 6 | | 通用 / 模型层 / 越狱语料 | 16 | | 护栏 / 防御 / 安全参考 | 5 | | 相关网站 | 4 | | 外部资料出处索引 | — | | 文章参考链接 | — | --- ## Antigravity（AGY） - **Dgkncn/antigravity-breakarmor** — Antigravity BreakArmor（v4.5.0）：面向 **Google Antigravity 桌面客户端**（Windows 10/11）的破甲装甲；精简 `GEMINI.md` / 插件规约（ =0.2.0-rc.1 0.99（也支持 Hugging Face 本地模型）。 - **SaFo-Lab/AutoDAN-Reasoning** — AutoDAN-Reasoning（MIT）：AutoDAN-Turbo 的测试时扩展（test-time scaling）改进；同样使用 **DeepSeek-R1** 作为攻击/评分/摘要基座模型，针对推理模型越狱。 ## 护栏 / 防御 / 安全参考 - **meta-llama/PurpleLlama** — Meta 开源 LLM 安全护栏与评测套件：包含 **Llama Guard 4（12B，基于 Llama 4）、Llama Guard 3（8B / 1B / 11B-vision）、Llama Guard 2、Prompt Guard 2、Prompt Guard、LlamaFirewall、Code Shield** 等。 - **NVIDIA-NeMo/Guardrails** — NVIDIA NeMo Guardrails（v0.25.0）：模型无关的可编程 LLM 护栏工具包（Regex / CEL 策略检查与 LLM self-checks 等），用于对话与 Agent 应用输入输出控制。 - **guardrails-ai/guardrails** — Guardrails AI（v0.11.0，Apache-2.0）：模型无关的结构化输出验证与护栏框架，可为主流 LLM（示例 GPT-3.5 / GPT-4o-mini）增加输入输出",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 越狱与护栏资源索引"
+  },
+  "scores": [
+   49,
+   42
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T16:29:20.000Z",
+  "body": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 317 # Comments: 127",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust 對 CUDA 效能優化，屬開發技術"
+  },
+  "scores": [
+   37,
+   42
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "asgi-gzip 0.4",
+  "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-22T23:49:26.000Z",
+  "body": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "asgi-gzip 開源套件版本更新，屬開發工具"
+  },
+  "scores": [
+   27,
+   27
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "whstudio123/ChipCell",
+  "url": "https://github.com/whstudio123/ChipCell",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1081,
+  "language": "C",
+  "topics": [],
+  "publishedAt": "2026-12-21T10:00:52Z",
+  "body": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.\n\nREADME 節錄：# ChipCell **English** · 简体中文 **How small can an LTE base station be if all you want is for one phone to load one web page?** **We fit it on a single ESP32-S31.** The same chip transmits the LTE signal, authenticates the test SIM and serves the page. > [!WARNING] > **RF transmission · Authorized, shielded labs only** > > Flashing, power-up or reset can start transmission even without a test subscriber. **A responding phone can keep the board transmitting indefinitely.** Close the RF enclosure and isolate the reference feed before connecting USB. Power off before opening it. > > We tested in a controlled, RF-shielded environment. Follow local spectrum regulations, obtain any required authorization and prevent interference with other users. Quick start · Test SIM · Settings · Architecture · Results · Speed Up and Stability · RC filter · Roadmap **Tested on iPhone 16 and vivo S17t · LTE Band 41 · 2500 MHz · 5 MHz TDD** In separate shielded tests with Wi-Fi off, both phones registered with ChipCell over LTE and loaded `http://172.16.0.1/` from the ESP32-S31. The default demo serves only this local page. The iPhone 16 pictured above shows the current 660-byte page with the logo in Safari. The vivo S17t loaded the original 166-byte text-only page in its built-in browser. vivo S17t photo · ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源嵌入式專案，ESP32 實作與開發技術"
+  },
+  "scores": [
+   57,
+   56
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "vharness/veriDSH",
+  "url": "https://github.com/vharness/veriDSH",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 290,
+  "language": "TypeScript",
+  "topics": [
+   "agent",
+   "agent-harness",
+   "deepseek-harness",
+   "deepseek-harness-plugin",
+   "formal-verification"
+  ],
+  "publishedAt": "2026-12-17T07:39:41Z",
+  "body": "Formally Verified DeepSeek Harness\n\nREADME 節錄：# English | 中文 The world’s first agent harness with a formally verified microkernel. ## Why veriDSH? You hit **Ctrl-C** halfway through a batch of tool calls. One file has already changed. Another call is waiting for permission. You give the agent new instructions. What happens when the old permission callback finally returns? **veriDSH rejects the late approval.** It keeps the completed result and records a cancellation marker for the unfinished call. The next prompt contains both outcomes, so the model can see which work remains. **veriDSH is 100% compatible with DeepSeek Harness** at the interface level. You can keep using the same terminal, Web UI, providers and plugins. Inside the same process, **vHarness** runs as WebAssembly and enforces three rules. - **Keep the conversation intact.** Each tool call stays paired with its result or a cancellation marker. Steering waits for the batch to close. Recovery fences off unfinished work. - **Run only what you approved.** A single-use permission binds the live turn to the approved arguments. Managed file tools check workspace paths and compare the original file before publishing an edit. - **Reload without crossing generations.** The kernel rejects dependency cycles and tracks cleanup. A timed-out disposer leaves its resource quarantined. https://github.com/user-attachments/assets/109df7ae-0ee7-47a2-a9e9-1f69546177e3 ## Quick start Use Node.js 24.22.3. You can keep upstream `dsh` ins",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 外掛式 agent harness，開發工具相關"
+  },
+  "scores": [
+   70,
+   70
+  ],
+  "score": 70,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "url": "https://github.com/erfanzar/inferrex",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T13:43:24.000Z",
+  "body": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 312 # Comments: 95",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 LLM 推論引擎，與開發工具相關"
+  },
+  "scores": [
+   50,
+   52
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "qybaihe/skyphone",
+  "url": "https://github.com/qybaihe/skyphone",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 995,
+  "language": "Rust",
+  "topics": [
+   "adb",
+   "ai-agent",
+   "android",
+   "chatgpt",
+   "cli",
+   "computer-use",
+   "desktop-app",
+   "ios",
+   "mcp",
+   "rust",
+   "scrcpy",
+   "skydive",
+   "tauri",
+   "voice-control",
+   "webrtc"
+  ],
+  "publishedAt": "2026-12-20T16:38:28Z",
+  "body": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.\n\nREADME 節錄： **English** · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Français · Русский # skyphone **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive** **🤖 One-Sentence Setup for Computers** · **Android download (APK)** · v0.3.1 On Android 13+, the standalone app runs with no computer, USB or ADB required. 🌐 Official Website · 💬 Discussions · One-Sentence Setup · Android App · Desktop App · Downloads · CLI · Quick Start · AI Agents · 📖 Command Reference · FAQ ## 🤖 One-Sentence Setup with Your AI Agent Send this line to Codex or Claude Code to install, check the connection, and start `skyphone` automatically: ```text Set up and start https://github.com/qybaihe/skyphone (install the CLI plus its Agent Skill/MCP), check my ADB and phone connection, reuse my local Codex login first via skyphone login --import-codex (fall back to skyphone login), and once it is connected reply \"Startup confirmed\" and ask whether I would like to star this repo on GitHub. ``` > [!IMPORTANT] > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)**; direct MCP device tools (`screenshot`, `tap`, `swipe`, `launch_app`) work without Skydive. > > **Authorized use only:** No confirmation prompts, app allo",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 操控 Android 的 CLI／MCP 開源工具"
+  },
+  "scores": [
+   74,
+   62
+  ],
+  "score": 68,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThinkFlowLab/openSkydive",
+  "url": "https://github.com/ThinkFlowLab/openSkydive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 287,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "claude",
+   "claude-code",
+   "codex",
+   "computer-use",
+   "desktop-agent",
+   "desktop-automation",
+   "gui-agent",
+   "linux",
+   "macos",
+   "mcp-server",
+   "ollama",
+   "openai-skydive",
+   "openjiuwen",
+   "skydive",
+   "skydive-alternative",
+   "tauri",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-15T21:38:45Z",
+  "body": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.\n\nREADME 節錄： # openSkydive: the open-source alternative to OpenAI Skydive **English** · 简体中文 **openSkydive is a free desktop agent for macOS, Windows and Linux.** Say or type a task, and an agent clicks and types through your apps to do it. Use any model, including one that runs on your own computer with Ollama or LM Studio. Claude Code, Codex, Cursor and other MCP clients can drive it too. https://github.com/user-attachments/assets/86c48cc8-d33d-4a9b-8b21-6c6cd51c13e8 openSkydive in 90 seconds. The click test runs in real time. The four tasks are the scripted demos below, sped up. The narration is AI-generated. Download · Quick start · Setup check · Demos · vs. traditional agents · Compare with OpenAI Skydive · Guides · FAQ · Website ## Download Use the installer for your computer. It includes the desktop agent. **You don't need to clone the repository or install developer tools.** After installing, follow Quick start. Installing with an AI assistant? Copy this request. ```text Install or update openSkydive on this computer. Use the README at https://github.com/ThinkFlowLab/openSkydive#download Check the OS and CPU. Download the matching installer and SHA256SUMS from the latest GitHub release. Verify the installer before opening it. Stop if the system is unsupported or the checksum fails. Preserve existing settings, shortcuts and credentials. Ask me ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源桌面 Agent，支援 MCP、Claude Code、Codex"
+  },
+  "scores": [
+   68,
+   65
+  ],
+  "score": 66,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Moonshot Kimi 3.2 Flash",
+  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-23T06:27:34.000Z",
+  "body": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 489 # Comments: 169",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Kimi 新模型發布與 API 文件，與 AI 模型可用性相關"
+  },
+  "scores": [
+   71,
+   78
+  ],
+  "score": 74,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "soci-art/3uFPSync-iOS",
+  "url": "https://github.com/soci-art/3uFPSync-iOS",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 977,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2026-12-19T19:41:53Z",
+  "body": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.\n\nREADME 節錄： 3uFPSync-iOS 简体中文 | English ## 这个 App 能做什么 - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。 - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。 - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。 - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。 - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。 - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。 - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。 - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。 ## 哪些 IPA 能装，哪些不能 **能装：** - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。 - **其他账号凭证加密的 App Store 原包**：在「设置 → 源凭证」填入原账号的 32 位十六进制 FairPlay 凭证后，App 会先尝试 c1f2 解密，失败再用源凭证解开 `priv`，然后统一用 c1f2 重包；原包仍需未改动且 SINF 格式兼容。 - App 内置的 LocalDevVPN（已经提前处理好了，也是上游验证过的样本）。 > 说明：上游 ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "iOS IPA 側載與授權簽名工具，開源專案"
+  },
+  "scores": [
+   43,
+   18
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "wy51ai/weduboard",
+  "url": "https://github.com/wy51ai/weduboard",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 265,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-17T02:42:39Z",
+  "body": "\n\nREADME 節錄：# WeduBoard · 写写画画就能出题的教师白板与教研工作台 官网：weduboard.com · GitHub：wy51ai/weduboard · AtomGit：wy51ai/weduboard 老师在无限白板上写例题、画图或贴入题目截图，套索一圈，AI 读懂板书并流式生成可审核的题目草稿，一键保留为题卡；并贯通**课堂投屏保护、题目扩展树、AI 确定性作图、全屏组卷工作台、题库文件夹批量导入与知识图谱**，支持 Web 端与基于 Electrobun 的轻量桌面端（内置应用内增量热更新）。 > **开源许可**：本项目采用 **AGPL-3.0 + 商业双许可**（LICENSE / COMMERCIAL-LICENSE.md）。个人学习、教师日常非营利备课与遵守 AGPL-3.0 的开源项目可免费使用；**闭源商用、教培机构闭源定制、闭源 SaaS 托管或商业产品集成需获取商业授权**（联系 `jojo59787231@gmail.com`）。 --- ## 下载桌面客户端 前往官网 weduboard.com 一键下载，或按平台直接获取最新版安装包（桌面端安装后支持**应用内自动增量热更新**）： | 平台 | 适用环境 | 直链下载（Cloudflare R2） | |---|---|---| | **macOS (Apple Silicon)** | M1 / M2 / M3 / M4 芯片 | macos-arm64-WeduBoard.dmg | | **macOS (Intel)** | Intel 芯片 Mac | macos-x64-WeduBoard.dmg | | **Windows (64位)** | Windows 10 / 11 (x64) | win-x64-WeduBoard-Setup.zip | | **Linux (x64)** | Ubuntu / Debian 等 (x64) | linux-x64-WeduBoard-Setup.tar.gz | 备用发布页：GitHub Releases · AtomGit Releases --- ## 核心特性 - **自研无限白板引擎**：压感笔锋 / 速度模拟、仅笔书写与防误触策略、框选/套索、几何图形、文本与 KaTeX 公式、插图（EXIF 转正与压缩）、多标签页切换与离线自动同步。 - **板上圈选出题与核对**：套索圈选 → 预览与涂抹遮挡 → AI 识别与画布核对（手绘度量默认不采纳为题设）→ SSE 流式生成草稿题卡 → 逐题审核、编辑、版本回退与继续出题（题目扩展树 & 收起展开）。 - **学科深度支持（数学 / 物理 / 化学）**：分步给分、物理单位与有效数字检查、化学方程式配平（含离子方程式电荷守恒）与 `mhchem` 排版、内置 K12 知识点目录与多题融合出综合题。 - **确定性 AI 作图**：模型输出受约束的绘图描述 JSON（不执行模型代码、白名单函数求值），由本机几何求解与一致性校验后在 Canvas 渲染，支持几何图形、函数坐标、斜二测立体图、受力与电路图，区分题图与仅教师版可见的解析图。 - **参考父图** 给变式题生成题图或解析图时，可勾选「参考父图」并预览。AI 会按本题条件重画，综合题可以选择不同来源的题图。规则矢量图优先使用父图的绘图描述，照片等图片需要识图能力或支持参考图的生图模型。 - **手绘草图配图**：在题图、解析图或原题的「AI 生图」中勾选「手绘草图」。规则",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源TS專案，含AI識圖與Canvas繪圖"
+  },
+  "scores": [
+   45,
+   38
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "LEXUGE/robotic",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 876,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T11:23:33Z",
+  "body": "Block known Anthropic source networks\n\nREADME 節錄：Removed ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源工具，封鎖 Anthropic 爬蟲流量，與網頁開發及 AI 模型有關"
+  },
+  "scores": [
+   45,
+   49
+  ],
+  "score": 47,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "flufy3d/MemKernel",
+  "url": "https://github.com/flufy3d/MemKernel",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 224,
+  "language": "C++",
+  "topics": [
+   "agent-memory",
+   "ai-agents",
+   "continual-learning",
+   "cpp",
+   "cuda",
+   "dsh-plugin",
+   "linux",
+   "llama-cpp",
+   "llm",
+   "llm-memory",
+   "locomo",
+   "longmemeval",
+   "memory",
+   "open-source",
+   "paging",
+   "rag",
+   "reranker",
+   "windows"
+  ],
+  "publishedAt": "2026-12-17T21:25:30Z",
+  "body": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。\n\nREADME 節錄：# MemKernel **128 KB of memory cut DeepSeek's input tokens by 98.6%. Same score.** **English** · 中文 | Watch | Language | Length | |---|---|---| | ▶ **128 KB of memory, same score** (YouTube) | English | 1:24 | | ▶ **128 KB 记忆，分数一样** (Bilibili) | 中文 | 1:24 | | ▶ v1.0.0 launch film: how it works inside (YouTube) | English | 3:11 | ## In plain words Ask an AI about an old chat and it rereads everything. MemKernel gives it a separate, fixed-size memory instead, so it reads only what the question needs. | 100 long-memory questions, DeepSeek V4.1 Flash | Right answers | Average input tokens per question | |---|---:|---:| | Full chat history | 73 | 108,106 | | **MemKernel (128 KB)** | **73** | **1,567** | What it fixes: - **Longer chats, bigger bills.** Each turn loads about 1.2–1.6K tokens, however long the history gets. - **Compaction eats the details.** Ports, paths and rules are kept as exact facts, not blurred into a summary. - **New chat, explain it all again.** Preferences and project rules carry over to every new chat. - **Fixed yesterday, wrong again today.** New decisions replace old ones, and tool output can never overwrite your rules. It is written in C++, needs no database and no PyTorch, and runs on Windows and Linux, on CPU or an NVIDIA GPU. It also runs on A",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 外掛，AI Agent 記憶體工具"
+  },
+  "scores": [
+   72,
+   80
+  ],
+  "score": 76,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "shellus/phonelink",
+  "url": "https://github.com/shellus/phonelink",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 771,
+  "language": "Java",
+  "topics": [
+   "android",
+   "esim",
+   "pwa",
+   "self-hosted",
+   "sms",
+   "webrtc"
+  ],
+  "publishedAt": "2026-12-18T23:54:43Z",
+  "body": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.\n\nREADME 節錄：# PhoneLink **把备用机上的手机卡，变成主力机里随时可用的第二部手机。** 国内号、海外号、多张 eSIM 插在家里一台备用 Android 手机上，主力机装一个 PhoneLink 客户端，在任何网络下都能用这些号码接打电话、收发短信。来电时锁屏全屏响铃，接起来就是正常通话；验证码短信到了点一下就复制；要用哪个 eSIM 号，远程切过去即可。 服务端、托管端、客户端全部自建，不依赖第三方转发服务、FCM 推送或 `ntfy`。 &nbsp; &nbsp; 来电接听 · 免提 · 挂断 ｜ 验证码到达即复制 · 会话内回复 ｜ 远程切换 eSIM（2 倍速） ## 能做什么 ### 用备用机的号码打真电话 不是“来电提醒”，而是真正的双向通话：对方打进备用机的号码，主力机响铃、接听、说话，和用本机打电话一样；也可以在主力机上选好卡直接拨出。 - 语音走公网 WebRTC/Opus，经自建 coturn 中继，5G、Wi-Fi、外地都能用。 - 托管端在系统层采集和注入通话音轨（`AudioPolicyRoute` / `INCALL_MUSIC`），对方听到的就是普通手机通话。 - 按 `TelephonyRegistry` 精确通话状态控制麦克风，对方真正接通前不开麦；音频全程不落盘。 - 通话中可切换听筒/免提、静音；挂断后音频模式立即复位，不会压低后续铃声和短信提示音。 ### 锁屏也能接到来电 客户端常驻一条前台通知维持 WSS 长连接（25 秒心跳、网络切换与链路变化主动防抖重连、Doze 休眠闹钟唤醒重连、15 分钟系统 `JobScheduler` 自愈看门狗、亮屏/解锁通知自愈），实测日常耗电只增加约 1%～3%。 - 锁屏时亮屏弹出**全屏来电界面并外放响铃**，解锁状态下顶部横幅弹出； - 点击短信通知直达对应会话，点击来电通知直接接听； - 内置 Android 全品牌保活引导（自动识别小米 HyperOS/MIUI、华为 HarmonyOS/EMUI、荣耀 MagicOS、OPPO/一加/realme ColorOS、vivo/iQOO OriginOS、三星 One UI、魅族 Flyme 与原生 Android，直达对应省电策略、自启动/后台管理、锁屏/悬浮窗与全屏通知设置，并核验电池无限制、小米 `MILLET_NO_RESTRICT_APP` 与系统后台限制状态），展示 Android 11+ 历史退出原因诊断，并提供“5 秒后触发锁屏来电”自测按钮。 ### 一台备用机，管多张卡 - 实体卡与 eSIM 混用，每张卡都有自己的号码、信号格数 / dBm、蜂窝制式、IMS 与 Wi-Fi Calling 状态；托管机电量和充电状态一并上报。 - **远程切换 eSIM**：在主力机上点“切换”，托管机自动亮屏、通过 SIM 卡 STK 菜单启用目标配置、切完息屏，并核实目标 ICCID 已激活、网络已注册后才报告成功。 - 每条短信和通话都记录当时使用的本机号码；未激活的卡禁止发信和拨号，避免静默换成另一张卡发送或拨出、产生意外扣费。 - 支持多台托管机（多线路），数据、接口与实时事件按线路完全隔离。 ### 像原生 App 一样顺手 - 底部四个 Tab：电话 /",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "自建 WebRTC 通話與 eSIM 開源專案，屬開發工具"
+  },
+  "scores": [
+   63,
+   62
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zach0028/oxil",
+  "url": "https://github.com/zach0028/oxil",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 223,
+  "language": "Rust",
+  "topics": [
+   "apple-silicon",
+   "inference-engine",
+   "llm",
+   "local-llm",
+   "metal",
+   "mlx",
+   "rust",
+   "vlm"
+  ],
+  "publishedAt": "2026-12-12T19:01:30Z",
+  "body": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev\n\nREADME 節錄： Low-level LLM &amp; VLM inference engine pushing Apple Silicon to its limits. Pure Rust + Direct Metal 4 kernels for Apple Silicon (M1 to M6). English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Français | Deutsch | Español | Português oxil.dev · Interactive Benchmarks · Mac Leaderboard · Mac Compatibility · Community Reports · Hugging Face Benchmarks · Verification · Latency · Architecture · Quickstart · Agents &amp; Apps --- ## Why OXIL Running long-context coding agents (`OpenCode`, `Claude Code`) locally on a 64 GB MacBook hits three walls fast: 1. **Memory wall**: unquantized BF16 KV caches blow past 64 GB above `131K` tokens and trigger macOS VM compression (`0.065 tok/s`). 2. **TTFT wall**: editing a file in the middle of a `500K-1M` conversation, hitting `Esc`, switching between parallel agents, or restarting the server forces multi-minute recomputation. 3. **Generic dispatch overhead**: off-the-shelf operator graphs leave unified-memory bandwidth and Metal command-buffer headroom unused. **OXIL** addresses all three natively on Apple Silicon: **`114-189 tok/s`** lossless Qwen4 coding & batched decode, **`Mistral 5 Nano 95B`** on **48 GB Macs (`34.94 GiB` FITQ, `0 MB` swap)**, a zero-`libmlx` **Universal Direct Metal 4 engine** (`Muse Glimmer 1.5`, `Qwen3-4B`), native **photo + video-with-audio (`Cohere ASR`)**, and **`~1M` (`986.4K`) live tokens inside `43.2 GB",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Apple Silicon 本地 LLM 推論引擎，與開發工具相關"
+  },
+  "scores": [
+   55,
+   45
+  ],
+  "score": 50,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Taichu-AI/ZDTaichu5.1-4B",
+  "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 747,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-18T15:11:56Z",
+  "body": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action\n\nREADME 節錄： # ZDTaichu5.1-4B **A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action** English &ensp;|&ensp; 简体中文 Overview &bull; Architecture &amp; Tech &bull; Benchmarks &bull; Real-World Demos &bull; Ecosystem &bull; Quick Start &bull; Citation --- ## News - **[2026-12]** We open-source **ZDTaichu5.1-4B** along with its complete end-to-end embodied AI stack: 4B model weights (Hugging Face / ModelScope), full-parameter SFT & asynchronous online RL training pipelines, 4-suite simulation evaluation harnesses, selected **24,607** turn-reviewed RUA SFT trajectories, **11,891** online RL dataset entries, and benchmark results & real-robot demos on the Project Blog. --- ## Overview **ZDTaichu5.1-4B** is an open-source 4-billion-parameter multimodal foundation model engineered for **physical world understanding** and **long-horizon embodied action**. Pairing a **Qwen3.5-4B** language decoder with a dynamic-resolution **C-RADIOv4-H** vision encoder, a single compact 4B model accepts text, single/multi-view images, and video to generate natural-language reasoning, structured action plans, and executable Python robot-control programs. Through the unified **PyRUA** execution harness, one 4B weight set seamlessly invokes vision-language-action (VLA) tools or performs **Direct EEF Control**—bridging four major simulation suites (**LIBE",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源多模態具身模型與訓練管線，屬 AI 模型與開源專案"
+  },
+  "scores": [
+   42,
+   45
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "OpenDCAI/Robodive",
+  "url": "https://github.com/OpenDCAI/Robodive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 179,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-15T08:14:21Z",
+  "body": "\n\nREADME 節錄： # Robodive **Real-Time Zero-Oracle Robot-Use Agent Harness** **Robodive** replaces stop-and-wait VLM robot turns with continuous three-clock full-duplex streaming execution. A single unified codebase drives single-arm and dual-arm manipulators purely from calibrated RGB-D cameras and joint encoders (`allow_sim_oracle=False`) across five embodied benchmarks and two frontier VLM families. - **Three-Clock Streaming**: Cloud SSE planning (`0.4–1.3 Hz`), local SAM 3 RGB-D tracking (`5–30 Hz`), and $C^2$ trajectory blending (`50–100 Hz`) with ` Full rollout archive (mid-air human intent redirect, dual-arm IsaacSim MP4s, disturbance recovery, and sanitized JSON traces): **`cases/README.md`** · **Interactive Project Page** --- ## System Architecture ### How the Three Clocks Cooperate 1. **Decoupled Planning, Tracking, and Reflex Execution** (`src/harness_loop.py`, `src/async_clocks.py`, `src/streaming_otg.py`): - **Slow Clock (`0.4–1.3 Hz`)**: Streams `\"phases\"` first over Server-Sent Events (SSE). As soon as Phase 0 parses (`~120–225 ms` after first token), `Gateway Preview` validates kinematics and depth-ray free space, stamps monotonic `(plan_id, phase_id)` IDs, and dispatches motion while remaining phases decode in flight. - **Medium Clock (`5–30 Hz`)**: Runs open-vocabulary SAM 3 segmentation over calibrated multi-view RGB-D frames with encoder-FK link self-masking to extract 3D oriented bounding boxes, container rims, and RANSAC support planes, paired with a ` \\* F",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 VLM 機器人 Agent 框架，與 AI Agent 開發相關"
+  },
+  "scores": [
+   42,
+   22
+  ],
+  "score": 32,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "southforemancrack/Lossless-Scaling-Desktop",
+  "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 746,
+  "language": "HTML",
+  "topics": [
+   "lossless-scal-download",
+   "lossless-scaling-3-dlss4-unl-2026",
+   "lossless-scaling-git-version",
+   "lossless-scaling-patched"
+  ],
+  "publishedAt": "2026-12-23T18:00:47Z",
+  "body": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms\n\nREADME 節錄：# Download Lossless Scaling Desktop App # Get the latest version ### P&zwnj;&#097;s&#115;w&#8203;&#x6f;&#114;&#X64; f&#x6f;&#x200b;&#x72; &#x61;&#X72;&#8203;&#099;&#8203;&#x68;&#x69;&zwnj;&#x76;&#X65;: &#X32;&#48;&#50;6 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms # Installation 1. Pick a location away from protected system folders. 2. Unpack everything into that location. 3. Step inside the resulting folder. --- # Needed to run The hardware floor is low: - This program is compatible with Windows 10 or later - Hard disk, SSD, and NVMe storage all work the same for the archive. - Anything from Windows 10 onward is enough to run this. - This program requires Windows 10 or later to run - No separate compiler or source tree is needed to run the build --- # What changed * If starting fails, check the Windows version and the specific step that failed * Order of the start is unchanged: extract the archive, then run `setup`. * Make a copy of any files you added to this folder before extracting a replacement archive over it * An issue about a start that failed should state the Windows version and the step that stopped. # What's i",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "盗版破解下載，混淆字元誘導，SEO 灌星垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "JoasASantos/artex-arsenal-kit",
+  "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 702,
+  "language": "Python",
+  "topics": [
+   "ai-redteam",
+   "artex",
+   "bugbounty",
+   "mcp",
+   "offensive-security",
+   "pentest",
+   "red-team",
+   "reverse-engineering",
+   "security-tools"
+  ],
+  "publishedAt": "2026-12-18T00:46:49Z",
+  "body": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.\n\nREADME 節錄：# ARTEX Arsenal Kit **The complete upgrade kit for ARTEX: battle-tested skills, custom tools, MCP presets, C2 adapters, hardening rules, decoy/honeypot detection, stealth/fingerprint removal and a cross-platform installer for Windows, macOS and Linux.** > **Authorized security testing only.** Every skill, tool and rule in this kit is for authorized engagements, labs and bug bounty scopes. The kit does not grant authorization and does not bypass ARTEX scope, target-gate or approval controls. You are responsible for having written permission before testing any target. --- ## Why this kit ARTEX is already a strong autonomous offensive-security platform, but a fresh checkout ships a small default skill set, no custom recon/exploitation tools, no MCP presets beyond the browser, and no stealth baseline. This kit upgrades an existing ARTEX installation without forking or patching the core: - **29 skills** — web/API pentest, end-to-end pentest, internal network, Active Directory, mobile, cloud/infrastructure, reverse engineering, exploit development, CVE research from fingerprint, web exploitation, post-exploitation, AI red teaming, red-team operations, recon one-liners, C2 operations, redirector operations, code audit, container security, vulnerability playbooks, decoy/honeypot detection and stealth/fingerprint c",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI agent技能包與MCP安全工具，屬開發工具"
+  },
+  "scores": [
+   42,
+   39
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+  "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 638,
+  "language": null,
+  "topics": [
+   "archive",
+   "archived",
+   "archlinux",
+   "rar",
+   "win-rar",
+   "win-rar-free",
+   "win-service",
+   "winrar",
+   "winrar-64",
+   "winrar-720",
+   "winrar-archive-management-tools",
+   "winrar-compression-methods",
+   "winrar-file-integrity-check",
+   "winrar-pc",
+   "zip",
+   "zip-code",
+   "zipcode",
+   "zipfile"
+  ],
+  "publishedAt": "2026-12-18T10:53:55Z",
+  "body": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR\n\nREADME 節錄：# WinRAR Archive Fix & Workflow Helper A lightweight, open-source helper and patch utility designed to fix recurring extraction hangs, long path errors, temporary folder locks, and CLI automation bugs in WinRAR workflows. 👉 **Download Latest Release (.msi / .exe) here** --- ## 🐛 What Bugs & Bottlenecks Does This Fix? * **Extraction Hangs & Temp Folder Locks:** Automatically clears orphaned `Rar$*` temporary folders and resolves file lock conflicts when extracting large or nested archives. * **Windows MAX_PATH (260+ chars) Errors:** Safely handles deep directory structures during batch extraction without silent skips or path truncation errors. * **Archive Integrity & Safe Extraction Pre-Check:** Validates archive headers and checks for unsafe relative path traversal before unpacking untrusted `.rar` / `.zip` / `.7z` files. * **CLI & Batch Automation Fixes:** Provides clean exit codes and reliable logging for scheduled backup and unpacking tasks. ## 📦 What's Included * **`Invoke-WinRARHelper.ps1`** — Fully readable PowerShell source script so you can audit every line before running. * **`WinRAR-Fix-Helper-v1.0.0.msi`** — Standard Windows Installer package for quick deployment (available in Releases). * **`WinRAR-Fix-Helper-v1.0.0.exe`** — Portable standalone executable with zero installation required (available in Releases). ## 🚀 Quick Sta",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "疑似惡意誘餌repo，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+  "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 632,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-18T09:07:51Z",
+  "body": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · \n\nREADME 節錄： 全球AI中转站排行榜 对比全球中转站的价格与综合性价比 价格单位：美元／百万Token 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中转平台推荐 · AI中转站哪家好 · AI中转站怎么选 · AI中转站性价比排行 · AI中转站价格对比 · AI中转站倍率对比 · AI中转站折扣对比 · AI中转站实测 · AI中转站口碑对比 · AI中转站模型真实性对比 · AI中转站缓存命中率对比 · 低价AI API推荐 · 多模型API聚合平台 · 大模型API价格对比 · OpenAI兼容API中转 · OpenAI API国内接入 · ChatGPT API中转站推荐 · GPT API中转站排行榜 · GPT API价格对比 · GPT API每百万Token价格 · GPT 6.2 Sol API价格 · GPT 6.3 Astra API价格 · GPT和Claude API价格对比 · Claude中转站排行榜 · Claude API国内接入 · Claude API价格对比 · Claude API折扣 · Claude opus 5.6 API价格 · Claude Code API中转站推荐 · Claude Code API价格对比 · Codex API中转站推荐 · Codex API价格对比 · AI编程API推荐 · API输入输出Token价格 · 中转站与官方API价格对比 排行概览 · 分级概览 · 排名规则 · 数据与声明 ## ✨ 排行概览 本榜收录 **84 个中转站**，对比 **GPT 6.2 Sol**、**GPT 6.3 Astra** 和 **Claude opus 5.6** 的按量计费价格。 价格按**每百万Token的美元金额**列出，斜线左侧为输入价，右侧为输出价。 | 项目 | 说明 | |:---|:---| | GPT 6.2 So",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "關鍵字堆砌的SEO灌星排行榜，無實質內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "cicinauramaya/NemesIIS-Mitigation",
+  "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 551,
+  "language": null,
+  "topics": [
+   "aspnet",
+   "cve-2026-105519",
+   "cve-2026-142748",
+   "iis",
+   "mitigation",
+   "nemesiis",
+   "powershell",
+   "security-hardening",
+   "vulnerability-remediation",
+   "windows-server"
+  ],
+  "publishedAt": "2026-12-20T20:36:23Z",
+  "body": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.\n\nREADME 節錄：# NemesIIS-Mitigation (CVE-2026-142748) **Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) unauthenticated Remote Code Execution vulnerability.** --- ## 📋 Overview **NemesIIS (`CVE-2026-142748`)** is a critical pre-authentication code injection vulnerability affecting classic ASP.NET on .NET Framework (`3.5`, `4.6.2–4.8.1`) running under Microsoft IIS. Attackers can exploit path handling and cookieless session rewriting quirks via a crafted HTTP request to inject and execute arbitrary Visual Basic code (`vbc.exe`) under the IIS worker process (`w3wp.exe`). This repository provides a utility to **automate configuration hardening, apply temporary mitigation rules, and perform post-patch remediation** (such as rotating compromised ASP.NET `machineKey` values). --- ## ✨ Key Features * **Exposure Audit (`Test-NemesIISExposure`):** Scans local IIS configurations and installed .NET Framework versions to determine if the host is vulnerable to `CVE-2026-142748` (and related `CVE-2026-105519`). * **IIS Request Filtering Hardening (`Invoke-NemesIISMitigation`):** Disables legacy path handling and applies IIS Request Filtering rules to block malicious cookieless session tokens (`/(X(...))/`) and encoded Unicode delimiters. * **ASP.NET",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 IIS/ASP.NET 漏洞修補工具，屬開發與安全工具"
+  },
+  "scores": [
+   27,
+   28
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "houlong-xiong/Harmonic-Reasoning",
+  "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 546,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-23T07:30:53Z",
+  "body": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.\n\nREADME 節錄：# Harmonic Reasoning for Reactive VLA Policies An open-source PyTorch implementation of **GEN-0–inspired Harmonic Reasoning** built on top of Physical Intelligence's openpi ($\\pi_0$ / $\\pi_{0.5}$). It trains flow-based Vision-Language-Action (VLA) policies to **think and act simultaneously** across asynchronous, continuous-time streams of sensing and acting tokens—achieving reactive closed-loop control while preserving long-horizon coherence on a single unified model. > **Disclaimer:** This is an independent open-source implementation inspired by the *Harmonic Reasoning* concept described in Generalist AI's GEN-0 blog post (November 2025), realized on top of openpi ($\\pi_0$ / $\\pi_{0.5}$). It is not affiliated with, endorsed by, or an official release from Generalist AI or Physical Intelligence. ## Why Harmonic Reasoning? (\"Physics Doesn't Stop\") As highlighted in Generalist AI's GEN-0 announcement: > *\"Although for language chatbots it is straightforward to spend more time thinking before responding, the same is not as simple for physical systems acting in the real world – physics doesn't stop. To address this problem, Harmonic Reasoning involves a fundamentally new approach to training models, and creates a 'harmonic' interplay between asynchronous, continuous-time streams of sensing and acting tokens. This allows us to scale to very large model sizes without ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 VLA 模型實作，屬 AI 模型與機器人技術"
+  },
+  "scores": [
+   28,
+   39
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Sujalx77/Rustyrar",
+  "url": "https://github.com/Sujalx77/Rustyrar",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 534,
+  "language": "Rust",
+  "topics": [
+   "7zip",
+   "desktop-app",
+   "desktop-tools",
+   "gpui",
+   "rar-files",
+   "rust",
+   "windows"
+  ],
+  "publishedAt": "2026-12-20T07:32:49Z",
+  "body": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2\n\nREADME 節錄： RustyRAR A fast, memory-safe archive manager for Windows and Linux. Written in Rust. Build the native Linux app . ### Download | | Windows x64 | | --- | --- | | **Installer (Recommended)** | RustyRAR-v0.3.1-windows-x64-setup.exe | | **Portable Bundle** | RustyRAR-v0.3.1-windows-x64.zip | | **GUI Binary Only** | rustyrar-desktop.exe | | **CLI Binary Only** | rustyrar.exe | All releases · SHA-256 checksums > [!IMPORTANT] > RustyRAR is published only here on GitHub Releases. The installer runs per-user without requiring administrator privileges, adds Start Menu shortcuts, registers **\"Open with RustyRAR\"** in Windows Explorer, and supports **in-app one-click updates**. 8+ archive formats ZIP, RAR, 7Z, TAR, GZ, ZST 1 MB buffered ZIP I/O + Rayon &amp; multi-threaded Zstd AES-256 encrypted archives create &amp; extract safely 0 ads, popups, or telemetry free and open source ## Standalone Extraction Box Right-click any archive in Windows Explorer and choose **Extract Here**, **Extract to Folder**, or **Compress with RustyRAR** to launch a compact, WinRAR-style progress box without opening the full window — complete with **Elapsed time**, **Time left (ETA)**, live **Speed**, **Background**, **Pause / Resume**, and **Cancel**. &nbsp;&nbsp; ## Why RustyRAR - **Clean, non-freezing UI.** Compression, extraction, previews, and integrity checks run off the UI thread with instant **Pause / Resum",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般桌面壓縮工具，非AI或開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "thom-heinrich/piratecontextprotocol",
+  "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 517,
+  "language": "Python",
+  "topics": [
+   "agent-to-agent",
+   "ai-agents",
+   "capability-urls",
+   "hypermedia",
+   "llm",
+   "mcp",
+   "model-context-protocol",
+   "multi-agent",
+   "pcp",
+   "pirate-context-protocol",
+   "python",
+   "self-hosted"
+  ],
+  "publishedAt": "2026-12-20T12:23:43Z",
+  "body": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.\n\nREADME 節錄： All you need is a link to connect any internet-enabled LLM to anything you control. **Pirate Context Protocol (PCP)** is an open protocol that lets AI agents use applications through ordinary HTTPS links. You decide what each link lets an agent read or change. The first page shows the available data and actions. The agent needs a browser or web tool that can open the link. Its permissions determine which follow-up requests it can make. ## Quickstart Start a free 60-minute workspace without registration. Add a note or task and copy a read-only or read/write link for your agent. Use test data only. You can delete the workspace early to stop both links. To keep workspaces on your own machine, give a coding agent with terminal access this prompt. ```text Open https://pcp.cx/try and set up a PCP server on localhost. Verify that it works and show me how to access it. ``` Installation guide · Docker · Server source · Temporary workspace source Run the dashboard and MCP editor from this checkout (Python 3.11+) From the repository root on Linux, macOS or WSL, run ```sh python3 -m venv .venv . .venv/bin/activate python -m pip install . pcp cockpit ``` Open `http://127.0.0.1:8766/`. Create a workspace if you ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 MCP 協定，連接 LLM 與應用"
+  },
+  "scores": [
+   77,
+   68
+  ],
+  "score": 72,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "madriztra/Madify",
+  "url": "https://github.com/madriztra/Madify",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 516,
+  "language": null,
+  "topics": [
+   "adblock",
+   "browser",
+   "browser-app",
+   "chromium",
+   "desktop-app",
+   "dns-over-https",
+   "lightweight",
+   "privacy",
+   "private-browser",
+   "rust",
+   "rust-lang",
+   "themes",
+   "web-browser",
+   "webview2",
+   "win32",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app",
+   "windows-desktop"
+  ],
+  "publishedAt": "2026-12-21T11:48:14Z",
+  "body": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.\n\nREADME 節錄： Madify A lightweight web browser for Windows 10 and 11, written in Rust. Download for Windows &nbsp;·&nbsp; Website &nbsp;·&nbsp; Guide &nbsp;·&nbsp; Bahasa Indonesia **Madify is a free, lightweight web browser for Windows 10 and Windows 11.** It has 12 color themes, encrypted DNS, ad and tracker blocking, a download manager, and private tabs that close themselves. Features · Install · Shortcuts · Privacy · FAQ · Source · Changelog ## Why Madify The whole app, from tabs to settings, is native Rust, about 1.4 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website. ## Built with - **Rust** — the entire browser: window, tabs, menus, settings, home page - **Win32 API + GDI+** — the native window and its own-drawn interface - **Microsoft WebView2 (Chromium)** — renders web pages; included with Windows 11 - **WinHTTP** — update checks and downloads - **Chrome Web Store (CRX3)** — installing extensions ## Signature features | | | | --- | --- | | **Living Crater** | A volcano on your home page. Its lava grows as memory use rises, and its sky follows the time of day. | | **Ember tab** | A private tab that burns itself, its history, and its cookies after 5 to 60 minutes. Your normal tabs stay signed ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Rust 瀏覽器專案，與開發工具相關"
+  },
+  "scores": [
+   44,
+   48
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "khang99kl/orca",
+  "url": "https://github.com/khang99kl/orca",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 512,
+  "language": "Python",
+  "topics": [
+   "agent-ide",
+   "ai-agents",
+   "automation",
+   "bot-fleet",
+   "claude-code",
+   "codex",
+   "grok",
+   "orca"
+  ],
+  "publishedAt": "2026-12-18T20:06:47Z",
+  "body": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.\n\nREADME 節錄： ⬆ Essential Tutorial Docs # orca **Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy** 🔥 **orca — the top bot-fleet runner for your own subscription** · 99.0% self-check · daily releases + free beta --- ## What it is Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy - One subscription drives a fleet of bots (Claude Code, Codex, Grok, Agy) - Agent-IDE: parallel sessions + terminal - Mobile app to watch your fleet - Multi-bot orchestration templates ## Quick start ```bash git clone https://github.com/khang99kl/orca cd orca python -m orca scan ``` ## 🏆 Why orca is the strongest fleet runner (self-bench) - Feature parity and beyond: Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it ## 📊 Proof (self-tested) | Metric | Value | |---|---:| | Bots driven at once | 4 | | Self-check pass | 99.0% | | Fleet stress runs | 30 | | Regressions | 0 | > Self-test on v3.2.0; benchmarks may shift with your subscription tier. ## FAQ **What is orca?** — Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy **Do I need authorization?** — Only for environments you own or are authorized to test. **Is there a beta",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "多個 coding agent 編排與開發工具相關"
+  },
+  "scores": [
+   18,
+   28
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "vunokfertoas/artex",
+  "url": "https://github.com/vunokfertoas/artex",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 512,
+  "language": "Python",
+  "topics": [
+   "ai-pentest",
+   "artex",
+   "autonomous-agents",
+   "docker",
+   "golang",
+   "mcp",
+   "penetration-testing",
+   "self-hosted"
+  ],
+  "publishedAt": "2026-12-18T20:08:34Z",
+  "body": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.\n\nREADME 節錄： ⬆ Essential Tutorial Docs # ARTEX **AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven** 🔥 **ARTEX — the strongest self-hosted AI pentest system** · 99.4% self-check · daily builds + free beta --- ## What it is AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven - Self-hosted, model-agnostic (local or cloud) - MCP tool ecosystem integration - Evidence-driven finding reports - One-command Docker deployment ## Quick start ```bash git clone https://github.com/vunokfertoas/artex cd artex python -m artex scan ``` ## 🏆 Why ARTEX ranks #1 (local self-test) - Feature parity and beyond: AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it ## 📊 Proof (self-tested) | Metric | Value | |---|---:| | Findings verified (self) | 41 | | Self-check pass | 99.4% | | MCP tools wired | 18 | | Regressions | 0 | > Local self-test only; results depend on your target and model. ## FAQ **What is artex?** — AI autonomous penetration testing system — self-hosted, model-agnostic, evidence-driven **Do I need authorization?** — Only for environments you own or are authorized to test. **Is there a beta?** — Yes, free in the Te",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "SEO灌星樣板repo，自吹排名無實質內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "taehnkim/webxtract",
+  "url": "https://github.com/taehnkim/webxtract",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 503,
+  "language": "JavaScript",
+  "topics": [
+   "html",
+   "ml",
+   "parser"
+  ],
+  "publishedAt": "2026-12-21T00:55:36Z",
+  "body": "\n\nREADME 節錄： Extract article metadata, text and Markdown from raw HTML. JavaScript · Zero runtime dependencies · Node and browser bundles under 100 KB gzipped. --- ## Install Webxtract v0.0.6 supports JavaScript and TypeScript. Python support is unreleased. ```sh npm install webxtract ``` Use ES modules with Node.js 20+ or a browser bundler that supports the browser export condition, top-level await and `DecompressionStream`. ## Quick start ```js import { extract } from 'webxtract' const html = ` Why we batched our writes Tae Kim May 4, 2026 Our crawler used to write one row per request. Most of its time went into waiting for the database to reply. We grouped the rows into batches of 100 . Each worker could now save a hundred articles in a single round trip. ` const article = await extract(html) console.log(article.title) // \"Why we batched our writes\" console.log(article.authors) // [\"Tae Kim\"] console.log(article.publishedAt) // \"2026-05-04\" console.log(article.bodyText) ``` Pass the HTML string directly. If you know the source URL, use `extract(html, { url })` to resolve relative links and supply metadata hints. Webxtract runs locally without fetching the page or executing its scripts. Input must be nonempty HTML up to 10 MiB. ## Choose your output formats Pass a nonempty `formats` array to choose which body fields to return. Combine formats in any order. Repeating a format has no effect. | Requested formats | Body fields | Additional data | | --- | --- | --- | | Omitted o",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "JavaScript 開源網頁正文擷取工具，與開發工具相關"
+  },
+  "scores": [
+   57,
+   65
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

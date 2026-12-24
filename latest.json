@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T03:27:58.006Z",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T03:34:38.211Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,17 +9,137 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
+ "items": [
+  {
+   "title": "flufy3d/MemKernel",
+   "summary": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-me",
+   "why": "",
+   "url": "https://github.com/flufy3d/MemKernel",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 224,
+   "score": 76,
+   "scores": [
+    72,
+    80
+   ],
+   "originalTitle": "flufy3d/MemKernel",
+   "related": []
+  },
+  {
+   "title": "Kimi 3.2 Flash 快速上手",
+   "summary": "Moonshot 在 platform.kimi.ai 公開了 Kimi 3.2 Flash 的快速上手文件，在 Hacker News 拿到 489 分、169 則留言。",
+   "why": "做 Discord 機器人想試新模型時，可以先看這份文件怎麼開始用。",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "comments": "https://news.ycombinator.com/item?id=51019176",
+   "source": "Hacker News",
+   "alsoFrom": [],
+   "stars": null,
+   "score": 74,
+   "scores": [
+    71,
+    78
+   ],
+   "originalTitle": "Moonshot Kimi 3.2 Flash",
+   "related": []
+  },
+  {
+   "title": "PCP：用一條連結讓 AI 操作你的應用",
+   "summary": "PCP 是開源協定，讓 AI agent 只靠一般 HTTPS 連結就能讀取或修改你的應用，免外掛、SDK，權限由你設定。",
+   "why": "有免註冊的 60 分鐘試用工作區，用測試資料就能體驗 AI 讀寫連結。",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 517,
+   "score": 72,
+   "scores": [
+    77,
+    68
+   ],
+   "originalTitle": "thom-heinrich/piratecontextprotocol",
+   "related": []
+  },
+  {
+   "title": "veriDSH：形式化驗證版 DSH",
+   "summary": "veriDSH 以 WebAssembly 執行形式化驗證的微核心，介面層級與 DeepSeek Harness 100% 相容；Ctrl-C 中斷後會拒絕遲到的權限核准。",
+   "why": "想讓 agent 中斷或改指令時不亂動檔案，可和 dsh 並裝試用。",
+   "url": "https://github.com/vharness/veriDSH",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 290,
+   "score": 70,
+   "scores": [
+    70,
+    70
+   ],
+   "originalTitle": "vharness/veriDSH",
+   "related": []
+  },
+  {
+   "title": "skyphone 能用語音控制安卓",
+   "summary": "skyphone 是 Rust CLI，把手機畫面經 WebRTC 傳給 ChatGPT Skydive，用語音或文字操作 Android。",
+   "why": "可研究 AI 怎麼看螢幕、操作 App；Skydive 需付費訂閱，只用在自己的手機。",
+   "url": "https://github.com/qybaihe/skyphone",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 995,
+   "score": 68,
+   "scores": [
+    74,
+    62
+   ],
+   "originalTitle": "qybaihe/skyphone",
+   "related": []
+  },
+  {
+   "title": "open-ui：App 介面互動資料庫",
+   "summary": "open-ui 收錄 500 多款 App 的 2,400 多種介面互動，附 DESIGN.md 指南，給設計師與 AI agent 參考。",
+   "why": "做網頁小遊戲或 App 介面時，可以參考滑動、拖曳等動畫的實際做法。",
+   "url": "https://github.com/21ar/open-ui",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 3691,
+   "score": 67,
+   "scores": [
+    64,
+    71
+   ],
+   "originalTitle": "21ar/open-ui",
+   "related": []
+  },
+  {
+   "title": "openSkydive 開源桌面代理",
+   "summary": "openSkydive 是開源桌面 agent，能用語音、文字或 MCP 指揮 AI 操作電腦，支援三大系統與 Ollama 等本機模型。",
+   "why": "可以試試讓 Claude Code 透過 MCP 操控桌面，或接本機模型玩自動化。",
+   "url": "https://github.com/ThinkFlowLab/openSkydive",
+   "source": "GitHub DSH 生態",
+   "alsoFrom": [],
+   "stars": 287,
+   "score": 66,
+   "scores": [
+    68,
+    65
+   ],
+   "originalTitle": "ThinkFlowLab/openSkydive",
+   "related": []
+  }
+ ],
  "nearMiss": [
   {
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
    "score": 62,
    "source": "Simon Willison"
   },
   {
-   "title": "web-casa/divemakeup",
-   "url": "https://github.com/web-casa/divemakeup",
+   "title": "shellus/phonelink",
+   "url": "https://github.com/shellus/phonelink",
+   "score": 62,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "taehnkim/webxtract",
+   "url": "https://github.com/taehnkim/webxtract",
    "score": 61,
    "source": "GitHub 新專案"
   }
@@ -41,13 +161,13 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 1,
+    "count": 3,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 15,
+    "count": 8,
     "error": null
    },
    {
@@ -65,37 +185,41 @@
    {
     "id": "openai",
     "name": "OpenAI News",
-    "count": 3,
+    "count": 2,
     "error": null
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 4,
+    "count": 1,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 1,
+    "count": 2,
     "error": null
    }
   ],
-  "candidates": 60,
-  "prefilterPass": 22,
-  "scored": 22,
-  "picked": 0,
+  "candidates": 58,
+  "prefilterPass": 52,
+  "scored": 52,
+  "picked": 7,
   "llm": {
-   "calls": 23,
-   "failures": 23,
-   "byRoute": {},
-   "tokens": 0
+   "calls": 141,
+   "failures": 16,
+   "byRoute": {
+    "owob:deepseek-v4.1-flash": 79,
+    "owob:glm-5.3-flash": 39,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 7
+   },
+   "tokens": 167983
   }
  }
 }
