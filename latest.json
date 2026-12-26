@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T03:15:48.349Z",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T03:13:21.240Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,19 +9,54 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
+ "items": [
+  {
+   "title": "agentaudit：開專案前先掃描隱藏風險",
+   "summary": "agentaudit 是用 Rust 寫的唯讀 CLI，能在你用 VS Code、Cursor 或 AI 程式助理開啟 repo 前，檢查自動執行任務、hooks、MCP 伺服器與外洩金鑰。不會執行任何東西，也不連網。",
+   "why": "clone 別人的專案前先掃一遍，避免開資料夾就被偷跑惡意腳本。",
+   "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+   "source": "GitHub Agent 技能",
+   "alsoFrom": [],
+   "stars": 252,
+   "score": 70,
+   "scores": [
+    67,
+    74
+   ],
+   "originalTitle": "abdelrahmanwesamgad/agentaudit",
+   "related": []
+  }
+ ],
  "nearMiss": [
   {
-   "title": "Datasette Edit (Datasette Advent Day 23)",
-   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+   "title": "cihataykas/talktofit-3d-exercises",
+   "url": "https://github.com/cihataykas/talktofit-3d-exercises",
    "score": 62,
-   "source": "Simon Willison"
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "context-dot-dev/slopsans",
+   "url": "https://github.com/context-dot-dev/slopsans",
+   "score": 62,
+   "source": "GitHub 新專案"
   },
   {
    "title": "taehnkim/webxtract",
    "url": "https://github.com/taehnkim/webxtract",
    "score": 61,
    "source": "GitHub 新專案"
+  },
+  {
+   "title": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "score": 59,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "icodehq/icode-dive",
+   "url": "https://github.com/icodehq/icode-dive",
+   "score": 59,
+   "source": "GitHub DSH 生態"
   }
  ],
  "stats": {
@@ -41,19 +76,19 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 6,
+    "count": 7,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 11,
+    "count": 8,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 2,
+    "count": 3,
     "error": null
    },
    {
@@ -77,25 +112,29 @@
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 2,
+    "count": 0,
     "error": null
    }
   ],
-  "candidates": 53,
-  "prefilterPass": 21,
-  "scored": 21,
-  "picked": 0,
+  "candidates": 49,
+  "prefilterPass": 40,
+  "scored": 40,
+  "picked": 1,
   "llm": {
-   "calls": 13,
-   "failures": 13,
-   "byRoute": {},
-   "tokens": 0
+   "calls": 101,
+   "failures": 12,
+   "byRoute": {
+    "owob:deepseek-v4.1-flash": 61,
+    "owob:glm-5.3-flash": 27,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
+   },
+   "tokens": 128497
   }
  }
 }
