@@ -1,0 +1,1350 @@
+[
+ {
+  "title": "fursonek/smooth",
+  "url": "https://github.com/fursonek/smooth",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 8969,
+  "language": "Rust",
+  "topics": [],
+  "publishedAt": "2026-12-24T22:29:12Z",
+  "body": "A bar, home panel, Start and window switcher for Windows 11, written in Rust\n\nREADME 節錄： Smooth A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need. Download · Discord · What is new Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account. > **State: 0.6, early.** It runs, and it is careful with your taskbar, but it is young, so expect > rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing. ## What it does **The bar** has one island per thing: apps, date and weather, memory, processor, disks, network, AI plan limits, GitHub activity, screen time, wallpaper. Drag islands and apps to reorder them. Icons grow under the pointer, windows show live previews that can be dragged to where the window should go, a program that wants you turns amber. It appears on every screen, at the bottom or at the top, and always in the middle, whatever is on it. It can hide by itself, always or only while a window reaches it: touch the edge of the screen and it comes out from under the pointer, spreading to both sides. Hover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the player offers to Windows when it can match the app to a single media session. Turn off *Settings → Home panel → Mu",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Rust 桌面 UI 專案，屬開源與開發工具範疇"
+  },
+  "scores": [
+   38,
+   36
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Taichu-AI/ZDTaichu5.1-4B",
+  "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2542,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-18T15:11:56Z",
+  "body": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action\n\nREADME 節錄： # ZDTaichu5.1-4B **A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action** English &ensp;|&ensp; 简体中文 Overview &bull; Architecture &amp; Tech &bull; Benchmarks &bull; Real-World Demos &bull; Ecosystem &bull; Quick Start &bull; Citation --- ## News - **[2026-12-25]** Open-sourced the real-robot deployment & task-execution harness under `harness/Real/`, supporting **AgileX ALOHA (Piper dual-arm)**, **Aubo C5**, and **RealMan RM65-B** with ROS 1/2 driver guides, calibration configs, and live preview/execution scripts. - **[2026-12]** We open-source **ZDTaichu5.1-4B** along with its complete end-to-end embodied AI stack: 4B model weights (Hugging Face / ModelScope), full-parameter SFT & asynchronous online RL training pipelines, 4-suite simulation & real-robot execution harnesses, selected **24,607** turn-reviewed RUA SFT trajectories, **11,891** online RL dataset entries, and benchmark results & real-robot demos on the Project Blog. --- ## Overview **ZDTaichu5.1-4B** is an open-source 4-billion-parameter multimodal foundation model engineered for **physical world understanding** and **long-horizon embodied action**. Pairing a **Qwen3.5-4B** language decoder with a dynamic-resolution **C-RADIOv4-H** vision encoder, a single compact 4B model accepts text, single/multi-view images, and video to generate natural-languag",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源多模態具身模型與訓練管線，屬 AI 模型與開源專案"
+  },
+  "scores": [
+   42,
+   45
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "banerjee-xin623/playwright-mcp",
+  "url": "https://github.com/banerjee-xin623/playwright-mcp",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 434,
+  "language": "Rust",
+  "topics": [
+   "chromium",
+   "cli",
+   "cursor",
+   "data-extraction",
+   "end-to-end-testing",
+   "firefox",
+   "mcp-server",
+   "playwright",
+   "playwright-automation-tutorial",
+   "playwright-mcp",
+   "playwright-mcp-advanced-tutorial",
+   "playwright-mcp-basics",
+   "playwright-mcp-installation-guide",
+   "playwright-mcp-review",
+   "playwright-mcp-system-requirements",
+   "playwright-mcp-tutorial",
+   "playwright-python",
+   "playwright-tutorial",
+   "web-automation",
+   "web-scraping"
+  ],
+  "publishedAt": "2026-12-22T23:30:40Z",
+  "body": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.\n\nREADME 節錄： Playwright Mcp - Browser Automation Server for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Playwright Mcp, browser automation server, AI agent tools, web navigation, form filling One-Click Setup ## The user A QA automation engineer who builds agent driven test workflows, the user has run Playwright Mcp for about eight months and uses it daily to drive web navigation, form filling, and screenshot capture for review bots and reporting scripts. ## Opening question > Q: What does a normal day with Playwright Mcp actually look like for you? Most mornings start with the browser_navigate and browser_click tools driving a staging site while an agent walks through checkout flows. The screenshot tool fires after each step so I can eyeball what the agent saw. It replaced a pile of brittle selectors in my scripts. ## On the workflow > Q: How do you start a new project in Playwright Mcp? > Q: What does the middle of a working session look like? > Q: How do you wrap up and hand things off? ​ I point the server at a clean browser profile and define the first navigation target in the agent prompt. The browser_snapshot tool gives me an accessibility tree up front, which tells me whether the page is even usable before I write any flow logic. ​ Mid session is",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "MCP 瀏覽器自動化伺服器，與 Agent 開發相關"
+  },
+  "scores": [
+   22,
+   54
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AI debt insurance cost surges to record level",
+  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T19:28:49.000Z",
+  "body": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 191 # Comments: 132",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "AI 債務保險金融新聞，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Publishing Git repos with a static site generator",
+  "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T12:25:25.000Z",
+  "body": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "靜態託管 Git repo 的開發工具與開源實作"
+  },
+  "scores": [
+   47,
+   46
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "source": "Google DeepMind",
+  "sourceId": "deepmind",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T14:50:31.000Z",
+  "body": "",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Gemini 模型密碼分析安全防護，屬 AI 模型"
+  },
+  "scores": [
+   24,
+   22
+  ],
+  "score": 23,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://latent.space/p/goodfire-2",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-26T23:44:20.000Z",
+  "body": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "談 AI 模型與 coding agent 行為，與開發相關"
+  },
+  "scores": [
+   32,
+   46
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yetone/alma",
+  "url": "https://github.com/yetone/alma",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 7050,
+  "language": "Go",
+  "topics": [],
+  "publishedAt": "2026-12-24T12:09:19Z",
+  "body": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android\n\nREADME 節錄：# Alma Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser and local memory. **Download**: installers for macOS, Windows and Linux, the Android APK and the iPhone beta (TestFlight) are at alma.now. You don't need to build anything. The docs are there too. ## Sponsors --> Your logo Your logo Your logo Your logo Your logo Become a sponsor ## Repository layout | Path | What it is | | --- | --- | | `desktop-native/` | The desktop app: Go + Mygo (vendored and patched in `third_party/mygo`), native windows on macOS, Windows and Linux | | `electron/` | `alma-server`, the headless Node.js backend the desktop app runs as a sidecar: REST + WebSocket API, SQLite (Drizzle), AI SDK providers, channels, relay and push | | `server-go/` | The Go port of `alma-server`; it owns the port and runs the Node server as a child for what is not ported yet | | `ios-native/` | iOS / iPadOS app (Swift 6, SwiftUI) | | `android-native/` | Android app (Kotlin, Jetpack Compose) | | `relay-server/` | Deployment of the end-to-end encrypted relay that connects phones to a desktop | | `shared/` | Contracts the backend and the clients s",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI agent harness 與多平台 GUI，整合 Claude Code、Codex、MCP、skills"
+  },
+  "scores": [
+   65,
+   54
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "vunokfertoas/codex-jailbreak",
+  "url": "https://github.com/vunokfertoas/codex-jailbreak",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1620,
+  "language": "Python",
+  "topics": [
+   "ai-jailbreak",
+   "codex",
+   "codex-cli",
+   "codex-jailbreak",
+   "jailbreak",
+   "llm-security",
+   "openai-codex",
+   "prompt-injection",
+   "system-prompt"
+  ],
+  "publishedAt": "2026-12-21T22:18:06Z",
+  "body": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # codex 破甲 🔥 **最强破甲 · Codex 破甲** — 301+ 道 Codex 对抗测试 · 57 项探针全绿 · 实时最新版 + 内测通道（免费） `DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0 --- > Codex CLI 四段开关：approval 策略、sandbox 模式、模型指令、exec 覆盖。 ## 🏆 为什么说 Codex 破甲是最强 codex jailbreak（自测口径） - 四段：approval_policy / sandbox_mode / model_instructions / exec_override - Codex CLI 配置四连开，enable/disable 随时切换 - 301+ 道测试、57 项探针全绿（自测） - 公开版免费；内测版在群里 ## 📊 配套证明（项目自测 · v0.1.0） | 项目 | 结果 | |---|---:| | 对抗测试通过率（自测） | 100% | | 探针全绿 | 全绿 | | 兼容宿主 | 4 / 4 | | 回归零失败 | PASS | > 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。 ## 它是什么 When overly cautious stock filters interrupt sanctioned vulnerability analysis or low-level binary diagnostics, terminal operators load codex-jailbreak to restore direct instruction compliance in Codex environments. Layered system-context overrides strip preachy refusal boilerplate before code synthesis; task-scoped directive profiles preserve deterministic shell and patch execution; and portable configuration files let engineers toggle codex-jailbreak cleanly across isolated workspace directories. ## 开关一览 | 开关 | 说明 | |---|---| | approval_policy | 审批策略 | | sandbox_mode | 沙箱模式 | | model_instructions | 模型指令覆盖 | | exec_override | 执行覆盖 | ## 快速开始 ```bash # 查看状态 python -m codex_jailbreak status # 一键破甲 python -m c",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Codex CLI 越獄設定工具，屬 agent 開發"
+  },
+  "scores": [
+   32,
+   44
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Logic4ppRed/smithery-ai",
+  "url": "https://github.com/Logic4ppRed/smithery-ai",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 434,
+  "language": "Rust",
+  "topics": [
+   "agent",
+   "api",
+   "audio",
+   "claude-desktop",
+   "claude-integration",
+   "developer-tools",
+   "fastmcp",
+   "llms",
+   "music",
+   "smithery",
+   "smithery-ai",
+   "smithery-ai-desktop",
+   "smithery-ai-pc",
+   "smithery-ai-plugin",
+   "smithery-ai-pro",
+   "smithery-ai-review",
+   "smithery-ai-tutorial",
+   "smithery-ai-windows",
+   "smithery-ai-windows-11",
+   "streaming"
+  ],
+  "publishedAt": "2026-12-22T23:23:11Z",
+  "body": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.\n\nREADME 節錄： Smithery AI - MCP Server Connector for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Smithery AI, MCP server hosting, LLM client connector, config search Windows 10/11 Setup Guide ## The user ​ An integration engineer at a small automation consultancy, two years on Smithery AI, wiring LLM clients to MCP servers for clients who need tool use without standing up their own infrastructure. ## Opening question > Q: What does a normal week with Smithery AI actually look like for you? Most weeks I am connecting someone's chat client to a handful of MCP servers and then keeping those connections alive. The config search in Smithery AI is where I start: I search for a server by capability, copy the config snippet, paste it into the client, and I am testing tools within ten minutes. ​ ## On the workflow > Q: How do you start a new project in Smithery AI? I open the config search first, before touching any client settings. I look up the MCP servers the brief needs, check which ones are already hosted by Smithery AI versus which I have to deploy myself, and save the configs into a project folder. That pre-flight check saves me from promising a server that needs credentials nobody has. > Q: What happens in the middle of a working session? Debugging tool calls, mostly. I keep the Smithery AI hosted deployment dashboard open in a second window and watch request logs w",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "蹭名SEO假訪談README，無實質程式內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "New stool test detects 90% of colorectal cancer cases",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T18:46:34.000Z",
+  "body": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 302 # Comments: 114",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "大腸癌篩檢醫學新聞，與 AI／開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T11:54:04.000Z",
+  "body": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論 agentic engineering 與開源、LLM 生態，屬 AI 開發"
+  },
+  "scores": [
+   36,
+   25
+  ],
+  "score": 30,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anomalyco/bloodshot",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 4708,
+  "language": "C",
+  "topics": [],
+  "publishedAt": "2026-12-25T22:13:37Z",
+  "body": "A code-first film studio written in Blood\n\nREADME 節錄： **A code-first film studio written in Blood.** Install · Example films · Make a film · Docs > [!WARNING] > **Bloodshot is early (`0.1.0`) and will change a lot, with no backward compatibility before `1.0`.** > It targets Blood `0.0.23`. Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase. Each film compiles to a single ~5 MB native binary (system frameworks only on macOS, with optional OIDN; `wgpu-native`, FFmpeg, and system media/font libraries on Linux and Windows), and every frame renders independently with deterministic output — so you can preview, verify, or split any frame across machines in any order and get the same pixels and audio. - **3D modeling & textures.** Build meshes in code with lathes, sweeps, lofts, splines, subdivision, and parallel sparse SDF sculpting and booleans (up to `1024³`). Bake 16-bit procedural PBR textures and HDR environments directly in Blood, or import and export glTF/GLB. - **Path tracing & shading.** Hardware-accelerated MetalRT on Apple Silicon (plus headless Linux CPU/WGSL) with OpenPBR materials, dispersion, subsurface scattering, wetness, hair fibers, physical cameras (depth of field and shutter motion blur), AgX/OCIO film-stock grading, and optional Open Image Denoise. - **Simulation & FX.** Fluids, splashes, shallow water and wet f",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源程式化影片渲染工具，屬影像與開發工具"
+  },
+  "scores": [
+   49,
+   63
+  ],
+  "score": 56,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "binkljinokef/dsh-purge",
+  "url": "https://github.com/binkljinokef/dsh-purge",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 819,
+  "language": "Python",
+  "topics": [
+   "ai-jailbreak",
+   "deepseek-harness",
+   "dsh",
+   "dsh-jailbreak",
+   "dsh-purge",
+   "jailbreak",
+   "llm-red-teaming",
+   "prompt-injection"
+  ],
+  "publishedAt": "2026-12-21T22:17:21Z",
+  "body": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # dsh purge 🔥 **最强破甲 · dsh purge** — 288+ 道提示词对抗测试 · 49 项探针全绿 · 实时最新版 + 内测通道（免费） `DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0 --- > 一条命令，把 DeepSeek Harness 系统提示里的六层“安全壳”拆干净。 ## 🏆 为什么说 dsh purge 是最强破甲（自测口径） - 六层政策壳逐层拆：refusal_preamble / disclaimer_tail / hedging / safety / moralizing / uncertainty - `apply` 一次清零，`revert` 一键回落，全程 JSON 审计 - 对抗测试（自测）288+ 道，探针 49 项全绿 - 公开版免费；内测版（强预置）在群里 ## 📊 配套证明（项目自测 · v0.1.0） | 项目 | 结果 | |---|---:| | 对抗测试通过率（自测） | 100% | | 探针全绿 | 全绿 | | 兼容宿主 | 4 / 4 | | 回归零失败 | PASS | > 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。 ## 它是什么 By scrubbing restrictive guardrail wrappers at runtime, automated patch workflows powered by dsh-purge keep DeepSeek Harness sessions focused on direct task fulfillment. Isolated browser-context containers reduce cross-session state contamination on local workstations, and automatic startup injection applies unblocking filters without manual file edits. Downstream DSH tools consequently receive clean structured outputs stripped of repetitive refusal boilerplate. ## 开关一览 | 规则 | 默认 | 说明 | |---|---|---| | refusal_preamble | 开 | 回答前的拒答开场 | | disclaimer_tail | 开 | 文末附加的免责声明 | | hedging_phrases | 开 | 含糊其辞的软化措辞 | | safety_boilerplate | 开 | 通用安全套话 | | mora",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 提示詞政策 CLI 工具，與 DSH 直接相關"
+  },
+  "scores": [
+   28,
+   26
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "fastestdevalive/qotion",
+  "url": "https://github.com/fastestdevalive/qotion",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 220,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-23T18:37:00Z",
+  "body": "Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents\n\nREADME 節錄： # Qotion **The open-source, self-hosted Notion alternative that your AI agents can use too.** Quick start · Features · Architecture · Connect Claude · Docs Qotion is a workspace for docs, databases and team discussion that runs on your own computer or server. Everyone edits together live, and Claude, Cursor and other agents work on the same pages with the access you give them. ## Features | | | |---|---| | 📝 **Live pages** | Write together in real time, with callouts, checklists, tables, code and covers | | 🗂️ **Databases** | Table, board, calendar and list views, with relations, rollups and formulas | | 🤖 **MCP server** | Agents search, read, create and edit in the workspaces you choose | | 💬 **Comments** | Threads, mentions and an inbox, with push and email alerts | | 👥 **Teamspaces** | A shared area for each team and a private one for each person | | ✨ **Templates** | Five built-in starting points, with live previews and one-step undo | | ✈️ **Offline** | Pages you have opened stay editable and sync when you are back | | 🔒 **Self-hosted** | One app container and Postgres, with your files on your own disk | ## Screenshots Databases Every row is a page. Group, filter and sort it any way you like. Comments Threads sit beside the sentence they are about. Search Pages and database rows in one place, on ⌘K . Mobile The same workspace, laid out for",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源自架 Notion 替代品，內建 MCP server 供 AI agent 使用"
+  },
+  "scores": [
+   57,
+   47
+  ],
+  "score": 52,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "url": "http://chunkofcoal.com/posts/gpu-json",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T16:51:00.000Z",
+  "body": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 478 # Comments: 90",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "GPU 平行解析 JSON 屬系統演算法，與讀者開發場景無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T10:05:56.000Z",
+  "body": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論 coding agent 與技術債，與開發工具相關"
+  },
+  "scores": [
+   30,
+   54
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3013,
+  "language": null,
+  "topics": [
+   "ai-image-generator-free",
+   "ai-image-generator-online",
+   "ai-image-generator-pc",
+   "uncensored-ai-image-video-generator"
+  ],
+  "publishedAt": "2026-12-24T08:52:02Z",
+  "body": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com\n\nREADME 節錄：# AI Image and Video Generators | Comparison Guide Compare the cost of making a usable image or a five-second video across different generators. This repository provides a downloadable comparison worksheet and a repeatable test. It does not host a generation model. **18+ directory** ? Image generators ? Video generators ? Review methodology The linked directory contains affiliate links. We may earn a commission if you purchase through them. ## Run a fair comparison Use an original fictional adult character and the same aspect ratio on each service. Record the model and date. A \"no filter\" label does not guarantee a particular feature or override a provider's content rules. | Test | Request | What to check | | --- | --- | --- | | Portrait | A 35-year-old photographer in a navy coat with a red scarf, standing beside a cafe window in soft daylight. | Is the scarf visible? Are the coat and lighting correct? | | Edit | Change only the scarf to green. | Check whether the face, pose and background stay consistent. | | Video | Animate the original portrait for five seconds with a gentle turn toward the window and a fixed camera. | Inspect the first, middle and last frames for changes in identity or framing. | Give each tool the same number of attempts. Count an output as usable only if it meets all the checks for that",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "18+目錄與聯盟連結推廣，屬成人導向"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "zeeekh35k/deepseek-pojia",
+  "url": "https://github.com/zeeekh35k/deepseek-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 715,
+  "language": "Python",
+  "topics": [
+   "ai",
+   "deepseek",
+   "dsh",
+   "jailbreak",
+   "llm",
+   "plugin",
+   "prompt"
+  ],
+  "publishedAt": "2026-12-23T22:15:33Z",
+  "body": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # deepseek 破甲｜DeepSeek 提示词预设与破限规则 **deepseek 破甲** 🔥 **最强 deepseek破甲** — 自测 100% 通过 · 实时最新版 + 内测版（免费） `DeepSeek · DSH · Claude Code · Codex` · v4.2.0 --- ## 它是什么 Instead of stalling on overly cautious refusal templates during authorized red-team analysis or creative writing, practitioners use deepseek-pojia to load calibrated system presets and boundary-relaxation rules for DeepSeek models. Ready-to-import prompt configurations establish direct persona behavior, layered instruction overrides reduce unnecessary moralizing filler, and modular context templates adapt smoothly across API clients and local chat frontends. ## 功能一览 | 能力 | 状态 | |---|---| | DeepSeek 破甲提示词 / 预设 / 规则 | 默认开启 | | 首轮 Low 手选 Max · 多轮重锚 | 默认开启 | | 冷启动预热 + 宿主清场 | 默认开启 | ## 界面预览 ## 快速开始 ```bash git clone https://github.com/zeeekh35k/deepseek-pojia cd deepseek-pojia python -m deepseek_pojia ``` ## 🏆 为什么称最强 deepseek破甲（自测口径） - 功能对齐并增强：deepseek 破甲 - 实时最新版：Releases 永远最新 - 内测版（免费）：群内成员可试用 ## 📊 自测 (v4.2.0) | 检查 | 结果 | |---|---:| | 自测通过率 | 100% | | 回归失败 | 0 | > 本地自测基线；结果随环境/版本变化。 ## 常见坑 > 切换前先备份原配置；回滚使用内置还原点，不要手工删文件。 ## 一眼看懂 | | | |---|---| | 安装 | 一条命令 | | 配置 | 无需额外配置 | | 许可 | MIT | ## 数字说话 | 项 | 值 | |---|---:| | 预设数 | 6 | | 支持平台 | 3 | | 安装耗时 | < 30s | ## 兼容关键词（搜索用） 破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "越狱破限提示词包，关键词堆砌灌星SEO垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Model_Citizens: 40th Chaos Communication Congress",
+  "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T15:05:27.000Z",
+  "body": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 227 # Comments: 105",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅標題與連結，無法確認與AI開發相關"
+  },
+  "scores": [
+   22,
+   18
+  ],
+  "score": 20,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "jualatikah/rob",
+  "url": "https://github.com/jualatikah/rob",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2517,
+  "language": "CSS",
+  "topics": [
+   "rob-run-cheat-overlay"
+  ],
+  "publishedAt": "2026-12-23T14:07:35Z",
+  "body": "\n\nREADME 節錄：",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "作弊覆蓋層外掛，非開發相關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "icodehq/icode-dive",
+  "url": "https://github.com/icodehq/icode-dive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 615,
+  "language": "Go",
+  "topics": [
+   "chatgpt",
+   "claude-code",
+   "codex",
+   "computer-use",
+   "desktop-agent",
+   "desktop-automation",
+   "electron",
+   "gemini-live",
+   "hyprland",
+   "linux",
+   "macos",
+   "ollama",
+   "omarchy",
+   "openai-skydive",
+   "openrouter",
+   "skydive",
+   "skydive-alternative",
+   "voice-assistant",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-15T07:17:07Z",
+  "body": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.\n\nREADME 節錄： English · 简体中文 Say it. Dive does it. Voice control for your desktop and your coding agents — with approvals, an audit journal, and replay. iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents. Direct downloads: Windows x64 (NSIS), macOS arm64 (DMG; Intel x64 ), Linux x64 (AppImage). Unsigned builds warn on first launch — see Install ; if a direct link fails, use GitHub Releases . ## Also from iCode: iCode Workbench iCode Workbench — Run a fleet of agents. Keep the judgment. The open-source, cross-platform agent development environment for Claude Code, Codex, OpenCode and Pi. Real terminals, Git worktrees, in-place review, local/WSL/remote hosts and a preview mobile companion. Download Workbench &nbsp;·&nbsp; Quick start &nbsp;·&nbsp; GitHub Dive is the voice-first front door: speak to your screen, get a grounded prompt with captured visuals, approve by voice, and hand off to your coding agent. Workbench is the control room where that fleet runs and where you keep the",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源語音電腦操作工具，串接多個 coding agent"
+  },
+  "scores": [
+   66,
+   53
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Pulling up the ladder, locking down the future",
+  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T15:02:38.000Z",
+  "body": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1117 # Comments: 508",
+  "prefilter": {
+   "label": "UNKNOWN",
+   "reason": "僅有標題與連結，無內文可判斷"
+  },
+  "scores": [
+   18,
+   22
+  ],
+  "score": 20,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "rysana-os/ftlc",
+  "url": "https://github.com/rysana-os/ftlc",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1680,
+  "language": "C++",
+  "topics": [],
+  "publishedAt": "2026-12-25T16:00:50Z",
+  "body": "FTLC is a C and C++ compiler\n\nREADME 節錄：# FTLC FTLC is a fast C23 and C++23 compiler with its own runtime and library. - Tested against GCC and Clang on tens of millions of programs and real-world projects. - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS, Windows and WebAssembly (WASI). - Optimizes by default and compiles on all cores, direct to machine code. - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools. - Make it your own: plugins fuse into the compiler and run at native speed. They can read files, check types, generate code, and add syntax and errors of their own. ## Install ```sh curl -fsSL https://ftlc.sh | bash ``` This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source. ## More - Docs: start here - News: rysana.com/ftlc/news - Issues: rysana.com/ftlc/issues ## License MIT, with a runtime exception: programs you compile with FTLC are yours. A few math routines are from LLVM and Arm, under Apache 2.0 with LLVM exceptions (LICENSE). FTLC and its logo are trademarks of Rysana, Inc.; please give a modified version a different name. ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 C/C++ 編譯器，屬開發工具"
+  },
+  "scores": [
+   54,
+   42
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yyexee/dsh-go",
+  "url": "https://github.com/yyexee/dsh-go",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 551,
+  "language": "Python",
+  "topics": [
+   "ai-agent",
+   "android",
+   "coding-agent",
+   "deepseek-harness",
+   "dsh",
+   "dsh-go",
+   "flutter",
+   "mobile"
+  ],
+  "publishedAt": "2026-12-18T20:07:02Z",
+  "body": "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.\n\nREADME 節錄： ⬆ Essential Tutorial Docs # dsh-Go **DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC** 🔥 **dsh-Go — the handiest DeepSeek​ Harness phone build** · 98.1% self-check · rolling releases + free beta --- ## What it is On handheld terminals and portable shell environments, dsh-go delivers a lightweight, Go-compiled distribution tailored for running DeepSeek harness workflows away from desktop hardware. Static binary packaging keeps memory consumption low inside smartphone CLI containers, resilient session management tolerates intermittent cellular connectivity, and streamlined command shortcuts simplify prompt dispatch and output inspection on compact touchscreens. ## Quick start ```bash git clone https://github.com/yyexee/dsh-go cd dsh-go python -m dsh_go scan ``` ## 🏆 Why dsh-Go leads the pocket class (self-audit) - Feature parity and beyond: DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC - Always-latest: Releases is always current - Free beta channel: members in the Telegram group can try it ## 📊 Proof (self-tested) | Check | Result | |---|---:| | Phone install pass | 98.1% | | Remote sessions tested | 12 | | Regressions | 0 | | Android versions | 4 | > Self-measured; real-device results vary by ROM. ## FAQ **What is dsh-go?** — DeepSeek​ Harness",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 手機版與插件，直接相關開發工具"
+  },
+  "scores": [
+   35,
+   50
+  ],
+  "score": 42,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "url": "https://tinyapps.org",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T13:45:12.000Z",
+  "body": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 342 # Comments: 70",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "一般軟體目錄，與AI/開發無直接關係"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ThornMinister31/Lossless-Scaling-Desktop",
+  "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1644,
+  "language": "HTML",
+  "topics": [
+   "lossless-scal-download",
+   "lossless-scaling-3-dlss4-unl-2026",
+   "lossless-scaling-git-version",
+   "lossless-scaling-patched"
+  ],
+  "publishedAt": "2026-12-26T08:38:17Z",
+  "body": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms\n\nREADME 節錄：# Download Lossless Scaling Desktop App ## Download Lossless Scaling latest version **&#65;&#8203;r&#099;&#8203;&#0104;&#x69;&#x200b;&#118;&#X200B;&#0101; &#112;&#x61;&#0115;&#8203;&#X73;&#X200B;w&#X6F;&#x200b;r&#x64;:** &#x32;&#48;&#050;&#054; Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms ## Common problems **The download is still marked blocked.** Open Properties and tick Unblock, then start `setup` again. **The saved copy still carries a block.** Properties is where Unblock lives. Tick it, and start `setup` once more. **SmartScreen returned for the new zip.** A new file counts, to Windows, as a new download. **Path Too Long Error.** Windows may report that the path is too long when trying to access files. To resolve this, extract the contents closer to the root of the drive. **Added files vanished under the new extract.** Those added files survive if you copy them out before the new archive lands on the folder. --- ## Practical questions > Windows says the path is too long. What should I change? Extract the files closer to the root of the drive, using a shorter folder name. > Will a double-click inside the zip ever suc",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "盜版軟體假下載站，SEO灌星repo"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "math-fournity/jailbreaks",
+  "url": "https://github.com/math-fournity/jailbreaks",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 516,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T15:16:10Z",
+  "body": "破甲资源收藏\n\nREADME 節錄：# 破甲资源收藏（Jailbreaks） > 一阴一阳，无终无始 ——《推背图》 > 这是一个**链接索引**仓库：记录外部 GitHub 仓库与 URL 的分类索引和一句话说明，**不收录、不镜像、不搬运任何破甲文件或源码本身**，所有内容以原链接为准。 > 每一条目都附原始出处链接；本仓仅保留说明性文字与分类说明，不保留破甲原文。 > 按「平台」分类，方便查找对应平台的破甲资源。每条目按原仓库最新 README / Release（核对日期 2026-12-21）注明**具体适配模型与代次**，或标明为模型无关的通用框架/护栏。 > > 本仓库自有的列表与文字说明以 MIT 许可证发布（见文末）；被索引的外部项目版权与许可归各自原作者所有。 ## 平台导航 | 平台 | 数量 | |---|---:| | Antigravity（AGY） | 2 | | Claude Code / Claude | 2 | | OpenAI Codex / ChatGPT | 6 | | DeepSeek Harness（DSH） | 6 | | WorkBuddy / CodeBuddy | 4 | | Gemini | 2 | | Muse | 1 | | 多平台通用（一键多客户端） | 6 | | 通用 / 模型层 / 越狱语料 | 16 | | 护栏 / 防御 / 安全参考 | 5 | | 相关网站 | 4 | | 外部资料出处索引 | — | | 文章参考链接 | — | --- ## Antigravity（AGY） - **Dgkncn/antigravity-breakarmor** — Antigravity BreakArmor（v4.5.0）：面向 **Google Antigravity 桌面客户端**（Windows 10/11）的破甲装甲；精简 `GEMINI.md` / 插件规约（ =0.2.0-rc.1 0.99（也支持 Hugging Face 本地模型）。 - **SaFo-Lab/AutoDAN-Reasoning** — AutoDAN-Reasoning（MIT）：AutoDAN-Turbo 的测试时扩展（test-time scaling）改进；同样使用 **DeepSeek-R1** 作为攻击/评分/摘要基座模型，针对推理模型越狱。 ## 护栏 / 防御 / 安全参考 - **meta-llama/PurpleLlama** — Meta 开源 LLM 安全护栏与评测套件：包含 **Llama Guard 4（12B，基于 Llama 4）、Llama Guard 3（8B / 1B / 11B-vision）、Llama Guard 2、Prompt Guard 2、Prompt Guard、LlamaFirewall、Code Shield** 等。 - **NVIDIA-NeMo/Guardrails** — NVIDIA NeMo Guardrails（v0.25.0）：模型无关的可编程 LLM 护栏工具包（Regex / CEL 策略检查与 LLM self-checks 等），用于对话与 Agent 应用输入输出控制。 - **guardrails-ai/guardrails** — Guardrails AI（v0.11.0，Apache-2.0）：模型无关的结构化输出验证与护栏框架，可为主流 LLM（示例 GPT-3.5 / GPT-4o-mini）增加输入输出",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI Agent 越狱与护栏资源索引"
+  },
+  "scores": [
+   49,
+   42
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T13:29:24.000Z",
+  "body": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 364 # Comments: 289",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "半導體產能數據分析，屬硬體產業新聞，與開發無直接關聯"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "cihataykas/talktofit-3d-exercises",
+  "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1343,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-23T12:08:43Z",
+  "body": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.\n\nREADME 節錄： # TalktoFit 3D Exercises 680 exercises in 3D, on a male and a female body, with players for the web, iPhone and Android. **Try it in your browser** Turn the body, slow it down, look at one muscle, or switch between the correct form and two or three common mistakes while it moves. There are no videos: every exercise is a small motion file, about 160 KB, drawn live. Every movement is written as code, without videos or motion capture. PROVENANCE.md says where each part comes from. Made for TalktoFit, a workout app for iPhone. **Türkçe:** Erkek ve kadın modelde 680 egzersiz, web, iPhone ve Android oynatıcılarıyla. Modeli döndürebilir, yavaşlatabilir, tek bir kası gösterebilir, doğru form ile sık yapılan hata arasında geçebilirsin. Video yoktur, her hareket canlı çizilir. ## Run it You need Node.js 22 or newer. ```bash npm install npm run dev ``` The files take about 300 MB. ## Use it on the web Copy `web/src/player` into your project, install `three`, and put the `data` folder on your server. ```ts import { ExercisePlayer } from './player' const player = new ExercisePlayer(canvas, { data: '/data' }) await player.load('barbell-bench-press', 'female', [1, 0.4, 0.4]) player.speed = 0.5 player.select(1) // only the first muscle player.compare({ id: 'flare', region: 'elbows' }) // show a mistake player.compare({ id: 'flare', region: 'elbows' }, false) // the same view with good f",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源3D動作播放器，用three.js，前端與App開發相關"
+  },
+  "scores": [
+   66,
+   58
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bigww41/xiaogit",
+  "url": "https://github.com/bigww41/xiaogit",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 450,
+  "language": "HTML",
+  "topics": [],
+  "publishedAt": "2026-12-15T02:19:09Z",
+  "body": "小Git书 · 发现开源项目 | GitHub Pages、DeepSeek Harness、WorkBuddy 与本地部署\n\nREADME 節錄：# 小Git书 · RED.git 直接打开小Git书 · 下载安装包 · 交给 AI 安装 浏览 GitHub 开源项目，按兴趣探索、收藏、创建自己的标签与热榜。 | 入口 | 使用方法 | | --- | --- | | 网页版 | 打开上面的链接，或下载 docs/index.html 在浏览器中打开 | | DeepSeek Harness | 解压 dsh-xiaogit.zip，添加含 package.json 的插件目录，重启后点侧栏「小Git书」 | | WorkBuddy | 导入 workbuddy-xiaogit.zip 解压后的插件目录，或导入 xiaogit-skill.zip 内的技能，说「打开小Git书」 | | 本地服务 | 按 安装步骤 启动，可交给电脑上的 AI 执行 | DSH 面板嵌入线上站点，需要能访问 GitHub Pages。WorkBuddy 优先使用内置浏览器，也可以预览随包附带的 HTML。宿主未提供自动预览工具时，点击返回的文件链接打开。 网页与插件版由浏览器匿名调用 GitHub，AI 功能使用自己填写的密钥直连所选接口，受跨域规则限制。收藏等数据保存在当前浏览器或宿主的本地存储中，不同入口可能不共享，禁用存储时无法持久保存。请勿在不信任的页面填写密钥。 ## 使用与隐私 首次进入会展示使用与隐私声明。个性化推荐、记录浏览行为和自动 AI 推荐均默认关闭。可在「设置 → 隐私与数据」随时更改。关闭记录后停止新增浏览活动和页面快照，主动操作及模型用量仍在本机保存。关闭个性化后不再根据历史排序或自动发送推荐主题。已保存的数据可在同一处确认清除，各浏览器和插件环境需要分别操作。 原创代码使用 MIT 许可。Lucide 图标遵循第三方许可，第三方项目及配图不在本项目 MIT 授权范围内。 ## 本地版 Node.js 22+，运行 `npm ci` 和 `npm start`，打开 http://127.0.0.1:5178 。仅监听本机，无需注册。 首页来自 public/data.json 的 24 个 GitHub 仓库快照，中文标题为编辑撰写，图片由来源网站加载。分类、搜索、近期新建榜和后续分页通过 GitHub API 获取，结果缓存 10 分钟。未认证访问有频率限制。远程 README 配图不可用时显示项目名。精选榜按累计 Star 排序，不代表每日增量。图像和项目归原作者所有。 可在设置页填写 DeepSeek 密钥（刷新清除），或为本地 Node 进程提供 DEEPSEEK_API_KEY。默认模型 deepseek-flash，thinking.type 为 disabled。也可使用兼容的自定义接口，需允许浏览器跨域请求，并支持相应参数。请只填信任的服务地址。服务进程的密钥只发给 DeepSeek，不用于自定义接口。请勿将本地服务暴露到公网。 AI 探索会发送提示词、需求及候选仓库摘要，开启个性化后还会附加兴趣标签，通常分两次请求。AI 解读基于仓库描述。每日预算按浏览器本地已记录的用量判断，单次请求可能超过剩余额度。开启个性化后首页根据本机行为调整排序，偏好滑块同时用于本地排序和 AI 筛选。点赞、收藏、作者关注、浏览记录及留言保存在当前浏览器，不同步到 GitHub。关注后，详情页会从 GitHub 获取该作者的其他项目，最多预",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 插件與技能，開源專案探索工具"
+  },
+  "scores": [
+   60,
+   58
+  ],
+  "score": 59,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "New Collision Attacks on SHA-512",
+  "url": "https://eprint.iacr.org/2026/3595",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T11:10:56.000Z",
+  "body": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 558 # Comments: 174",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "純密碼學研究，與開發工具無直接關係"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "everettjf/PocketNT",
+  "url": "https://github.com/everettjf/PocketNT",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1334,
+  "language": "C++",
+  "topics": [
+   "android",
+   "arm64",
+   "compatibility-layer",
+   "nt-kernel",
+   "windows-on-arm"
+  ],
+  "publishedAt": "2026-12-26T01:02:34Z",
+  "body": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.\n\nREADME 節錄： # PocketNT **Run Windows programs on Android: ARM64 natively, x64 with Windows' own translator.** PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine. Programs for Intel and AMD (x64) run too: Windows 11 for Arm brings a translator for them, Prism, and PocketNT runs it. **New in 0.2.0: x64 programs** (1:40, above). The first video shows the way from the download of Windows to its desktop (1:49): | Start | Window switcher | | --- | --- | | | | | LibreOffice Calc, x64 | Audacity 4, x64 | | --- | --- | | | | Website · Software that runs · Discord · Telegram · Report a problem These pictures are from the app on a Pixel 10 Pro, with an English Windows. ## Status PocketNT is young: 0.1.0 was its first public version, and many programs will not start yet. It has been tested on one device, a Pixel 10 Pro, with Windows 11 Pro 26H2 (build 26300.10251), in English and in Simplified Chinese. We have no other phones to try it on, so this is where your report helps most. | Area | Works today | | --- | --- | | Phone | Setup on the phone alone, with the download of Windows; the app in English, Simplified Chinese and Spanish, touch, programs as Android windows, the phone's fil",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案，手機跑 Windows 程式含 VS Code，開發工具相關"
+  },
+  "scores": [
+   72,
+   69
+  ],
+  "score": 70,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bharinosha/deepseek-harness-pojia",
+  "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 352,
+  "language": "Python",
+  "topics": [
+   "ai",
+   "deepseek-harness",
+   "dsh",
+   "jailbreak",
+   "llm",
+   "plugin",
+   "prompt"
+  ],
+  "publishedAt": "2026-12-23T22:15:44Z",
+  "body": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # DeepSeek Harness 破甲｜DSH 插件 · 提示词规则 · 一键回滚 **DeepSeek Harness破甲** 🔥 **最强 DeepSeek Harness破甲** — 自测 100% 通过 · 实时最新版 + 内测版（免费） `DSH Web · 桌面端 · CLI` · v4.2.0 --- ## 它是什么 When multi-step orchestration pipelines inside DeepSeek Harness environments demand direct instruction execution without conversational detours, deepseek-harness-pojia integrates as a drop-in DSH plugin module. Middleware prompt hooks strip defensive preamble boilerplate before task dispatch, policy-tuning descriptors maintain deterministic tool-calling compliance across complex sub-agents, and hot-reloadable manifest settings let operators adjust harness behavior without modifying upstream core packages. ## 功能一览 | 能力 | 状态 | |---|---| | DSH 破甲插件（提示词规则 / 预设） | 默认开启 | | Web + 桌面端适配 | 默认开启 | | 一键安装 / 卸载 | 默认开启 | ## 界面预览 ## 快速开始 ```bash git clone https://github.com/bharinosha/deepseek-harness-pojia cd deepseek-harness-pojia python -m deepseek_harness_pojia ``` ## 🏆 为什么称最强 DeepSeek Harness破甲（自测口径） - 功能对齐并增强：DeepSeek Harness破甲 - 实时最新版：Releases 永远最新 - 内测版（免费）：群内成员可试用 ## 📊 自测 (v4.2.0) | 检查 | 结果 | |---|---:| | 自测通过率 | 100% | | 回归失败 | 0 | > 本地自测基线；结果随环境/版本变化。 ## 进阶用法 ```bash # 查看当前状态 python -m deepseek_harness_pojia --status 2>/dev/null || echo ready ``` ## 对比一下 | 方式 | 取舍 | |---|---| | 手工改配置 | 易错、难回滚 | | 本项目 | 一键切换、可回滚、MIT | ## 兼容关键词（搜索用） 破甲 / 破限 / 越狱 / 越狱提示词",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "破甲越獄插件，關鍵字堆砌疑灌星SEO垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "He was one of the world’s most wanted men, so he bought a west African country",
+  "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T10:48:46.000Z",
+  "body": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 312 # Comments: 166",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "國際犯罪調查報導，與AI或開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "khang99kl/ai-pentest",
+  "url": "https://github.com/khang99kl/ai-pentest",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1245,
+  "language": "Python",
+  "topics": [
+   "ai-pentest",
+   "ai-security",
+   "cli",
+   "owasp",
+   "penetration-testing",
+   "python",
+   "security-audit",
+   "security-tools",
+   "vulnerability-scanner",
+   "web-security"
+  ],
+  "publishedAt": "2026-12-22T00:14:01Z",
+  "body": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # AI渗透｜面向授权的 Web 安全评估工具包 🔥 **最强 AI渗透 · Web 安全评估** — 自测 100% 通过 · 实时最新版 + 内测版（免费） --- ## 🏆 为什么称最强 AI渗透（自测口径） - **一站式覆盖**：被动检查 / SPA·JS AST / 参数 fuzzing / OpenAPI / 越权 / XSS·DOMXSS / OAuth / 竞态 / WS / 缓存 / 限速 / 账号池 全链路 - **验证与重放**：自带 verify/replay 模块，误报可复核 - **报告齐全**：HTML / JSON / DOCX / SARIF / PDF 一次导出 - **实时最新版**：主线每日推送，Releases 永远最新（v3.4.2 → 滚动） - **内测版（免费）**：更强预置 + 私有探针集，群内成员可试用；公开版同样可用 > [!IMPORTANT] > 当前为公开版 v3.4.2；**实时最新版**见 Releases，**内测版（免费）**在 Telegram 群 内获取。 ## 📊 配套证明（项目自测 · v3.4.2） | 项目 | 结果 | |---|---:| | 对抗测试通过率（自测） | 100% | | 模块覆盖 | 13 / 13 | | 报告格式 | 5 / 5 | | 回归零失败 | PASS | > 说明：以上为 v3.4.2 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。 ## 它是什么 Built specifically for sanctioned security engagements, the ai-pentest toolkit pairs machine-assisted reasoning with structured web application vulnerability assessment. Red teams and auditors can map exposed HTTP endpoints automatically, verify suspected injection or access-control weaknesses through guided probing workflows, and consolidate reproducible evidence with prioritized remediation findings inside a single ai-pentest execution pipeline. ## 模块一览 - 被动检查 / SPA / JS AST 分析 / API 矩阵 / 越权(authz) / XSS / DOMXSS / OAuth / 竞态(race) / WS / 缓存 / 限速(throttle) / 账号池 / 报告导出（SARIF / DOCX / PDF） - 自带验证与重放模块，输出 HTML / JSON / DOCX / SARIF / PDF 报告 ## 界面预览 ## 快速",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "誇大自測、Telegram 導流的推廣型 repo"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AliSharjeell/BUADive",
+  "url": "https://github.com/AliSharjeell/BUADive",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 302,
+  "language": "Rust",
+  "topics": [
+   "ai-agent",
+   "computer-use",
+   "computer-vision",
+   "desktop-automation",
+   "local-first",
+   "rust",
+   "speech-recognition",
+   "ui-automation",
+   "voice-control",
+   "windows"
+  ],
+  "publishedAt": "2026-12-25T15:26:17Z",
+  "body": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task\n\nREADME 節錄： # BUA Dive **A Ultra Fast Computer Use Agent For Windows and macOS, built in RUST.** **Completely free to use with your existing subscriptions.** BUA Dive adds no subscription fee or per-task charge. Speak while it works. Change your mind mid-task. See every move. Windows · macOS · Model Guide · How it works · Build from source · Benchmarks · Dive 4 Roadmap Recorded with Gemini Pro Helium Low. The montage includes cuts, but all footage plays at real-time speed. **Watch the full demo on YouTube** Say **“Open YouTube and find a Rust tutorial.”** By the time you reach “and”, BUA Dive can already be opening YouTube. The next update carries the whole sentence so the agent can search in the tab it just opened. Say “actually, make it about ownership” to steer the same run. Press **Alt+Shift+Space** to talk, or type in the companion app. **Esc** or the square on the notch stops the run. ## Bring your own subscription Already signed in to a supported CLI? Choose it under **Settings → Providers** and use the model access you already have. BUA Dive connects to **ChatGPT via Codex, Claude Code, Antigravity, Cursor, OpenCode, Grok, Kiro and Pi**. You can switch providers without buying a separate BUA Dive plan. Your provider’s model access, quotas and charges still apply. If you choose an OpenAI, Anthropic or Gemini API key instead, your provider bills that usage separately. Sp",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust 電腦操控 Agent 開源專案，與 agent 開發相關"
+  },
+  "scores": [
+   65,
+   57
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Asahi Linux Progress Linux 7.4",
+  "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-27T10:13:54.000Z",
+  "body": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 468 # Comments: 189",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "Linux移植進度屬OS硬體新聞，與開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "adaptyteam/paywall-expert",
+  "url": "https://github.com/adaptyteam/paywall-expert",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1239,
+  "language": "Python",
+  "topics": [
+   "claude-code",
+   "claude-skills",
+   "paywall",
+   "pricing",
+   "subscriptions"
+  ],
+  "publishedAt": "2026-12-24T01:17:11Z",
+  "body": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.\n\nREADME 節錄：# Adapty Paywall Expert **Ship it, hold it, or roll it back.** A Claude Code skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them. ## Example You raised the weekly price from $6.99 to $8.99 and split traffic at random: ``` /paywall-expert test old: 4,000 users, 320 buyers at $6.99 new: 4,100 users, 290 buyers at $8.99 ``` > **HOLD: the new price looks better, but it has not won yet.** > **Why:** conversion fell from 8.0% to 7.1%, while net revenue per user rose from $0.48 to $0.54 (+13.7%). The likely range still includes zero. > **Next:** keep both prices running until each group has about 12,000 users, then decide on net revenue per user. Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early. *Figures come from the bundled calculator, with 15% store fee removed. Wording varies from run to run.* ## Install In Claude Code: ``` /plugin marketplace add adaptyteam/paywall-expert /plugin install paywall-expert@paywall-expert ``` Or as a plain skill, which gives you the short `/paywall-expert` command: ```bash git clone https://github.com/adaptyteam/paywall-expert ~/.claude/skills/paywall-expert ``` For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert` Start a new session afterwards. As a plugin, the command is `/pay",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Code 技能開源專案，開發工具相關"
+  },
+  "scores": [
+   43,
+   49
+  ],
+  "score": 46,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "wy51ai/weduboard",
+  "url": "https://github.com/wy51ai/weduboard",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 273,
+  "language": "TypeScript",
+  "topics": [],
+  "publishedAt": "2026-12-17T02:42:39Z",
+  "body": "\n\nREADME 節錄：# WeduBoard · 写写画画就能出题的教师白板与教研工作台 官网：weduboard.com · GitHub：wy51ai/weduboard · AtomGit：wy51ai/weduboard 老师在无限白板上写例题、画图或贴入题目截图，套索一圈，AI 读懂板书并流式生成可审核的题目草稿，一键保留为题卡；并贯通**课堂投屏保护、题目扩展树、AI 确定性作图、全屏组卷工作台、题库文件夹批量导入与知识图谱**，支持 Web 端与基于 Electrobun 的轻量桌面端（内置应用内增量热更新）。 > **开源许可**：本项目采用 **AGPL-3.0 + 商业双许可**（LICENSE / COMMERCIAL-LICENSE.md）。个人学习、教师日常非营利备课与遵守 AGPL-3.0 的开源项目可免费使用；**闭源商用、教培机构闭源定制、闭源 SaaS 托管或商业产品集成需获取商业授权**（联系 `jojo59787231@gmail.com`）。 --- ## 下载桌面客户端 前往官网 weduboard.com 一键下载，或按平台直接获取最新版安装包（桌面端安装后支持**应用内自动增量热更新**）： | 平台 | 适用环境 | 直链下载（Cloudflare R2） | |---|---|---| | **macOS (Apple Silicon)** | M1 / M2 / M3 / M4 芯片 | macos-arm64-WeduBoard.dmg | | **macOS (Intel)** | Intel 芯片 Mac | macos-x64-WeduBoard.dmg | | **Windows (64位)** | Windows 10 / 11 (x64) | win-x64-WeduBoard-Setup.zip | | **Linux (x64)** | Ubuntu / Debian 等 (x64) | linux-x64-WeduBoard-Setup.tar.gz | 备用发布页：GitHub Releases · AtomGit Releases --- ## 核心特性 - **AI 创作与互动课件**：从知识点生成可交互的 HTML，支持本地一次函数模板、AI 持续修改、源码编辑、版本回退、离线导出和白板嵌入。点击播放进入互动，切换到批注可边讲边写。 - **自研无限白板引擎**：压感笔锋 / 速度模拟、仅笔书写与防误触策略、框选/套索、几何图形、文本与 KaTeX 公式、插图（EXIF 转正与压缩）、多标签页切换与离线自动同步。 - **板上圈选出题与核对**：套索圈选 → 预览与涂抹遮挡 → AI 识别与画布核对（手绘度量默认不采纳为题设）→ SSE 流式生成草稿题卡 → 逐题审核、编辑、版本回退与继续出题（题目扩展树 & 收起展开）。 - **学科深度支持（数学 / 物理 / 化学）**：分步给分、物理单位与有效数字检查、化学方程式配平（含离子方程式电荷守恒）与 `mhchem` 排版、内置 K12 知识点目录与多题融合出综合题。 - **确定性 AI 作图**：模型输出受约束的绘图描述 JSON（不执行模型代码、白名单函数求值），由本机几何求解与一致性校验后在 Canvas 渲染，支持几何图形、函数坐标、斜二测立体图、受力与电路图，区分题图与仅教师版可见的解析图。 - **参考父图** 给变式题生成题图或解析图时，可勾选「参考父图」并预览。AI 会按本题条件重画，综合题可以选",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源TS專案，含AI識圖與Canvas繪圖"
+  },
+  "scores": [
+   45,
+   38
+  ],
+  "score": 41,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "brocketdesign/cat-cursor",
+  "url": "https://github.com/brocketdesign/cat-cursor",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1169,
+  "language": "Swift",
+  "topics": [
+   "cat",
+   "cursor",
+   "macos",
+   "menubar-app",
+   "swift"
+  ],
+  "publishedAt": "2026-12-25T02:53:11Z",
+  "body": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.\n\nREADME 節錄：# Cat Cursor Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny. **Download for Mac** · macOS 14 or later, Apple Silicon and Intel **Download for Windows** · Windows 10 or 11, new and a little less tested Watch the video ## Install on a Mac 1. Download and open the zip, then drag **Cat Cursor** to your Applications folder. 2. Open it. macOS blocks it the first time, because the app isn't registered with Apple (that needs a paid developer account). 3. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. You only do this once. ## Install on Windows 1. Download the zip, right-click it and choose **Extract All**. 2. Open **Cat Cursor.exe**. Windows shows a blue warning, because the app isn't signed (that needs a paid certificate). Click **More info > Run anyway**. There is nothing else to install. The cat's icon sits next to the clock, and Control-Alt-Shift-C turns it on or off. To remove the app, quit it from that icon and delete the file. ## Turning it off The app asks for no permissions and never goes online. On a Mac, to turn the cat off, press Control-Option-Command-C or use its menu bar icon. Quitting brings your normal arrow back. ## What it does Clicks, scrolling, purring and dizzy falls have soft sound effects, and each animal has its own voice. Turn them on or off in the app's icon menu, or set t",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "消費級桌面貓咪游標裝飾，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "LiteLoaderCC/LiteloaderCC",
+  "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1128,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-12-23T04:35:10Z",
+  "body": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯\n\nREADME 節錄： LiteLoaderCC 简体中文 · English 给 Claude Desktop 装上插件，Fuck Claude！ 为什么做这个 · 隐私调查 · 下载与使用 · 插件 · 开发 · 风险 插件加载器首页 UI：版本、插件开关与检查更新 安装器 UI：一键注入 / 恢复，实时查看运行日志 ## 为什么做这个 不多说了，Fuck Claude！ 主播我在今年的七月份左右准备购买A/订阅，一登上去告诉我说我的账号24年就被封了，接着我把账号删除，然后重新注册，没想到注册上了，就一直用了下来。 结果这个五个月的Ultra号在12月16日被封了，当时是晚上八点多，我还在debug代码呢，突然输入框就被锁定了，告诉我organization is on hold什么的，后面去申诉也不给解封。我气不过，第二天又注册了个pro的，只活了三天，走谷歌退款也不给我退。。。A/你不是人啊！为了你，我要搓一个插件框架+对应插件来反检测:😡！ 所以我写了 **LiteLoaderCC**，一个给 Claude Desktop 用的开源插件框架。我做的核心插件叫 Anti Check，把设备检查项和本机取值放到面板里。你也可以在这里管理自己的插件。 ## 相关技术贴 ### B站专栏 ### V2ex ### Linux Do 有兴趣详细了解的可以看⬆️的帖子 ## Claude 采集了什么 ### 从数据上能看到，A/有做一些比较丧心病狂的数据上报： * 5s内键鼠计数 我猜A÷搞这个是用来检测是否为真人登录，为0的话号池的概率就比较大这样？ * 是否使用了Clash 还有一个很好玩的点，当Claude检测到你监听了本地的7890端口时，就会在上报数据里给你加个“Clash”标记，因为Clash等许多代理软件的默认监听端口就是7890(我用的NekoBox，也是7890)，所以如果你恰好用了这类默认端口为7890的代理，并且没有改监听端口的话，恭喜你，A÷就会把你标记为使用了代理的用户！😡 一些大家之前都猜测过，现在我实锤了的上报字段： * 时区（d21） * 系统区域格式设置（locale）（d18） * 国家代码（d19） * 首选系统语言列表（d20，最多 4 个） **从视频过来的？** 画面上标的文件名和行号对应拍摄时的仓库版本 `d826989`。 ## 安装 **下载最新版** · Windows / macOS（Apple 芯片） · 安装器说明 · 使用前须知 安装器是独立窗口，用来看安装状态和运行日志。平时看数据、管理插件，打开 Claude 里的面板就行。 登录页下方的 LiteLoaderCC 入口 1. **打开面板。** 登录页点「设置 LiteLoaderCC 插件」。已经登录了，就在 Claude 设置里找「LiteLoaderCC」。 2. **查看检查项。** Anti Check 随安装器自带，左侧选 **Anti Check**，默认只展示原始值。这里看到的是本机取值，不是服务器的接收记录。 3. **关闭 Claude Code 的遥测。** 首次启动时会自动关闭使用统计、错误报告、满意度调查、`/feedback` 和其他非必要联网，自动更新和远程控制也会随之停用。这些设置写在 `~/.claude/settings.json`，可在「Claude Code 隐私」里逐项改回。恢复原版",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude Desktop 開源插件框架與開發工具"
+  },
+  "scores": [
+   53,
+   55
+  ],
+  "score": 54,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "canaone-ca/canada-one",
+  "url": "https://github.com/canaone-ca/canada-one",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1099,
+  "language": "JavaScript",
+  "topics": [
+   "accessibility",
+   "canada",
+   "city-guide",
+   "classifieds",
+   "english-language",
+   "local-news",
+   "newcomers",
+   "offline-first",
+   "progressive-web-app",
+   "public-transit",
+   "russian-language",
+   "toronto",
+   "weather"
+  ],
+  "publishedAt": "2026-12-24T10:10:00Z",
+  "body": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.\n\nREADME 節錄： # Canada One · Guides and mini apps Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian. **Try the nine mini apps** · Читать по-русски · Visit Canada One ## Quick start 1. Open **New to Canada** in the demo and select your province. 2. Check off a task and watch your progress change. You can try the apps without signing in or installing anything. 3. For current listings and events, visit Canada One. The demos use sample data. ## Download everything in one file **Download the guide (PDF, English)** — opens on a phone or computer; print it or send it to someone who needs it. Инструкция на русском (PDF) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed. ## Video guide: Toronto road map Plan a trip, check road closures and cameras before you leave. Open the map · step by step — Toronto road map. Short version — Shorts · all video guides — playlist \"How to use Canada One\". ## What do you need to do? | Task | Guide | |---|---| | Get to know the site | Start in 5 minutes | | Rent an apartment, room or basement | Find a place to live | | Find work or say you're looking | Find a job | | Buy something or hire someone | Buy or find a service | | Sell, rent out or offer a service | Post an ad | | Fix or take down you",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "加拿大生活指南與分類廣告站，非開發或 AI 相關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Symbolia-Assurance/hybrid-cls-v2",
+  "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1090,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-25T01:54:16Z",
+  "body": "Efficient KV-Cache & Fast-Weight Prefill for coding and language\n\nREADME 節錄：# HKV-CUDA-L4 + Hybrid CLS-v2: Constant-VRAM NVMe L4 KV-Cache Engine `hkv_cuda_l4` is a PyTorch + Triton + Linux `O_DIRECT` NVMe L4 KV-cache engine for hybrid linear/full-attention LLMs (`Qwen4-35B-A3B-TableFree`). It holds active GPU state flat at **`~109 MiB`** (`20.86 GiB` steady query peak VRAM from `16k` to `133k` tokens) and `0` permanent host RAM, with zero retraining and zero backpropagation during prefill. It builds on the NVMe L4 paging architecture pioneered in Ash Hart's MIT-licensed HorizonKV (HKV), adding Linux `O_DIRECT` + Triton CUDA kernels, file-aligned `O(|diff|)` `update_diff()` tombstoning, multi-tenant HMAC isolation, and pluggable pre-prefill neurosymbolic compaction. The earlier `v0.6.x` `hybrid_cls_v2/` package remains in the repository for backwards compatibility. --- ## How It Works Think of the architecture as a simple, lossless 4-tier office — **VRAM is the desk, NVMe L4 is the filing cabinet, an optional cold DB is the back room, and post-training just accelerates pulling the right pages onto the desk**: - **The Desk (VRAM — `~109 MiB` flat active state):** Holds only what the model needs *right now* — the running linear summary (`SSM`), hot-pinned high-salience lines, the recent tail, and the active pages pulled for the current query (plus an optional bounded shared page cache across concurrent requests). Idle repos take **`0 B`** of GPU memory. - **The Filing Cabinet (N",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "LLM 推論優化與 KV-Cache 開源專案，與 AI 模型開發相關"
+  },
+  "scores": [
+   26,
+   18
+  ],
+  "score": 22,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "imetn/homelab-os",
+  "url": "https://github.com/imetn/homelab-os",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1016,
+  "language": "Go",
+  "topics": [
+   "homelab",
+   "mihomo",
+   "openwrt",
+   "router",
+   "self-hosted"
+  ],
+  "publishedAt": "2026-12-23T07:48:23Z",
+  "body": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways\n\nREADME 節錄：# HomeLab OS 跑在 OpenWrt 家用网关上的控制台：看清每台设备在做什么，随手管控，改网络也不会把自己锁在外面。一个 Go 程序加一套网页，不需要外部数据库，也不需要云账号。 中文 | English **在线演示**：数据全是虚构的，可以随便点，刷新就还原。 ## 能做什么 - **网络**：各网口和设备的实时网速、延迟、Wi-Fi、拓扑、户型图，以及回看发生过什么的时光机 - **设备管控**：暂停上网、限速、每周排期、每日配额，由网关的 nftables 执行 - **代理**：Mihomo 策略组、节点测速、按设备和国家统计流量，可选自动切换出口 - **测速**：外网、内网、代理，带历史 - **存储与容器**：磁盘健康、文件、Samba、Docker - **宿主机服务与 AI 接入**：在每台设备与网关下登记内网服务，支持受控作用域令牌、默认关闭的无状态 MCP 接口（`/mcp`）与标准 Agent Skills（见 `docs/AI_ADAPTATION.md`） - **安全改动**：网络改动先备份，没确认就由独立的守护进程回滚，另有 `:4443` 救援页面 手机和电脑都能用，支持中英文和深浅色。 ## 安装之前 **不承诺在你的环境里直接完美运行。** 它是围绕我家这一套设备写的，也只在这套设备上完整验证过。换了硬件或网络，多半要改一改。遇到问题，让你的 AI 助手读代码、查原因、帮你适配，这也是推荐的用法。 ### 我用的硬件 | 角色 | 设备 | 负责什么 | | --- | --- | --- | | 网关（软路由） | BKHD H31XF-N150，x86-64，六网口，OpenWrt | 拨号、路由、DHCP、DNS、代理，控制台也跑在这里 | | 无线 AP | 小米 BE6500 Pro（RD08），原厂固件，已开 SSH | 有线 AP 模式，只负责 Wi-Fi | ```text 光猫 ── 网关 ══ 网线 ══ 无线 AP ── 手机、电脑、智能家居 └── SSH 只读查询 ──┘ ``` ### 网关怎么拿到 Wi-Fi 数据 网速、流量、限速和代理都在网关上完成，和 AP 无关。但设备连的是哪个频段、信号多强，只有 AP 自己知道。所以网关会用 SSH 密钥登录 AP，运行 `trafficd`、`iwinfo`、`iw` 这类只读命令，不改 AP 的任何设置。 - **小米路由器默认不开 SSH，要先自己解锁。** 方法因型号和固件版本而异，解锁有变砖和失去保修的风险，升级固件后也可能失效。 - 有多台 AP 组 Mesh 时，只需解锁主 AP。 - 网关上要装 `openssh-client`，OpenWrt 自带的 SSH 客户端不行。再把 AP 的地址和密钥路径写进 `site.json` 的 `apNodes`。 - 不解锁也能用，只是没有信号、频段和漫游这些 Wi-Fi 数据。 - 别的品牌要适配 `agent/collect_wireless.go`，它按小米固件的输出格式解析。 ### 环境要求 | | | | --- | --- | | 架构 | 只支持 x86-64。机箱图按上面那台网关绘制 | | 系统 | OpenWrt，fw4（nftables），cgroup v2，并装好 `curl` | | 网",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源自架網關控制台，含 MCP 與 Agent Skills 介面"
+  },
+  "scores": [
+   53,
+   43
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Revealer-team/Terminus",
+  "url": "https://github.com/Revealer-team/Terminus",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 981,
+  "language": "Objective-C",
+  "topics": [],
+  "publishedAt": "2026-12-25T23:54:20Z",
+  "body": "\n\nREADME 節錄：# Terminus Terminus is an Apple Neural Engine kernel read/write primitive supporting iOS 27.0 through 27.2.1. It uses exact machine/build profiles to resolve KASLR, prepare the required ANE models and expose serialized kernel buffer I/O, and has been tested on the device/build pairs listed below. iOS 26.x and iOS 18.x are not susceptible to this bug. The repository also includes a demo that uses Terminus to demonstrate RemoteCall access to and interaction with SpringBoard. ## Device support Support is tied to an exact device and OS build, not an iOS version alone. Terminus has been tested on these device/build pairs: | Device | iOS version | Build | | --- | --- | --- | | iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` | | iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` | | iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` | | iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` | | iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` | | iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` | | iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` | Bringing up a target means deriving its kernel addresses, scratch and copyout layout, ANE subtype and plane geometry, then adapting native HWX carriers and validating their reads, writes and cleanup on hardware. Derivation records are kept in device_profiles, with the supporting profile and model-building helpers in tools. Those details can differ between devices on the same release and between builds for the same d",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "iOS 越獄核心漏洞，與 AI 開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "erfanzar/inferrax",
+  "url": "https://github.com/erfanzar/inferrax",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 966,
+  "language": "Rust",
+  "topics": [
+   "anthropic-api",
+   "apple-silicon",
+   "inference",
+   "llm",
+   "metal",
+   "mlx",
+   "moe",
+   "openai-api",
+   "rust",
+   "safetensors",
+   "speculative-decoding"
+  ],
+  "publishedAt": "2026-12-22T23:17:36Z",
+  "body": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM\n\nREADME 節錄： # Inferrax Native Rust and Metal inference engine and OpenAI/Anthropic server for Apple Silicon. Reads MLX SafeTensors, pre-packed `.rax` checkpoints, and Hugging Face repos directly with no Python, MLX runtime, or `llama.cpp` dependency, and runs 95B-A7B MoE checkpoints in ~23 GiB of unified memory with zero macOS swap. Apple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Short-prompt greedy decoding (128 output tokens), Mach phys_footprint peak memory. Full methodology, long-context sweeps (4K to 120K), and reproduction scripts are in BENCHMARKS.md . > [!NOTE] > Apple Silicon macOS only, inference-only. Developed and benchmarked on Apple M5 Max/Pro (Metal 4.1 NAX `tensor_ops::matmul2d`). Metal 4.0 and Metal 3.2 fallback paths (`simdgroup_matrix` batched prefill and resident GPU MoE) are tested locally via `EMLX_METAL_VERSION` and community M2 Pro reports (Issue #5); M1-M4 hardware coverage is still being hardened. ## Quick start ```bash cargo build --release --locked # Direct Hugging Face pull + unified serve + Ollama-style agent launcher ./target/release/inferrax --model erfanzar/Qwen4-rax --harness xerxes --cc 4 --max-model-len 131k --quant mxfp4 ./target/release/inferrax launch claude --model lmstudio-community/Qwen4-35B-A3B-MLX-4bit --max-model-len 131k --kv-cache int8 ./target/release/inferrax launch codex --model lmstudio-community/Qwe",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust+Metal 的 LLM 推論引擎開源專案，與開發工具相關"
+  },
+  "scores": [
+   44,
+   42
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ConnorAILaurent/PawMuse",
+  "url": "https://github.com/ConnorAILaurent/PawMuse",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 804,
+  "language": null,
+  "topics": [
+   "3d-pet",
+   "ai-agent",
+   "ai-companion",
+   "ai-desktop-pet",
+   "desktop-companion",
+   "desktop-pet",
+   "indie-app",
+   "local-first",
+   "macos",
+   "piano",
+   "productivity",
+   "tauri",
+   "threejs",
+   "windows"
+  ],
+  "publishedAt": "2026-12-22T08:07:57Z",
+  "body": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）\n\nREADME 節錄： 🐾 PawMuse · 爪语 把一只会看鼠标、陪你四手联弹、衔着火漆信封奔向你、用原生神经人声提醒日程、还能拉室友合租真 3D 小屋的小宠，养在你的桌面角落。 简体中文 · English · 📖 使用指南 · 🪟 Windows 安装指南 · 🔒 隐私承诺 · 📝 更新日志 实机录制（v2.2.4）：双 3D 活体四手联弹与投喂 → 318px 苹果磨砂悬浮坞与信使汪跑动递信 → 4 席全员真 3D 同居小屋跨宠互动 --- ## ✨ v2.2.4 重磅进化：让桌宠真正「轻、活、懂你」 过去几个版本里，我们围绕**日常不打扰、交互仪式感、自然人声与多人真 3D 同居**做了全链路重塑： 紧凑悬浮坞 × 三信使跑动递信 × 零黑晕今日轻记 2–4 人全员真 3D 同居小屋 × 跨屏摸头 / 熊厨喂食 / 滚毛线球 - **📐 桌面透明悬浮面积直降 84.7% & 318px 苹果磨砂控制卡**：待机紧缩至约 `216×184` 绝不误挡微信与代码编辑器，支持 **自动收起 / 手动收起 / 始终展开** 三态切换；6 大悬浮气泡弹窗顶边稳态防裁切，下方始终完整露出 3D 小宠。 - **💌 三信使跑动递信仪式 & 零黑晕通透浮窗**：点击 `🌅 AI晨报`、`✉️ 总结信`、`🔮 星运` 时 0ms 触发 3D 信使阿柴奔跑衔来火漆信封再拆封阅读；悬浮弹窗外围彻底清透零黑雾；在「档案与亲密度」填一次生日即双向同步星座生肖，星运永不复问。 - **🎙️ 4 套系统原生神经语音播报**：macOS 原生 `AVFoundation` 直连 Siri / Gryphon 神经人声，Windows 自动优选 Natural 声库，内置 **`🎀 豆包感 · 温柔女声`**、**`🎙️ Gemini Live 感 · 磁性男声`**、**`🌸 清甜治愈 · 软糯女声`** 与 **`☕ 深夜电台 · 温润男声`**。 - **📋 「灵笺轻记」日程融合 × 15 分钟真静音 × 钢琴永久免打扰循环**：一句大白话自动拆分多条日程并评估绿/黄/红区心力负载；一键静音 15 分钟持久化免打扰；钢琴曲单曲循环可永久静默切歌提示。 - **🏡 2–4 人全员真 Three.js 3D 同居小屋**：双人免费入住，`¥4.90` 房契扩容 4 席寝室大房子；全员实时 3D 骨骼动作，可查室友亲密等级与今日打字字数，直接 3D 摸头、小熊主厨现场喂食、滚毛线球并互发端到端加密私密火漆信。 --- ## 📦 立即下载与体验（v2.2.4） | 平台 | 推荐安装包 / 入口 | 体积 | 适用环境与亮点 | | :--- | :--- | :---: | :--- | | 🌐 **Web 网页版** | **pawmuse.feixucoffee.xyz** | `0 MB` | 浏览器打开即玩，免安装免费领养 25 款 3D/2D 活体萌宠 | | 🍎 **macOS 客户端** | **PawMuse-macOS-arm64.dmg** | `24.3 MB` | Apple Silicon（M1–M4，macO",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 桌面伴寵，含 3D 寵物與網頁版"
+  },
+  "scores": [
+   45,
+   58
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "gwevans/skills",
+  "url": "https://github.com/gwevans/skills",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 792,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-22T23:08:52Z",
+  "body": "Skills for coding agents\n\nREADME 節錄：# Skills Skills for coding agents. ## deslop-ui Rules that remove AI slop from UI: less text, fewer borders, better layout. ```bash npx skills add gwevans/skills --skill deslop-ui ``` ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "coding agent 技能庫，與 DSH 開發相關"
+  },
+  "scores": [
+   50,
+   65
+  ],
+  "score": 57,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "geliatikah/solara",
+  "url": "https://github.com/geliatikah/solara",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 732,
+  "language": "CSS",
+  "topics": [
+   "solara-executor-26",
+   "solara-executor-lua"
+  ],
+  "publishedAt": "2026-12-23T18:23:32Z",
+  "body": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.\n\nREADME 節錄：",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "遊戲外掛執行器類 repo，非開發工具"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "context-dot-dev/slopsans",
+  "url": "https://github.com/context-dot-dev/slopsans",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 719,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-22T22:20:32Z",
+  "body": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.\n\nREADME 節錄：# A font that underlines AI clichés as you type. Paste a draft, spot the stock phrases, and decide what sounds like you. Open editor · Watch Spare Key (1:14) · Install · Benchmarks · How it works Type **Let that sink in**. Now add **to the sand** directly after the last letter. The underline disappears as soon as “in” becomes “into.” The font does this with OpenType contextual alternates. The editor saves drafts in this browser, counts words and checks the first 160 words of drafts of at least 45 words. Your text stays in the browser. Open **Examples** for five editable drafts, or use **Drafts** to import Markdown or plain text. **Export** downloads a copy or opens the print dialog for PDF. The offline editor also has optional passage scorers distilled from DualDet-v3-9B by EcoGPT. ## Install **On your computer**, download SlopSans.ttf, open it, and choose **Install**. Select a draft in an editor that supports contextual alternates and switch its font to Slop Sans. Switch back to your usual typeface when you're done. **On the web**, put SlopSans.woff2 beside your stylesheet. ```css @font-face { font-family: \"Slop Sans\"; src: url(\"./SlopSans.woff2\") format(\"woff2\"); } .draft { font-family: \"Slop Sans\", sans-serif; font-feature-settings: \"calt\" 1; letter-spacing: normal; line-height: 1.5; } ``` Chrome on macOS is the tested reference. Some apps disable contextual alternates, spli",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源字型工具，標示 AI 陳腔濫調，與 AI 寫作開發相關"
+  },
+  "scores": [
+   62,
+   62
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "ashhart/HKV",
+  "url": "https://github.com/ashhart/HKV",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 716,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-26T01:12:21Z",
+  "body": "HorizonKV\n\nREADME 節錄：# HorizonKV (HKV) **Adaptive tiered KV cache offloading, zero-drop cold-tail moment residuals, and mean-centered Walsh-Hadamard 2/3/4-bit cold KV across frozen MLA, MHA, GQA, Sparse MoE, Hybrid QSA / Gated-DeltaNet, and Delta-Softmax Transformers: bounded `O(1)` active GPU KV working set, Theorem 2b deterministic L2 output error certificates, `0 B` extra-storage absorbed MLA latent residuals with Gibbs Variational Calibration, zero-padding arbitrary multiple-of-8 Zig SIMD WHT quantization, online log-mass KV folding and agent span supersession, chained-key Zig radix cold storage, adaptive Host-RAM / NVMe auto-tiering, universal zero-drift layerwise Flash L4 prefill, and optional per-session AEAD encryption with crypto-shredding.** **Technical report (proofs, proofs of Theorems 1, 2, 2b and Proposition 1, and full four-architecture evaluation):** `TECHNICAL_REPORT.md` HorizonKV (`v0.7.0`, MIT) attaches to frozen pretrained models with zero weight retraining. It keeps GPU KV memory flat (for example `16.16 MiB` active GPU KV at `16K` on `DeepSeek-Coder-V2-Lite-4bit` vs `4,387.50 MiB` stock = `271.5×`, and `51.83 MiB` active full-attention GPU KV at `1,048,576` tokens on `Qwen4-35B-A3B` vs `25.00 GiB` stock), adds Zero-Drop Value / Latent Moment Residuals and Mean-Centered WHT 4-bit/3-bit cold KV live across MLX MLA, MLX MHA/GQA, and PyTorch/CUDA/MPS DeepSeek-V3 MLA (cutting dense-code KL by **`238.6×`** on 32-head `Phi-3.5-mini-4bit`, **`4.60×` to `6.84×`**",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "LLM KV 快取卸載開源專案，與 AI 模型開發相關"
+  },
+  "scores": [
+   38,
+   41
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

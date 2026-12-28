@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T02:42:28.890Z",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T03:02:01.959Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,19 +11,19 @@
  },
  "items": [
   {
-   "title": "用 Blood 從零寫的無頭瀏覽器",
-   "summary": "blood-browser 是用 Blood 從零寫的 26 MB 無頭瀏覽器，不含 Chromium；爬 933 頁只用 29 MB 記憶體。",
-   "why": "能直接跑 Playwright 腳本做爬蟲、截圖，不用另外裝 Chrome。",
-   "url": "https://github.com/context-dot-dev/blood-browser",
+   "title": "手機原生跑 Windows 程式",
+   "summary": "PocketNT 讓 Windows ARM64 程式在 Android 原生執行，不用虛擬機；0.2.0 起也能跑 x64。",
+   "why": "想了解手機不靠虛擬機就跑桌面程式的做法，可以看它的 C++ 原始碼。",
+   "url": "https://github.com/everettjf/PocketNT",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 2168,
-   "score": 75,
+   "stars": 1334,
+   "score": 70,
    "scores": [
-    79,
-    72
+    72,
+    69
    ],
-   "originalTitle": "context-dot-dev/blood-browser",
+   "originalTitle": "everettjf/PocketNT",
    "related": []
   }
  ],
@@ -35,10 +35,16 @@
    "source": "GitHub 新專案"
   },
   {
-   "title": "taehnkim/webxtract",
-   "url": "https://github.com/taehnkim/webxtract",
-   "score": 61,
+   "title": "context-dot-dev/slopsans",
+   "url": "https://github.com/context-dot-dev/slopsans",
+   "score": 62,
    "source": "GitHub 新專案"
+  },
+  {
+   "title": "AliSharjeell/BUADive",
+   "url": "https://github.com/AliSharjeell/BUADive",
+   "score": 61,
+   "source": "GitHub DSH 生態"
   },
   {
    "title": "yetone/alma",
@@ -70,19 +76,19 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 5,
+    "count": 3,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 8,
+    "count": 10,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 1,
+    "count": 3,
     "error": null
    },
    {
@@ -100,13 +106,13 @@
    {
     "id": "deepmind",
     "name": "Google DeepMind",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "ghchangelog",
     "name": "GitHub Changelog",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
@@ -116,19 +122,19 @@
     "error": null
    }
   ],
-  "candidates": 47,
-  "prefilterPass": 36,
-  "scored": 36,
+  "candidates": 52,
+  "prefilterPass": 33,
+  "scored": 33,
   "picked": 1,
   "llm": {
-   "calls": 65,
-   "failures": 19,
+   "calls": 63,
+   "failures": 18,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 32,
-    "owob:glm-5.3-flash": 13,
+    "owob:deepseek-v4.1-flash": 33,
+    "owob:glm-5.3-flash": 11,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
    },
-   "tokens": 55010
+   "tokens": 55812
   }
  }
 }
