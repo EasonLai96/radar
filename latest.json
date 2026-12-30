@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T04:47:49.277Z",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:37:31.484Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,117 +9,18 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [
-  {
-   "title": "DSH-Grind：白板家教插件",
-   "summary": "DSH-Grind 是 DeepSeek Harness 的學習插件，在白板上邊寫邊畫邊講，沒懂的地方圈起來就能問，講完還能換你講給它聽。",
-   "why": "段考前可拿來整理往年卷子，或用 372 個實驗動手搞懂觀念。",
-   "url": "https://github.com/SenmuuuuW/dsh-Grind",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 331,
-   "score": 74,
-   "scores": [
-    73,
-    76
-   ],
-   "originalTitle": "SenmuuuuW/dsh-Grind",
-   "related": []
-  },
-  {
-   "title": "純程式碼生成會動的動漫角色",
-   "summary": "用 TypeScript 在 Clay Engine 生成動漫角色，不需模型檔，不到一分鐘烤好，共 253,000 個三角形。",
-   "why": "改一個數字就能重新剪裁外套，適合學「用程式生成 3D 角色」的概念。",
-   "url": "https://github.com/andrewtdiz/anime-pilot",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 933,
-   "score": 72,
-   "scores": [
-    74,
-    71
-   ],
-   "originalTitle": "andrewtdiz/anime-pilot",
-   "related": []
-  },
-  {
-   "title": "Tinydroid 免虛擬機跑APK",
-   "summary": "Tinydroid 不用虛擬機就跑 Android 11 App，Markor 只吃 6 MB，模擬器要 2,962 MB。",
-   "why": "在低配電腦上快速試跑 APK，不必裝吃記憶體的模擬器；目前仍是實驗版。",
-   "url": "https://github.com/zhinea/tinydroid",
-   "source": "GitHub 新專案",
-   "alsoFrom": [],
-   "stars": 843,
-   "score": 69,
-   "scores": [
-    68,
-    70
-   ],
-   "originalTitle": "zhinea/tinydroid",
-   "related": []
-  },
-  {
-   "title": "not-just-x 幫你去除文字的 AI 味",
-   "summary": "not-just-x 是一套 anti-slop 與 humanizer 技能，支援英文、印尼文與中文（beta），能標出機器味句子並給 0 到 100 的分數，同時保留事實與語氣。",
-   "why": "寫 Discord 機器人說明或遊戲介紹時，可用它把生硬的 AI 文案改得像真人寫的。",
-   "url": "https://github.com/farrashaykar/not-just-x",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 639,
-   "score": 68,
-   "scores": [
-    68,
-    68
-   ],
-   "originalTitle": "farrashaykar/not-just-x",
-   "related": []
-  },
-  {
-   "title": "Modulator 替程式代理把關",
-   "summary": "Modulator 是開源工具，只在事件發生時介入 coding agent，例如 edit 沒對上或輸出過大；正常回合不多花 token。",
-   "why": "想讓 AI 寫程式的流程更穩，可參考它的規則與完成檢查設計。",
-   "url": "https://github.com/PathGuided/modulator",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 450,
-   "score": 67,
-   "scores": [
-    73,
-    62
-   ],
-   "originalTitle": "PathGuided/modulator",
-   "related": []
-  }
- ],
+ "items": [],
  "nearMiss": [
-  {
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "score": 63,
-   "source": "Hacker News"
-  },
-  {
-   "title": "cihataykas/talktofit-3d-exercises",
-   "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-   "score": 62,
-   "source": "GitHub 新專案"
-  },
   {
    "title": "AliSharjeell/BUADive",
    "url": "https://github.com/AliSharjeell/BUADive",
    "score": 61,
-   "source": "GitHub DSH 生態"
+   "source": "GitHub 新專案"
   },
   {
    "title": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "score": 59,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "devzeroo/PacketTriage",
-   "url": "https://github.com/devzeroo/PacketTriage",
-   "score": 58,
    "source": "GitHub 新專案"
   }
  ],
@@ -140,7 +41,7 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 1,
+    "count": 0,
     "error": null
    },
    {
@@ -152,7 +53,7 @@
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 0,
+    "count": 3,
     "error": null
    },
    {
@@ -182,23 +83,22 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 1,
+    "count": 2,
     "error": null
    }
   ],
-  "candidates": 49,
-  "prefilterPass": 36,
-  "scored": 36,
-  "picked": 5,
+  "candidates": 48,
+  "prefilterPass": 21,
+  "scored": 21,
+  "picked": 0,
   "llm": {
-   "calls": 86,
-   "failures": 18,
+   "calls": 32,
+   "failures": 21,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 44,
-    "owob:glm-5.3-flash": 18,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 6
+    "owob:deepseek-v4.1-flash": 6,
+    "owob:glm-5.3-flash": 5
    },
-   "tokens": 89451
+   "tokens": 10629
   }
  }
 }

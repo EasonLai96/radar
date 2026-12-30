@@ -1,95 +1,4 @@
 {
- "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-gpt-live-1-2": {
-  "v": {
-   "label": "PASS",
-   "reason": "OpenAI、Google 等發布即時互動 AI 模型，與 AI 模型動態相關"
-  },
-  "at": "2026-12-20T02:04:23.179Z"
- },
- "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/19/maciej-ceglowski": {
-  "v": {
-   "label": "PASS",
-   "reason": "討論 AI 編碼助手帶來的實際差異，與 coding agent 與 AI 開發相關"
-  },
-  "at": "2026-12-20T02:04:24.352Z"
- },
- "prefilter:d2932bff:deepseek:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
-  "v": {
-   "label": "PASS",
-   "reason": "Claude API 費率與替代方案，與模型價格相關"
-  },
-  "at": "2026-12-20T02:04:25.606Z"
- },
- "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50968901": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "LinkedIn 付費訂閱爭議，屬商業八卦與開發無關"
-  },
-  "at": "2026-12-20T02:04:27.652Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/jonathanmuller/NoModem": {
-  "v": {
-   "label": "PASS",
-   "reason": "ESP32軟體定義LTE開源專案，與開發工具相關"
-  },
-  "at": "2026-12-20T02:04:29.568Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/KrisWuli006/k-graph-saas": {
-  "v": {
-   "label": "PASS",
-   "reason": "知識圖譜SaaS含DSH外掛與RAG，開發相關"
-  },
-  "at": "2026-12-20T02:04:31.793Z"
- },
- "prefilter:d2932bff:deepseek:https://quin.fyi/posts/what-code-looks-like.html": {
-  "v": {
-   "label": "PASS",
-   "reason": "盲人寫程式的開發體驗與輔助工具"
-  },
-  "at": "2026-12-20T02:04:32.523Z"
- },
- "prefilter:d2932bff:deepseek:https://twitter.com/mark_k/status/2134189805395120497": {
-  "v": {
-   "label": "PASS",
-   "reason": "涉及 Anthropic 與 AI 模型政策，屬 AI 產業與開發者相關討論"
-  },
-  "at": "2026-12-20T02:04:34.181Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/the-shop/mitnc": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源授權專案，涉及AI開發與模型限制"
-  },
-  "at": "2026-12-20T02:04:45.958Z"
- },
- "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=50968353": {
-  "v": {
-   "label": "PASS",
-   "reason": "討論 Claude Opus 5.5 拒絕生物相關程式碼與模型可用性"
-  },
-  "at": "2026-12-20T02:04:48.898Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": {
-  "v": {
-   "label": "BLOCK",
-   "reason": "標題與主題含 uncensored、nudity 等成人內容"
-  },
-  "at": "2026-12-20T02:05:00.453Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet": {
-  "v": {
-   "label": "PASS",
-   "reason": "AI coding agent 外掛與桌面寵物工具，含模型額度監控"
-  },
-  "at": "2026-12-20T02:05:00.649Z"
- },
- "prefilter:d2932bff:deepseek:https://github.com/wy51ai/weduboard": {
-  "v": {
-   "label": "PASS",
-   "reason": "開源TS專案，含AI識圖與Canvas繪圖"
-  },
-  "at": "2026-12-20T02:05:12.636Z"
- },
  "prefilter:d2932bff:deepseek:https://github.com/bizbox-asia/box-adb": {
   "v": {
    "label": "PASS",
@@ -2938,5 +2847,67 @@
    "why": "在低配電腦上快速試跑 APK，不必裝吃記憶體的模擬器；目前仍是實驗版。"
   },
   "at": "2026-12-29T04:47:49.277Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/dailygram": {
+  "v": {
+   "label": "PASS",
+   "reason": "語音AI代理與對話式開發訪談"
+  },
+  "at": "2026-12-30T03:36:56.034Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/30/jarvis": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI語音控制3D建模列印，屬AI工具應用"
+  },
+  "at": "2026-12-30T03:36:57.676Z"
+ },
+ "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=51109767": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "純書籍推薦討論，與AI或開發工具無關"
+  },
+  "at": "2026-12-30T03:36:59.509Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-declaude": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude開發者生態與AI模型話題"
+  },
+  "at": "2026-12-30T03:37:01.570Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+  "v": {
+   "label": "PASS",
+   "reason": "Datasette 開發工具與 coding agent 實作分享"
+  },
+  "at": "2026-12-30T03:37:13.416Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/andrew-babo/gflow4ai": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 MCP 代理工具，串接 AI 生圖生影"
+  },
+  "at": "2026-12-30T03:37:15.512Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-declaude": {
+  "v": 34,
+  "at": "2026-12-30T03:37:18.831Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+  "v": 28,
+  "at": "2026-12-30T03:37:20.181Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/dailygram": {
+  "v": 42,
+  "at": "2026-12-30T03:37:21.459Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/andrew-babo/gflow4ai": {
+  "v": 61,
+  "at": "2026-12-30T03:37:30.306Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/30/jarvis": {
+  "v": 38,
+  "at": "2026-12-30T03:37:31.484Z"
  }
 }
