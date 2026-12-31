@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T03:37:31.484Z",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T03:47:19.239Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -9,18 +9,85 @@
   "write": "2d964375",
   "group": "2dabeeef"
  },
- "items": [],
+ "items": [
+  {
+   "title": "WebGPU 即時繪製不存在的男人",
+   "summary": "nobody 用 TypeScript 和 WebGPU 在瀏覽器即時畫出虛構男人，可拉臉、潑水、下雪，年齡能從 8 拖到 90 歲。",
+   "why": "可參考它不靠圖檔、只用程式碼做出臉、物理與音效的做法。",
+   "url": "https://github.com/EddizEge/nobody",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 1155,
+   "score": 74,
+   "scores": [
+    78,
+    70
+   ],
+   "originalTitle": "EddizEge/nobody",
+   "related": []
+  },
+  {
+   "title": "Wet Pixels 像素畫打光技能",
+   "summary": "Wet Pixels 是 AI agent 技能加 Python 工具包，可做像素美術；在 Godot 能控制即時 3D 打光與天氣。",
+   "why": "想做 Godot 像素遊戲，可在 Claude Code 用 /pixel 試試動態光影。",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 2342,
+   "score": 71,
+   "scores": [
+    74,
+    69
+   ],
+   "originalTitle": "DeadInternetStudios/wet-pixels",
+   "related": []
+  },
+  {
+   "title": "用 ESP32-C6 接收衛星訊號",
+   "summary": "這個 repo 用 $6 的 ESP32-C6 加貼片天線，在支援的國家解碼 Starlink Direct to Cell 的公開廣播。",
+   "why": "不用硬體，裝 Python 3.11 就能先跑 demo 的 3D 天空頁面來研究。",
+   "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+   "source": "GitHub 新專案",
+   "alsoFrom": [],
+   "stars": 759,
+   "score": 70,
+   "scores": [
+    73,
+    67
+   ],
+   "originalTitle": "Keven-Crick/esp32-space-observatory",
+   "related": []
+  }
+ ],
  "nearMiss": [
   {
-   "title": "AliSharjeell/BUADive",
-   "url": "https://github.com/AliSharjeell/BUADive",
+   "title": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "score": 65,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "score": 64,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "WindySha/WinDroid",
+   "url": "https://github.com/WindySha/WinDroid",
+   "score": 63,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
    "score": 61,
    "source": "GitHub 新專案"
   },
   {
-   "title": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "score": 59,
+   "title": "AliSharjeell/BUADive",
+   "url": "https://github.com/AliSharjeell/BUADive",
+   "score": 61,
    "source": "GitHub 新專案"
   }
  ],
@@ -47,7 +114,7 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 13,
+    "count": 12,
     "error": null
    },
    {
@@ -83,22 +150,23 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 2,
+    "count": 3,
     "error": null
    }
   ],
-  "candidates": 48,
-  "prefilterPass": 21,
-  "scored": 21,
-  "picked": 0,
+  "candidates": 50,
+  "prefilterPass": 33,
+  "scored": 33,
+  "picked": 3,
   "llm": {
-   "calls": 32,
-   "failures": 21,
+   "calls": 94,
+   "failures": 18,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 6,
-    "owob:glm-5.3-flash": 5
+    "owob:deepseek-v4.1-flash": 53,
+    "owob:glm-5.3-flash": 19,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4
    },
-   "tokens": 10629
+   "tokens": 97099
   }
  }
 }
