@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T03:47:19.239Z",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T03:53:54.562Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,51 +11,52 @@
  },
  "items": [
   {
-   "title": "WebGPU 即時繪製不存在的男人",
-   "summary": "nobody 用 TypeScript 和 WebGPU 在瀏覽器即時畫出虛構男人，可拉臉、潑水、下雪，年齡能從 8 拖到 90 歲。",
-   "why": "可參考它不靠圖檔、只用程式碼做出臉、物理與音效的做法。",
-   "url": "https://github.com/EddizEge/nobody",
+   "title": "瀏覽器內的免費設計工具 Bleed",
+   "summary": "Bleed 是免費免註冊的瀏覽器設計工具，排版、修圖、shader 和程式碼共用一個畫布，人與 AI agent 也能一起編輯。",
+   "why": "可接 MCP 讓 AI 改你的遊戲介面，也能寫 WGSL shader 做特效。",
+   "url": "https://github.com/anomalyco/bleed",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 1155,
+   "stars": 1141,
    "score": 74,
    "scores": [
-    78,
-    70
+    66,
+    83
    ],
-   "originalTitle": "EddizEge/nobody",
+   "originalTitle": "anomalyco/bleed",
    "related": []
   },
   {
-   "title": "Wet Pixels 像素畫打光技能",
-   "summary": "Wet Pixels 是 AI agent 技能加 Python 工具包，可做像素美術；在 Godot 能控制即時 3D 打光與天氣。",
-   "why": "想做 Godot 像素遊戲，可在 Claude Code 用 /pixel 試試動態光影。",
-   "url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "source": "GitHub 新專案",
+   "title": "Tressform 用AI做動漫髮型",
+   "summary": "Tressform 是 Blender 的 Agent Skill，依參考圖建出動漫風頭髮並交付可編輯 .blend，V0.4 強化多角度複查。",
+   "why": "想用 AI 輔助 Blender 建模，可看它怎麼把建模流程寫成 Skill。",
+   "url": "https://github.com/Lynays/tressform",
+   "source": "GitHub DSH 生態",
    "alsoFrom": [],
-   "stars": 2342,
-   "score": 71,
+   "stars": 238,
+   "score": 67,
    "scores": [
-    74,
-    69
+    64,
+    71
    ],
-   "originalTitle": "DeadInternetStudios/wet-pixels",
+   "originalTitle": "Lynays/tressform",
    "related": []
   },
   {
-   "title": "用 ESP32-C6 接收衛星訊號",
-   "summary": "這個 repo 用 $6 的 ESP32-C6 加貼片天線，在支援的國家解碼 Starlink Direct to Cell 的公開廣播。",
-   "why": "不用硬體，裝 Python 3.11 就能先跑 demo 的 3D 天空頁面來研究。",
-   "url": "https://github.com/Keven-Crick/esp32-space-observatory",
-   "source": "GitHub 新專案",
+   "title": "Linux 核心編成 WASM 版",
+   "summary": "unkernel 是把真正的 Linux 核心編譯成 WebAssembly 的新專案，系統呼叫由核心直接處理，比模擬整台電腦的 v86 更小更快。",
+   "why": "可當伺服器端程式的沙盒，也能在瀏覽器跑完整 Linux。",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+   "comments": null,
+   "source": "Simon Willison",
    "alsoFrom": [],
-   "stars": 759,
-   "score": 70,
+   "stars": null,
+   "score": 66,
    "scores": [
-    73,
-    67
+    66,
+    66
    ],
-   "originalTitle": "Keven-Crick/esp32-space-observatory",
+   "originalTitle": "unkernel",
    "related": []
   }
  ],
@@ -67,27 +68,27 @@
    "source": "GitHub 新專案"
   },
   {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+   "score": 64,
+   "source": "Simon Willison"
+  },
+  {
    "title": "colombo-77/Trapman",
    "url": "https://github.com/colombo-77/Trapman",
    "score": 64,
    "source": "GitHub 新專案"
   },
   {
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "score": 64,
+   "source": "Hacker News"
+  },
+  {
    "title": "WindySha/WinDroid",
    "url": "https://github.com/WindySha/WinDroid",
    "score": 63,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "score": 61,
-   "source": "GitHub 新專案"
-  },
-  {
-   "title": "AliSharjeell/BUADive",
-   "url": "https://github.com/AliSharjeell/BUADive",
-   "score": 61,
    "source": "GitHub 新專案"
   }
  ],
@@ -114,7 +115,7 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 12,
+    "count": 10,
     "error": null
    },
    {
@@ -150,23 +151,23 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 3,
+    "count": 4,
     "error": null
    }
   ],
-  "candidates": 50,
-  "prefilterPass": 33,
-  "scored": 33,
+  "candidates": 47,
+  "prefilterPass": 37,
+  "scored": 37,
   "picked": 3,
   "llm": {
-   "calls": 94,
+   "calls": 92,
    "failures": 18,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 53,
-    "owob:glm-5.3-flash": 19,
+    "owob:deepseek-v4.1-flash": 48,
+    "owob:glm-5.3-flash": 22,
     "avianjay:mrtoasterrr/claude-sonnet-5-5": 4
    },
-   "tokens": 97099
+   "tokens": 101672
   }
  }
 }

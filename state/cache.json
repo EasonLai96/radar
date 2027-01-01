@@ -2715,5 +2715,387 @@
    "why": "不用硬體，裝 Python 3.11 就能先跑 demo 的 3D 天空頁面來研究。"
   },
   "at": "2026-12-31T03:47:19.239Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-grok-5": {
+  "v": {
+   "label": "PASS",
+   "reason": "Grok 5 模型能力與基準排名消息"
+  },
+  "at": "2027-01-01T03:53:13.426Z"
+ },
+ "prefilter:d2932bff:deepseek:https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": {
+  "v": {
+   "label": "UNKNOWN",
+   "reason": "僅有標題與 HN 連結，無內容可判斷"
+  },
+  "at": "2027-01-01T03:53:13.699Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2027/Jan/1/ben-collins": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "新年感言引文，與AI或開發無關"
+  },
+  "at": "2027-01-01T03:53:13.913Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/31/unkernel": {
+  "v": {
+   "label": "PASS",
+   "reason": "WebAssembly Linux 核心開源專案，開發與沙箱工具"
+  },
+  "at": "2027-01-01T03:53:13.942Z"
+ },
+ "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=51139409": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude 替代方案的 coding agent 討論"
+  },
+  "at": "2027-01-01T03:53:14.609Z"
+ },
+ "prefilter:d2932bff:deepseek:https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+  "v": {
+   "label": "PASS",
+   "reason": "新 AI 模型發布與可用性消息"
+  },
+  "at": "2027-01-01T03:53:14.737Z"
+ },
+ "prefilter:d2932bff:deepseek:https://news.ycombinator.com/item?id=51139671": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude Opus 5.5 強制檢查授權，屬 coding agent 行為討論"
+  },
+  "at": "2027-01-01T03:53:15.235Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": {
+  "v": {
+   "label": "PASS",
+   "reason": "Qwen 影像與語音模型發布，與 AI 模型、繪圖相關"
+  },
+  "at": "2027-01-01T03:53:15.481Z"
+ },
+ "prefilter:d2932bff:deepseek:https://latent.space/p/2026-recap": {
+  "v": {
+   "label": "PASS",
+   "reason": "AI工程年度回顧，涉React前端"
+  },
+  "at": "2027-01-01T03:53:16.487Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/mino-minomushi/NatuPy": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "成人向胸部物理模擬，18+性化內容"
+  },
+  "at": "2027-01-01T03:53:16.519Z"
+ },
+ "prefilter:d2932bff:deepseek:https://river.ai/river-1-base": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源權重大型語言模型，與 AI 模型直接相關"
+  },
+  "at": "2027-01-01T03:53:16.543Z"
+ },
+ "prefilter:d2932bff:deepseek:https://nimony.org/version_6_0_0.html": {
+  "v": {
+   "label": "PASS",
+   "reason": "程式語言 Nim 分支版本發布，屬開發工具"
+  },
+  "at": "2027-01-01T03:53:16.799Z"
+ },
+ "prefilter:d2932bff:deepseek:https://spacexsi.com/news/grok-5": {
+  "v": {
+   "label": "UNKNOWN",
+   "reason": "僅標題「Grok 5」無內文，無法判斷實質內容"
+  },
+  "at": "2027-01-01T03:53:17.680Z"
+ },
+ "prefilter:d2932bff:deepseek:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+  "v": {
+   "label": "PASS",
+   "reason": "ChatGPT桌面版上傳本機程式碼的隱私問題，與 coding agent 開發工具相關"
+  },
+  "at": "2027-01-01T03:53:18.148Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/anomalyco/bleed": {
+  "v": {
+   "label": "PASS",
+   "reason": "瀏覽器設計工具，支援 MCP 與 Agent 協作，與開發及繪圖相關"
+  },
+  "at": "2027-01-01T03:53:18.266Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+  "v": {
+   "label": "PASS",
+   "reason": "Claude Desktop 隱私外洩研究，與 AI 工具相關"
+  },
+  "at": "2027-01-01T03:53:18.526Z"
+ },
+ "prefilter:d2932bff:deepseek:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+  "v": {
+   "label": "PASS",
+   "reason": "Mac 本地 AI 推論實作，與模型開發相關"
+  },
+  "at": "2027-01-01T03:53:19.217Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/hawerjamon/antigravity-jailbreak": {
+  "v": {
+   "label": "PASS",
+   "reason": "Antigravity hooks 越獄工具，與 coding agent 開發相關"
+  },
+  "at": "2027-01-01T03:53:19.425Z"
+ },
+ "prefilter:d2932bff:deepseek:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+  "v": {
+   "label": "UNKNOWN",
+   "reason": "僅有標題與連結，無法判斷是否涉及AI提示詞"
+  },
+  "at": "2027-01-01T03:53:20.157Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Lynays/tressform": {
+  "v": {
+   "label": "PASS",
+   "reason": "Blender 的 Agent Skill，属 AI 代理与 3D 建模开发工具"
+  },
+  "at": "2027-01-01T03:53:20.180Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/destacalestari56/wan-motion-review": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "含NSFW主題與成人網站連結，且疑似SEO灌星"
+  },
+  "at": "2027-01-01T03:53:20.181Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/stlin256/paper-broadside": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 AI 論文查核庫，含 Agent Skill"
+  },
+  "at": "2027-01-01T03:53:21.986Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/indahcajames65/wan-video-cost-comparison": {
+  "v": {
+   "label": "BLOCK",
+   "reason": "含 wan-nsfw 標籤及成人工作流內容，且疑似灌星導流"
+  },
+  "at": "2027-01-01T03:53:22.046Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Xieshenhao-god/shenghao-pojia": {
+  "v": {
+   "label": "PASS",
+   "reason": "針對29個AI編碼客戶端的注入式設定與技能庫工具"
+  },
+  "at": "2027-01-01T03:53:22.136Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/Dafenxz0/blooddesk": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源遠端桌面工具，屬開發工具"
+  },
+  "at": "2027-01-01T03:53:22.219Z"
+ },
+ "prefilter:d2932bff:deepseek:https://github.com/34306/jinsb": {
+  "v": {
+   "label": "PASS",
+   "reason": "開源 iOS 越獄注入工具，屬開發／改機工具類"
+  },
+  "at": "2027-01-01T03:53:22.228Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/2026-recap": {
+  "v": 14,
+  "at": "2027-01-01T03:53:23.988Z"
+ },
+ "scoreB:118d0780:glm:https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": {
+  "v": 25,
+  "at": "2027-01-01T03:53:25.083Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/31/unkernel": {
+  "v": 66,
+  "at": "2027-01-01T03:53:25.090Z"
+ },
+ "scoreA:118d0780:deepseek:https://news.ycombinator.com/item?id=51139671": {
+  "v": 56,
+  "at": "2027-01-01T03:53:25.281Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-grok-5": {
+  "v": 44,
+  "at": "2027-01-01T03:53:25.299Z"
+ },
+ "scoreA:118d0780:deepseek:https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": {
+  "v": 16,
+  "at": "2027-01-01T03:53:25.327Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-grok-5": {
+  "v": 30,
+  "at": "2027-01-01T03:53:25.381Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/31/unkernel": {
+  "v": 66,
+  "at": "2027-01-01T03:53:26.020Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/2026-recap": {
+  "v": 18,
+  "at": "2027-01-01T03:53:27.154Z"
+ },
+ "scoreB:118d0780:glm:https://news.ycombinator.com/item?id=51139671": {
+  "v": 48,
+  "at": "2027-01-01T03:53:27.897Z"
+ },
+ "scoreA:118d0780:deepseek:https://news.ycombinator.com/item?id=51139409": {
+  "v": 26,
+  "at": "2027-01-01T03:53:28.126Z"
+ },
+ "scoreA:118d0780:deepseek:https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+  "v": 60,
+  "at": "2027-01-01T03:53:28.163Z"
+ },
+ "scoreB:118d0780:glm:https://news.ycombinator.com/item?id=51139409": {
+  "v": 34,
+  "at": "2027-01-01T03:53:28.324Z"
+ },
+ "scoreB:118d0780:glm:https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+  "v": 68,
+  "at": "2027-01-01T03:53:28.438Z"
+ },
+ "scoreA:118d0780:deepseek:https://spacexsi.com/news/grok-5": {
+  "v": 30,
+  "at": "2027-01-01T03:53:29.331Z"
+ },
+ "scoreA:118d0780:deepseek:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": {
+  "v": 65,
+  "at": "2027-01-01T03:53:29.815Z"
+ },
+ "scoreB:118d0780:glm:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": {
+  "v": 58,
+  "at": "2027-01-01T03:53:30.705Z"
+ },
+ "scoreA:118d0780:deepseek:https://river.ai/river-1-base": {
+  "v": 46,
+  "at": "2027-01-01T03:53:30.859Z"
+ },
+ "scoreA:118d0780:deepseek:https://nimony.org/version_6_0_0.html": {
+  "v": 34,
+  "at": "2027-01-01T03:53:31.322Z"
+ },
+ "scoreB:118d0780:glm:https://spacexsi.com/news/grok-5": {
+  "v": 61,
+  "at": "2027-01-01T03:53:31.833Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+  "v": 62,
+  "at": "2027-01-01T03:53:31.920Z"
+ },
+ "scoreB:118d0780:glm:https://nimony.org/version_6_0_0.html": {
+  "v": 34,
+  "at": "2027-01-01T03:53:32.122Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+  "v": 44,
+  "at": "2027-01-01T03:53:33.276Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/anomalyco/bleed": {
+  "v": 66,
+  "at": "2027-01-01T03:53:33.630Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/anomalyco/bleed": {
+  "v": 83,
+  "at": "2027-01-01T03:53:34.343Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/hawerjamon/antigravity-jailbreak": {
+  "v": 36,
+  "at": "2027-01-01T03:53:35.179Z"
+ },
+ "scoreA:118d0780:deepseek:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+  "v": 70,
+  "at": "2027-01-01T03:53:35.207Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/hawerjamon/antigravity-jailbreak": {
+  "v": 30,
+  "at": "2027-01-01T03:53:35.578Z"
+ },
+ "scoreA:118d0780:deepseek:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+  "v": 45,
+  "at": "2027-01-01T03:53:35.836Z"
+ },
+ "scoreB:118d0780:glm:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+  "v": 58,
+  "at": "2027-01-01T03:53:35.891Z"
+ },
+ "scoreB:118d0780:glm:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+  "v": 52,
+  "at": "2027-01-01T03:53:35.910Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Xieshenhao-god/shenghao-pojia": {
+  "v": 34,
+  "at": "2027-01-01T03:53:37.292Z"
+ },
+ "scoreB:118d0780:glm:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+  "v": 62,
+  "at": "2027-01-01T03:53:38.035Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Lynays/tressform": {
+  "v": 71,
+  "at": "2027-01-01T03:53:38.035Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Xieshenhao-god/shenghao-pojia": {
+  "v": 22,
+  "at": "2027-01-01T03:53:38.614Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/34306/jinsb": {
+  "v": 35,
+  "at": "2027-01-01T03:53:38.745Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Lynays/tressform": {
+  "v": 64,
+  "at": "2027-01-01T03:53:39.578Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/34306/jinsb": {
+  "v": 41,
+  "at": "2027-01-01T03:53:40.529Z"
+ },
+ "scoreB:118d0780:glm:https://river.ai/river-1-base": {
+  "v": 40,
+  "at": "2027-01-01T03:53:40.980Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/stlin256/paper-broadside": {
+  "v": 50,
+  "at": "2027-01-01T03:53:41.626Z"
+ },
+ "scoreA:118d0780:deepseek:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+  "v": 50,
+  "at": "2027-01-01T03:53:42.155Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/stlin256/paper-broadside": {
+  "v": 53,
+  "at": "2027-01-01T03:53:42.369Z"
+ },
+ "scoreA:118d0780:deepseek:https://github.com/Dafenxz0/blooddesk": {
+  "v": 28,
+  "at": "2027-01-01T03:53:42.383Z"
+ },
+ "scoreB:118d0780:glm:https://github.com/Dafenxz0/blooddesk": {
+  "v": 44,
+  "at": "2027-01-01T03:53:43.106Z"
+ },
+ "write:2d964375:claude:https://github.com/anomalyco/bleed": {
+  "v": {
+   "title": "瀏覽器內的免費設計工具 Bleed",
+   "summary": "Bleed 是免費免註冊的瀏覽器設計工具，排版、修圖、shader 和程式碼共用一個畫布，人與 AI agent 也能一起編輯。",
+   "why": "可接 MCP 讓 AI 改你的遊戲介面，也能寫 WGSL shader 做特效。"
+  },
+  "at": "2027-01-01T03:53:53.000Z"
+ },
+ "write:2d964375:claude:https://simonwillison.net/2026/Dec/31/unkernel": {
+  "v": {
+   "title": "Linux 核心編成 WASM 版",
+   "summary": "unkernel 是把真正的 Linux 核心編譯成 WebAssembly 的新專案，系統呼叫由核心直接處理，比模擬整台電腦的 v86 更小更快。",
+   "why": "可當伺服器端程式的沙盒，也能在瀏覽器跑完整 Linux。"
+  },
+  "at": "2027-01-01T03:53:53.171Z"
+ },
+ "write:2d964375:claude:https://github.com/Lynays/tressform": {
+  "v": {
+   "title": "Tressform 用AI做動漫髮型",
+   "summary": "Tressform 是 Blender 的 Agent Skill，依參考圖建出動漫風頭髮並交付可編輯 .blend，V0.4 強化多角度複查。",
+   "why": "想用 AI 輔助 Blender 建模，可看它怎麼把建模流程寫成 Skill。"
+  },
+  "at": "2027-01-01T03:53:54.562Z"
  }
 }
