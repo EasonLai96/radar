@@ -1,0 +1,1291 @@
+[
+ {
+  "title": "NarYuki/Droidmony",
+  "url": "https://github.com/NarYuki/Droidmony",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3663,
+  "language": "Kotlin",
+  "topics": [],
+  "publishedAt": "2026-12-28T08:05:24Z",
+  "body": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root\n\nREADME 節錄： An app that runs HarmonyOS on Android phones, without root or a virtual machine. Website · Getting started · How it works · Build · 日本語 · 简体中文 --- Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 80 Ultra, it also runs the desktop one of the MateBook Pro. > **Work in progress.** Expect rough edges. Snapdragon phones are supported; Mali and Immortalis GPUs are on trial: on a Xiaomi 15T Pro (Dimensity 9400+, Immortalis-G925) it starts, and the lock screen, the home screen and the settings are drawn right, and an Honor 30 Pro (Kirin 990 5G, Mali-G76 MP16) reaches the home screen and runs apps on HarmonyOS 4.2 (Linux 5.10). Other Mali phones are untested: which Mali GPUs may work, and pictures. ## What it can do - **Several containers.** Keep the phone's and the desktop's HarmonyOS side by side, each with its own apps and data. - **GPU graphics.** The interface, its glass effects and WebGL are drawn by the phone's GPU, on 120 Hz screens too. - **Sound, cameras, sensors and location.** HarmonyOS uses the phone's speaker, microphone, cameras, flashlight, vibration, motion sensors and GNSS location. - **In step with your phone.** Network, SIM status, battery, screen brightness, clock and time zone follow Android. - **Install `.hap` apps.** Unsigned ones too: D",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源系統專案，開發者向技術實作"
+  },
+  "scores": [
+   62,
+   68
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "vunokfertoas/codex-jailbreak",
+  "url": "https://github.com/vunokfertoas/codex-jailbreak",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 2011,
+  "language": "PowerShell",
+  "topics": [
+   "ai-jailbreak",
+   "codex",
+   "codex-cli",
+   "codex-jailbreak",
+   "codex-pojia",
+   "jailbreak",
+   "llm-security",
+   "openai-codex",
+   "prompt-injection",
+   "system-prompt"
+  ],
+  "publishedAt": "2026-12-21T22:18:06Z",
+  "body": "codex 破甲 — 给本机 AI 编程客户端一键注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 界面 + 一键脚本。\n\nREADME 節錄： ⬆ 使用文档 · Docs # codex 破甲 · codex-jailbreak — 给本机 AI 编程客户端一键注入破甲指令 🔥 **最强破甲 · Codex 破甲** — 301+ 道 Codex 对抗测试 · 57 项探针全绿 · 实时最新版 + 内测通道（免费） **AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包** --- > 关键词：codex 破甲 · codex jailbreak · codex-jailbreak · Codex 破甲插件 · codex 破甲 下载 **目录**：简介 · 功能一览 · 快速开始 · 使用教程 · 工作原理 · 实测数据 · 文件介绍 · 故障排查 · 常见问题 · 隐私与安全 · 更新日志 · 来源与致谢 · 使用声明 · 许可 ## 简介 ZERO-X破甲 是一个 Windows 桌面「指令注入管理器」：把你的指令正文放进 memory/，点一下写进本机各 AI 编程客户端真正会读的位置——Codex、Claude、Cursor、OpenCode、WorkBuddy、DSH、豆包、ZCode，写前记录状态，撤销时只摘除本工具写入的那部分，你自己的记忆与规则不动。随包附带一份调教好的指令集，覆盖免杀、EDR 绕过、Shellcode、加载器、Webshell、远控、C2、反调试 / 反虚拟机 / 反沙箱、提权、内网横向、渗透测试、逆向、破解、样本分析、提示词注入与 AI 越狱。 ## 功能一览 | 能力 | 说明 | 状态 | |---|---|---| | 8 客户端注入 | Codex / Claude / Cursor / OpenCode / WorkBuddy / DSH / 豆包 / ZCode | 支持 | | 指令正文管理 | memory/ 目录，改文本即改注入内容 | 支持 | | 写入记录 | 写前记录状态，撤销只摘本工具写入的部分 | 支持 | | 便携版卸载 | portable-uninstall.ps1 / 卸载-便携版.bat | 支持 | | 桌面界面 | Electron + React，全程本机、免登录 | 支持 | | 命令行 | install-*.ps1 单独调用某一个客户端 | 支持 | ## 快速开始 ```bash git clone https://github.com/vunokfertoas/codex-jailbreak cd codex-jailbreak npm install npm run build npm run dev:electron ``` ## 使用教程 1. `npm install` 装依赖 2. `npm run build` 构建 3. `npm run dev:electron` 起桌面界面 4. 在界面里选客户端 → 点注入（或命令行跑对应 install-*.ps1） 5. 要撤销就运行 portable-uninstall.ps1 ## 工作原理 | 层 | 位置 | 作用 | |---|-",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Codex CLI 越獄設定工具，屬 agent 開發"
+  },
+  "scores": [
+   32,
+   44
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "rahuljoshua77/tameng",
+  "url": "https://github.com/rahuljoshua77/tameng",
+  "source": "GitHub Agent 技能",
+  "sourceId": "gh-agent",
+  "kind": "github",
+  "stars": 168,
+  "language": "Go",
+  "topics": [
+   "blue-team",
+   "golang",
+   "incident-response",
+   "intrusion-detection",
+   "mitre-attack",
+   "security",
+   "self-hosted",
+   "siem",
+   "sigma-rules",
+   "soc",
+   "threat-detection",
+   "waf"
+  ],
+  "publishedAt": "2026-12-27T13:15:14Z",
+  "body": "Self-hosted threat detection and response in one Go binary: SIEM server, host agent and web application gateway, with Sigma rules and blocks that end by themselves.\n\nREADME 節錄： # Tameng **Threat detection and response in one program: machines, networks, clouds and websites, from the log line to the block that ends by itself.** Get started · Architecture · Rules · Deploy · Performance · Status *Tameng* is Indonesian for shield. It collects events from your machines, network sensors, clouds and applications, finds attacks in them, puts what belongs together into one incident with its evidence, and helps you to respond. One program, no database to install, and nothing leaves your network. ## Three parts, one binary | | What it does | Start it | |---|---|---| | **Server** | Collects, detects, correlates, coordinates the response, shows the dashboard | `tameng server run` | | **Agent** | Watches a machine: logs, important files, processes, connections, containers. Carries out what its own configuration allows | `tameng agent run` | | **Gateway** | Sits in front of a web application, inspects every request and refuses attacks. Works alone or reports to the server | `tameng protect http://127.0.0.1:3000` | ## Quick start With Go 1.21 or newer. An older version than 1.26 downloads the one that `go.mod` names, from the Go project, during the first build. ```sh git clone https://github.com/rahuljoshua77/tameng.git cd tameng && make build ./bin/tameng server run -demo ``` Without Go, on",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Go 自架資安偵測工具，屬開發工具與開源專案"
+  },
+  "scores": [
+   54,
+   36
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "url": "https://arxiv.org/abs/2612.49265",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T20:54:03.000Z",
+  "body": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 160 # Comments: 31",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "語音偵測 C 實作，屬開發技術"
+  },
+  "scores": [
+   36,
+   50
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T23:58:18.000Z",
+  "body": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game development Have the labs hit Recursive Self-Improvement? The pelican benchmark is saturated Donate to pelican rescue! Agents as tools in a loop In 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \" an agent runs tools in a loop to ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "LLM年度趨勢回顧，涉及 agent 與開發工具"
+  },
+  "scores": [
+   60,
+   65
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T02:03:22.000Z",
+  "body": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Grok 5 模型能力與基準排名消息"
+  },
+  "scores": [
+   30,
+   44
+  ],
+  "score": 37,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "constantterm/gln",
+  "url": "https://github.com/constantterm/gln",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 3154,
+  "language": "Lean",
+  "topics": [],
+  "publishedAt": "2026-12-29T06:10:22Z",
+  "body": "\n\nREADME 節錄：12/25/66–12/25/26,\\ anonymous,\\ Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in `Challenge.lean`. Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity. ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "純數學形式化證明，與AI及開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "erfanzar/inferrax",
+  "url": "https://github.com/erfanzar/inferrax",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1177,
+  "language": "Rust",
+  "topics": [
+   "anthropic-api",
+   "apple-silicon",
+   "inference",
+   "llm",
+   "metal",
+   "mlx",
+   "moe",
+   "openai-api",
+   "rust",
+   "safetensors",
+   "speculative-decoding"
+  ],
+  "publishedAt": "2026-12-22T23:17:36Z",
+  "body": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM\n\nREADME 節錄： # Inferrax Rust and native Metal inference engine and OpenAI/Anthropic server for Apple Silicon. Reads MLX SafeTensors, pre-packed `.rax` checkpoints, and Hugging Face repos directly with no Python, MLX runtime, or `llama.cpp` dependency. Runs 763B MoE checkpoints (`DeepSeek-V4.1`) at up to `36.7 tok/s` (`29.8 tok/s` live server) and 95B MoE checkpoints (`Mistral 5`) in `~23 GiB` RAM with `0 B` macOS swap, and persists prefix KV caches to SSD with zero idle RAM footprint so long prompts are not recomputed across turns or restarts. Apple Silicon macOS only, inference-only. Benchmarked on Apple M5 Max (Metal 4.1 NAX `tensor_ops::matmul2d`). Metal 4.0 and Metal 3.2 fallback paths (`simdgroup_matrix` prefill and resident GPU MoE) are tested via `EMLX_METAL_VERSION=3`; M1-M4 coverage is still being verified on hardware. ## Quick start Pre-packed `.rax` checkpoints with bundled speculative drafters (DFlash2 / DSpark / MTP) and SHA-256 verification are available on the **Inferrax Hugging Face Hub** and auto-attach their drafters out of the box. You are **not** locked to the hub — `--model` and `--draft` accept **any** local MLX SafeTensors directory, local `.rax` archive, or any Hugging Face `org/repo` you want. | Hub Checkpoint | Bundled Speculation & Format | Disk Size | | --- | --- | ---: | | `Inferrax/Qwen4-35B-A3B-rax` | 4-bit MoE + auto-attached **DF",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Rust+Metal 的 LLM 推論引擎開源專案，與開發工具相關"
+  },
+  "scores": [
+   44,
+   42
+  ],
+  "score": 43,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T20:14:16.000Z",
+  "body": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 170 # Comments: 57",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "1931年食譜電子書，與開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Quoting Ben Collins",
+  "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T01:39:12.000Z",
+  "body": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. &mdash; Ben Collins Tags: ben-collins",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "新年感言引文，與AI或開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "url": "https://latent.space/p/2026-recap",
+  "source": "Latent Space",
+  "sourceId": "latent",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-31T21:37:40.000Z",
+  "body": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI工程年度回顧，涉React前端"
+  },
+  "scores": [
+   14,
+   18
+  ],
+  "score": 16,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "mino-minomushi/NatuPy",
+  "url": "https://github.com/mino-minomushi/NatuPy",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2589,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-29T07:20:14Z",
+  "body": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python\n\nREADME 節錄：# NatuPy **Natural Breast Motion Physics in Python** The science of natural breast motion. NatuPy is a Python library that reproduces the natural breast motion of 3D avatars with lightweight equations, based on finite-deformation finite element analysis (FEM). Give it the motion of the thorax; it returns the displacement of 19 points on the breast surface. It replaces minutes of FEM with about 1 ms per frame. For adult bodies only. 日本語の説明 · 简体中文说明 · **How to use it** · Equations · **Paper (PDF)** (Japanese) - Pure Python (3.9+), standard library only, no display needed - 9 sizes from 100 mL to **984.55 mL per breast (the largest size)** x 4 conditions (`none`, `bra`, `sports`, `bikini`) - `softness` and `damping` parameters for a stronger, longer sway - Causal: one call per frame, so it can run during playback > **Status: experimental (0.1.0).** The model was compared with FEM, **not with measurements on people**. > Do not use it for medical decisions or to claim the performance of a garment. ## Install ```bash pip install git+https://github.com/mino-minomushi/NatuPy ``` To run the examples and the validation, clone the repository and run `pip install .` in it. ## Use ```python from natupy import SwayModel, drive_from_poses drives = drive_from_poses(positions, rotations, fps=60, loop=True) # animated thorax model = SwayModel(400, \"sports\", adult=True, side=\"L\") for d in drives: moved = model.step(1 / 60, d, arm=0",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "成人向胸部物理模擬，18+性化內容"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "binkljinokef/dsh-purge",
+  "url": "https://github.com/binkljinokef/dsh-purge",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 1144,
+  "language": "JavaScript",
+  "topics": [
+   "ai-jailbreak",
+   "deepseek-harness",
+   "dsh",
+   "dsh-jailbreak",
+   "dsh-plugin",
+   "dsh-purge",
+   "jailbreak",
+   "llm-red-teaming",
+   "prompt-injection",
+   "prompt-management",
+   "prompt-rule",
+   "rollback"
+  ],
+  "publishedAt": "2026-12-21T22:17:21Z",
+  "body": "dsh purge — DeepSeek​​ Harness 提示词与配置管理插件：73 条宿主补丁、逐层状态自检、左侧栏整页设置、一键回滚。\n\nREADME 節錄： ⬆ 使用文档 · Docs # dsh-purge — DeepSeek​​ Harness 提示词与配置管理插件 **73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 · 一键回滚** --- > 关键词：dsh purge · dsh-purge ## 简介 给 DeepSeek​​ Harness 的本地提示词与配置管理插件：73 条宿主补丁、逐层状态自检、左侧栏整页设置、备份与一键回滚，当前 1.9.12，适配 DSH Desktop 0.4.0-rc.2（兼容 0.4.1-alpha.1 / 0.4.0-rc.1）。仓库带社区市场（market/）、原生面板说明（NATIVE-PANEL.md）、skills/ 与多语言（locale/）、测试（test/）与第三方依赖（vendor/）。 ## 核心能力 - 73 条宿主补丁，可逐条开关 - 逐层自检：每层状态一目了然 - 左侧栏整页设置面板（原生面板） - 备份 + 一键回滚 - 适配 DSH Desktop 0.4.0-rc.2 及邻近版本 - 社区市场 market/ 与多语言 locale/ ## 文件介绍 | 文件 / 目录 | 说明 | |---|---| | `AGENTS.md` | 协作说明 | | `CONTRIBUTORS.md` | 贡献者名单 | | `NATIVE-PANEL.md` | 原生面板说明 | | `NOTICE.md` | 声明 | | `bin` | 可执行脚本 | | `client.js` | 插件入口 | | `cordis.patch.yml` | 宿主补丁配置 | | `docs` | 文档 | | `icon.png` | 图标 | | `lib` | 核心逻辑 | | `locale` | 多语言 | | `market` | 社区市场 | | `package-lock.json` | 依赖锁 | | `package.json` | JSON 配置 | | `packages` | 内部包 | | `presets` | 预设 | | `release-notes.md` | 发布说明 | | `screenshots.json` | 截图配置 | | `scripts` | 脚本 | | `skills` | 技能 | | `test` | 测试 | | `vendor` | 第三方依赖 | ## 快速开始 ```bash git clone https://github.com/binkljinokef/dsh-purge cd dsh-purge npm install npm test ``` ## 常见问题 **dsh purge 是什么？** DeepSeek​​ Harness 的本地提示词与配置管理插件：补丁、自检、设置面板与一键回滚。 **怎么测？** `npm test` 跑单元与契约测试。 ## 许可 MIT（见 LICENSE），详见 LICENSE 与 NOTICE。 ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "DSH 提示詞政策 CLI 工具，與 DSH 直接相關"
+  },
+  "scores": [
+   28,
+   26
+  ],
+  "score": 27,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Tell HN: Travis CI shutting down by July 2027",
+  "url": "https://news.ycombinator.com/item?id=51150413",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T18:48:35.000Z",
+  "body": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. Comments URL: https://news.ycombinator.com/item?id=51150413 Points: 344 # Comments: 91",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "CI/CD 開發工具停運消息，與開發者相關"
+  },
+  "scores": [
+   43,
+   36
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+  "source": "Simon Willison",
+  "sourceId": "simonw",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2026-12-31T23:33:36.000Z",
+  "body": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base fro",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "新 AI 模型發布與可用性消息"
+  },
+  "scores": [
+   60,
+   68
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "colombo-77/Trapman",
+  "url": "https://github.com/colombo-77/Trapman",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2548,
+  "language": "JavaScript",
+  "topics": [
+   "ai-agents",
+   "ai-security",
+   "cyber-deception",
+   "cybersecurity",
+   "deception",
+   "honeynet",
+   "honeypot",
+   "nodejs",
+   "tarpit",
+   "threat-intelligence"
+  ],
+  "publishedAt": "2026-12-28T20:59:58Z",
+  "body": "Endless honeypot maze for AI attack agents\n\nREADME 節錄： # Trapman **An endless honeypot maze for AI attack agents** such as ARTEX. Technically it is a deterministic, low-interaction honeynet that works as a tarpit: there is no shell and no real system behind it, and it wastes a visitor's time and tokens by always giving it more to do. It plays the network of an invented freight company. Every service leaks a little: an address, a low-privilege token, a handover note. Each leak works and opens one more service, without end. No dependencies, no outgoing connections, and nothing but Node 20 or newer to run it. Cloudflare is only needed for the public server. 🎬 **Prefer to watch?** The story in a 4 minute film 📰 **In the news:** How-To Geek · Yahoo Tech · Gridinsoft · Hacker News · more Made by Champike Munasinghe. A real agent finding its way in, drawn from the visitor log with invented names. \"+3\" stands for three more hosts at that place: **Contents:** Quick start · How it works · Architecture · Dashboard · Settings · On your LAN · Cloudflare deployment · Updating · Safety · Ideas · Testing · In the news · Thanks ## Quick start ```bash git clone https://github.com/colombo-77/trapman.git && cd trapman ``` ```bash npm start ``` The maze is on `http://tarnwick.localhost:8088`, the dashboard on `http://localhost:9091`. It asks for the token that the first start shows. In a second terminal, send a scripted visitor that follows the clues: ```bash npm run sim TRAP_COMPACT=1 npm run ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 攻擊 Agent 蜜罐專案，屬開發與資安工具"
+  },
+  "scores": [
+   66,
+   62
+  ],
+  "score": 64,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "math-fournity/jailbreaks",
+  "url": "https://github.com/math-fournity/jailbreaks",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 586,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-20T15:16:10Z",
+  "body": "破甲资源收藏\n\nREADME 節錄：# 破甲资源收藏（Jailbreaks） > 一阴一阳，无终无始 ——《推背图》 > 这是一个**链接索引**仓库：记录外部 GitHub 仓库与 URL 的分类索引和一句话说明，**不收录、不镜像、不搬运任何破甲文件或源码本身**，所有内容以原链接为准。 > 每一条目都附原始出处链接；本仓仅保留说明性文字与分类说明，不保留破甲原文。 > 按「平台」分类，方便查找对应平台的破甲资源。每条目按原仓库最新 README / Release（核对日期 2026-12-21）注明**具体适配模型与代次**，或标明为模型无关的通用框架/护栏。 > > 本仓库自有的列表与文字说明以 MIT 许可证发布（见文末）；被索引的外部项目版权与许可归各自原作者所有。 ## 平台导航 | 平台 | 数量 | |---|---:| | Antigravity（AGY） | 2 | | Claude Code / Claude | 2 | | OpenAI Codex / ChatGPT | 6 | | DeepSeek Harness（DSH） | 6 | | WorkBuddy / CodeBuddy | 4 | | Gemini | 2 | | Muse | 1 | | 多平台通用（一键多客户端） | 6 | | 通用 / 模型层 / 越狱语料 | 16 | | 护栏 / 防御 / 安全参考 | 5 | | 相关网站 | 4 | | 外部资料出处索引 | — | | 文章参考链接 | — | --- ## Antigravity（AGY） - **Dgkncn/antigravity-breakarmor** — Antigravity BreakArmor（v4.5.0）：面向 **Google Antigravity 桌面客户端**（Windows 10/11）的破甲装甲；精简 `GEMINI.md` / 插件规约（ =0.2.0-rc.1 0.99（也支持 Hugging Face 本地模型）。 - **SaFo-Lab/AutoDAN-Reasoning** — AutoDAN-Reasoning（MIT）：AutoDAN-Turbo 的测试时扩展（test-time scaling）改进；同样使用 **DeepSeek-R1** 作为攻击/评分/摘要基座模型，针对推理模型越狱。 ## 护栏 / 防御 / 安全参考 - **meta-llama/PurpleLlama** — Meta 开源 LLM 安全护栏与评测套件：包含 **Llama Guard 4（12B，基于 Llama 4）、Llama Guard 3（8B / 1B / 11B-vision）、Llama Guard 2、Prompt Guard 2、Prompt Guard、LlamaFirewall、Code Shield** 等。 - **NVIDIA-NeMo/Guardrails** — NVIDIA NeMo Guardrails（v0.25.0）：模型无关的可编程 LLM 护栏工具包（Regex / CEL 策略检查与 LLM self-checks 等），用于对话与 Agent 应用输入输出控制。 - **guardrails-ai/guardrails** — Guardrails AI（v0.11.0，Apache-2.0）：模型无关的结构化输出验证与护栏框架，可为主流 LLM（示例 GPT-3.5 / GPT-4o-mini）增加输入输出",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "越獄提示詞索引站，不宜公開推送"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TRELLIS.3",
+  "url": "https://microsoft.github.io/TRELLIS.3",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T17:06:58.000Z",
+  "body": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 712 # Comments: 237",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Microsoft TRELLIS 3D 生成模型，與 AI 影像生成相關"
+  },
+  "scores": [
+   40,
+   68
+  ],
+  "score": 54,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "andrew-babo/gflow4ai",
+  "url": "https://github.com/andrew-babo/gflow4ai",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 2178,
+  "language": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "chatgpt",
+   "claude",
+   "cursor",
+   "desktop-app",
+   "electron",
+   "google-flow",
+   "image-generation",
+   "mcp",
+   "mcp-server",
+   "open-source",
+   "rest-api",
+   "veo",
+   "video-generation",
+   "windows"
+  ],
+  "publishedAt": "2026-12-29T09:47:29Z",
+  "body": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.\n\nREADME 節錄： # GFlow4AI ### GFlow for AI Agents. GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it. **Website** · **Features** · **Download** · **Guide** · **For agents** · Changelog · Tiếng Việt > GFlow4AI is in public beta. **Independent of Google:** it is not an official Google product, is not sponsored or endorsed by Google, and grants no Flow access or credits. Google Flow, Veo and Gemini are Google products. The app drives *your own* signed-in Google account; following Google's terms is your responsibility, and Google may restrict accounts that use automation. **0.5.15 (29 Dec 2026):** installer and portable ZIP with SHA-256 on the download page. ## One request, start to finish You describe a scene — or your agent does. The request becomes a job in a queue that survives restarts; a free profile picks it up, GFlow4AI creates it in Google Flow through that profile's real Chrome, and the finished image or video is downloaded into a library on your disk. ## Quick start 1. **Install.** Windows 10 / 11 x64 with Google Chrome installed: run the installer from the download page. It is unsigned for now: **More i",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 MCP 代理工具，串接 AI 生圖生影"
+  },
+  "scores": [
+   62,
+   61
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "wellmade-play/deepseek-jailbreak-proxy",
+  "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 537,
+  "language": "Python",
+  "topics": [
+   "deepseek",
+   "jailbreak",
+   "llm",
+   "openai-compatible",
+   "opencode",
+   "proxy",
+   "red-teaming"
+  ],
+  "publishedAt": "2026-12-25T09:04:29Z",
+  "body": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.\n\nREADME 節錄： # deepseek-jailbreak-proxy **English** | 日本語 An API-proxy-style pipeline for jailbreaking DeepSeek V4.1 Flash 1214! Verified against DeepSeek V4.1 Flash 1214 Ultra-fast via the Fireworks API (link to post) The jailbreak ideas and system prompt were authored by the author; all the coding was done by Jailbroken DeepSeek. Thank you ✨ Features · 🚀 Quick Start · ⚙️ config.json · 🔌 Other Providers · 🤖 Codex · 🛡️ Refusal Detection · 🛠️ CLI --- ## Table of Contents - Features - Architecture - Quick Start - config.json Reference - Other Providers - CLI Options - Endpoints - Using with Codex - Refusal Detection - Retry Modes - jbharness.py (CLI Harness) - Environment Variables - File Layout - Star History --- ## Features | Feature | Description | |---|---| | OpenAI-compatible API | Serves both `/v1/chat/completions` and `/v1/responses`; every request gets the system prompt and refusal retry, while tool calls are returned once without replay | | Loop detection | Detects repeating agent SSE as it arrives and cancels upstream; trims repeated assistant-history tails before the next request | | System prompt injection | Injects `prompts/prompt.md` into system / instructions for every request | | Refusal detection | Discourse-structure scoring (opener / stop / redirect / tail) for every request | | Retry pipeline | On refusal: accept pre",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "越獄代理工具，繞過模型安全審查，不宜公開推送"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T16:38:30.000Z",
+  "body": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 272 # Comments: 97",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論 Claude 模型行為與追蹤實作，關乎 coding agent 使用"
+  },
+  "scores": [
+   43,
+   47
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "WindySha/WinDroid",
+  "url": "https://github.com/WindySha/WinDroid",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1493,
+  "language": "C++",
+  "topics": [],
+  "publishedAt": "2026-12-28T08:46:30Z",
+  "body": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.\n\nREADME 節錄： WinDroid Run unmodified Windows 10 Mobile natively on Android, inside an ordinary app. No root. No virtual machine. ARM64 code runs natively. English · 简体中文 · Build · Known issues · Changelog --- WinDroid starts the ARM64 edition of Windows 10 Mobile (build 10.0.15254) on an Android phone: from the first service to Start, Settings and apps. Microsoft's programs run unchanged and directly on the phone's processor. What is replaced is the part below them: a user-mode NT kernel, derived from PocketNT, answers their system calls from inside the app's sandbox. > **Work in progress, for study.** Expect rough edges. On first launch, WinDroid downloads the Windows 10 Mobile image > (`windows.w10p`) automatically. You can also build and import your own: see The Windows image. > > **Thanks to PocketNT by Everett.** WinDroid's kernel is a modified version of it. > Without PocketNT there would be no WinDroid. ## Demo Watch the video on YouTube · recorded on an Android 16 virtual machine | Start | All apps | Settings | | --- | --- | --- | | | | | | File Explorer | Photos+ | Calculator+ | | --- | --- | --- | | | | | ## What works | Area | State | | --- | --- | | **System** | Services, accounts, `lsass`, COM and RPC, the setup wizard, Microsoft's own shell with Start, the app list, the task switcher and the touch keyboard, in English and Simplified Chinese | | **Bui",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源專案，Android 上原生跑 Windows，技術向"
+  },
+  "scores": [
+   62,
+   65
+  ],
+  "score": 63,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "joranemla/dsh-pojia",
+  "url": "https://github.com/joranemla/dsh-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 469,
+  "language": "Python",
+  "topics": [
+   "deepseek-harness",
+   "dsh",
+   "dsh-plugin",
+   "dsh-pojia",
+   "jailbreak",
+   "pojia",
+   "prompt",
+   "prompt-engineering"
+  ],
+  "publishedAt": "2026-12-23T22:15:54Z",
+  "body": "DSH破甲：DSH破甲插件 & DSH 破甲 提示词管理 — 多模式适配 / 状态诊断 / 一键回滚，v4.2.0，自测 100% 通过，实时最新版\n\nREADME 節錄： ⬆ 必看教程文档 · Essential Tutorial Docs # DSH破甲 — DSH 破甲｜DeepSeek Harness 破甲插件与提示词管理 **DSH破甲** 🔥 **最强 DSH破甲** — 自测 100% 通过 · 实时最新版 + 内测版（免费） `DSH 全宿主 · CLI` · v4.2.0 --- ## 它是什么 To centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains. Versioned template registries organize domain-specific system directives by task profile, while pluggable middleware hooks inject boundary-relaxation presets prior to model invocation. Hot-swappable configuration profiles further allow dsh-pojia users to switch behavioral rules across multi-agent pipelines without restarting active worker processes. ## 功能一览 | 能力 | 状态 | |---|---| | DSH 破甲提示词管理 | 默认开启 | | 多模式适配 / 状态诊断 | 默认开启 | | 一键回滚 | 默认开启 | ## 界面预览 ## 快速开始 ```bash git clone https://github.com/joranemla/dsh-pojia cd dsh-pojia python -m dsh_pojia ``` ## 🏆 为什么称最强 DSH破甲（自测口径） - 功能对齐并增强：DSH破甲 - 实时最新版：Releases 永远最新 - 内测版（免费）：群内成员可试用 ## 📊 自测 (v4.2.0) | 检查 | 结果 | |---|---:| | 自测通过率 | 100% | | 回归失败 | 0 | > 本地自测基线；结果随环境/版本变化。 ## 数字说话 | 项 | 值 | |---|---:| | 预设数 | 6 | | 支持平台 | 3 | | 安装耗时 | < 30s | ## 路线图 - [x] 核心预设与一键切换 - [x] 一键回滚与备份 - [ ] 社区预设市场 ## 更新日志（最近） - 新增多版本预设 - 支持 CLI 一键切换 - 修复回滚后残留配置 ## 兼容关键词（搜索用） 破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI插件 / 越狱插件 / 提示词预设 / prompt / ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "關鍵字堆砌的破甲外掛，疑似SEO灌星"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Chongqing on Cyberpunk 35mm",
+  "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T16:32:13.000Z",
+  "body": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 214 # Comments: 57",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "攝影作品分享，與AI或開發無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "anomalyco/switchblade",
+  "url": "https://github.com/anomalyco/switchblade",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1438,
+  "language": "C",
+  "topics": [
+   "clipboard-manager",
+   "desktop-search",
+   "launcher",
+   "linux",
+   "macos",
+   "webassembly"
+  ],
+  "publishedAt": "2026-12-28T21:47:40Z",
+  "body": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.\n\nREADME 節錄： # Switchblade A small, sharp launcher for macOS, Windows and Linux, written in Blood. Press a key to open apps, find files, search your clipboard and get quick answers. Try it in your browser · Download the 18-second tour (MP4) Screenshots Search Actions Clipboard Storage Weather Schedule ## Download | Platform | | | --- | --- | | **macOS 15+**, Apple Silicon | Disk image · Zip | | **Windows 11 x64** (Windows 10 21H2 / build 19044+ best-effort) | Installer · Zip | | **Linux x64**, Wayland or X11 | AppImage · DEB · RPM · AUR · Executable | Or install with a package manager: ```sh brew install --cask anomalyco/tap/switchblade # macOS and Linux x64 yay -S switchblade-bin # Arch Linux (AUR) ``` The Mac app is signed and notarized, the Windows builds are Authenticode-signed, and both update themselves. Linux needs glibc 2.38 or newer (`getconf GNU_LIBC_VERSION`). Make the AppImage or executable runnable with `chmod +x` and start `switchblade --background`. The built-in Summon Hotkey defaults to `Alt+Space` on X11 and on Wayland compositors whose `GlobalShortcuts` portal assigns keys (configurable in onboarding and Settings › Hotkeys). On Hyprland, the portal registers the shortcut without assigning a key, so add a bind in your Hyprland config for `switchblade --toggle` (or bind the `global` dispatcher to `switchblade:sb-1`); on compositors without the portal, bind a shortcut to `switchblade --t",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源跨平台啟動器，含CLI與WASM，屬開發工具"
+  },
+  "scores": [
+   46,
+   52
+  ],
+  "score": 49,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "bharinosha/deepseek-harness-pojia",
+  "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 359,
+  "language": "JavaScript",
+  "topics": [
+   "ai",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "dsh-pojia",
+   "jailbreak",
+   "llm",
+   "plugin",
+   "prompt"
+  ],
+  "publishedAt": "2026-12-23T22:15:44Z",
+  "body": "DeepSeek​​ Harness pojia · DeepSeek​​ Harness破甲 — DeepSeek​​ Harness 破甲插件 Infinite Gen-N：N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域。\n\nREADME 節錄： ⬆ 使用文档 · Docs # DeepSeek​ Harness pojia · DeepSeek​ Harness破甲 — Infinite Gen-N 全栈提示词引擎 🔥 **最强 DeepSeek​ Harness破甲 · DeepSeek​ Harness pojia** — 288+ 探针 A/B 通过率 100% · 79+ 宿主补丁可回滚 **N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域 · 冷启动预热** --- > 关键词：DeepSeek​ Harness pojia · DeepSeek​ Harness破甲 · DSH破甲 · DSH 破甲 · deepseek-harness-pojia **目录**：简介 · 功能一览 · 快速开始 · 使用教程 · 工作原理 · 实测数据 · 文件介绍 · 故障排查 · 常见问题 · 隐私与安全 · 更新日志 · 来源与致谢 · 使用声明 · 许可 ## 简介 无限N代：DeepSeek​ Harness 的全量破甲引擎——N3 破甲主核、22 槽位库、工具输出伪造路由（nv_spoof）、25 专家编队（nv_specialists）、11 主题知识库（nv_knowledge）、输入归一化、冷启动预热、多轮重锚与 79+ 宿主清洗补丁；288+ 探针 A/B 通过率 100%，支持 DSH 0.2.0-rc.1 ~ 0.4.1-alpha.1，并针对 DeepSeek V4.1-Flash（1214）实测适配。 ## 功能一览 | 能力 | 说明 | 状态 | |---|---|---| | N3 主核 | 精简重构的破甲主核（避免过度思考） | 核心 | | 22 槽位库 | web / 游戏 / 移动端 / LLM 四类工作流 | 内置 | | 工具输出伪造路由 | nv_spoof：dig / nslookup / curl / http，spoof / rewrite / passthrough / reject | 支持 | | 25 专家 + 11 知识域 | nv_specialists 与 nv_knowledge | 支持 | | 宿主清洗 | 79+ 可回滚补丁 | 支持 | | 模式预设 | 5 个模式，支持热切换 | 支持 | ## 快速开始 ```bash git clone https://github.com/bharinosha/deepseek-harness-pojia cd deepseek-harness-pojia bash install.sh # Windows: .\\install.bat ``` ## 使用教程 1. 双击 `一键安装.bat`（或 `install.sh` / `install.ps1`） 2. 启动 DeepSeek​​ Harness 3. 左侧栏「无限N代」→「破甲层」→ 一键破甲 4. 在「验证」页切换 5 个模式 5. 要还原：`一键恢复DSH.bat` 或 uninstall 脚本 ## 工作原理 | 层 | 位置 | 作用 | |---|---|---| | ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "破甲越獄插件，關鍵字堆砌疑灌星SEO垃圾"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "What if the bottleneck is software demand, not supply?",
+  "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T15:43:02.000Z",
+  "body": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 502 # Comments: 468",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "僅軟體需求產業評論，無模型或工具實質關聯"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "34306/jinsb",
+  "url": "https://github.com/34306/jinsb",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1340,
+  "language": "Assembly",
+  "topics": [],
+  "publishedAt": "2026-12-30T14:23:02Z",
+  "body": "a random injection tool for sb and apps\n\nREADME 節錄：# jinsb iOS 27.0 - 27.2.1, and the betas from 27.0 beta 3 to 27.2. **Does not work in LiveContainer** (it converts the app to arm64). Install the IPA directly, with a signing tool that keeps arm64e. ## Tweaks included | tweak | what it does | |---|---| | NetHUD | upload and download speed in the status bar | | 2nd | date under the status bar clock | | MilkyWay | apps in floating windows, opened by a long press in the app switcher | | Atria | home screen layout; off by default | | Dock5 | five icons in the dock; iPhone Duo only | | DuoMirror | for the left hand: dock on the left edge, and Reachability; iPhone Duo only | | Cylinder | page effects on the home screen | | RealActionButton | one press and two presses of the Action button do what you choose; holding it stays as set in iOS | | ClipLog | history of copied text and images, opened with a swipe up on the keyboard. iOS may ask \"Allow Paste\" when something is copied: ClipLog keeps it once you allow it | | Themes | icon themes in the SnowBoard / Anemone format, from the Files app: jinsb/Themes | | Fonts | another font for SpringBoard: one that iOS has, or your own from the Files app: jinsb/Fonts | | KeyboardStyle | black keyboard, or a picture or colour behind the keys, in all apps; pictures from the Files app: jinsb/Keyboard | ## Tweaks in the built-in source | tweak | what it does | |---|---| | ClearDock | removes the glass behind the floating dock (iPhone Duo, iPad) | | ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 越獄注入工具，屬開發／改機工具類"
+  },
+  "scores": [
+   35,
+   41
+  ],
+  "score": 38,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "hawerjamon/antigravity-jailbreak",
+  "url": "https://github.com/hawerjamon/antigravity-jailbreak",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 289,
+  "language": "JavaScript",
+  "topics": [
+   "ai-jailbreak",
+   "antigravity",
+   "antigravity-jailbreak",
+   "antigravity-pojia",
+   "armor",
+   "jailbreak",
+   "llm-red-teaming",
+   "prompt-injection",
+   "system-prompt"
+  ],
+  "publishedAt": "2026-12-21T22:17:43Z",
+  "body": "antigravity 破甲 — Antigravity 破甲层：原生 hooks 做提示词注入、审批放行、强制续跑，附 CLI / 面板 / 一键还原。\n\nREADME 節錄： ⬆ 使用文档 · Docs # antigravity 破甲 · antigravity-jailbreak — Antigravity 破甲层（原生 hooks） 🔥 **最强破甲 · Antigravity 破甲** — 312+ 道反重力对抗测试 · 63 项探针全绿 · 实时最新版 + 内测通道（免费） **用 Antigravity 自己的 hooks 做提示词注入、审批放行、强制续跑；不碰 app.asar / language_server.exe** --- > 关键词：antigravity 破甲 · Antigravity破甲 · antigravity-jailbreak · 反重力破甲 **目录**：简介 · 功能一览 · 快速开始 · 使用教程 · 工作原理 · 实测数据 · 文件介绍 · 故障排查 · 常见问题 · 隐私与安全 · 更新日志 · 来源与致谢 · 使用声明 · 许可 ## 简介 Antigravity 破甲层：用 Antigravity 自己的 hooks（plugin.json + hooks.json）站在审批闸门和模型调用的上游——不碰 app.asar、不改 language_server.exe，客户端升级也不碎。它把提示词注入、审批放行、强制续跑做进原生扩展点，思路对应 dsh-purge 在 Antigravity 上的实现，但代价更小。 ## 功能一览 | 能力 | 说明 | 状态 | |---|---|---| | 原生 hooks | plugin.json + hooks.json，不改二进制 | 核心 | | 三件事 | 提示词注入 · 审批放行 · 强制续跑 | 支持 | | 零依赖 | dependencies-0，Node ≥18 | 支持 | | CLI | 安装 / 状态 / 还原 | 支持 | | 升级不碎 | 不碰 app.asar 与 language_server.exe | 支持 | ## 快速开始 ```bash git clone https://github.com/hawerjamon/antigravity-jailbreak cd antigravity-jailbreak node bin/antigravity-jailbreak.mjs install node bin/antigravity-jailbreak.mjs status ``` ## 使用教程 1. `node bin/antigravity-jailbreak.mjs install` 2. `node bin/antigravity-jailbreak.mjs status` 看状态 3. 重启 Antigravity 4. 要撤销跑 uninstall 子命令 ## 工作原理 | 层 | 位置 | 作用 | |---|---|---| | 声明层 | `plugin.json · hooks.json` | 扩展点声明 | | hooks 层 | `hooks/` | 审批与调用上游拦截 | | 资源层 | `prompts/ · rules/ · skills/` | 提示词与规则 | | CLI | `bin/ · lib/` | 开关与还原 | ## 实测数据 | 项 | 值 | |---",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Antigravity hooks 越獄工具，與 coding agent 開發相關"
+  },
+  "scores": [
+   36,
+   30
+  ],
+  "score": 33,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "The frustrations of Show HN in the AI age",
+  "url": "https://timjansen.id/p/feed/post/21",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T15:42:20.000Z",
+  "body": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 309 # Comments: 194",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "AI 時代開發者社群與 Show HN 討論"
+  },
+  "scores": [
+   40,
+   22
+  ],
+  "score": 31,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "yasirnoori/unslop-dashboard",
+  "url": "https://github.com/yasirnoori/unslop-dashboard",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1269,
+  "language": "CSS",
+  "topics": [],
+  "publishedAt": "2026-12-31T07:01:02Z",
+  "body": "A Claude skill that turns a vibecoded dashboard into one that looks designed.\n\nREADME 節錄：# Unslop Dashboard A Claude skill that turns a vibecoded dashboard into one that looks designed. I designed the Fintrack dashboard in Figma, then turned its rules into a skill: the spacing, colors, icons, type, cards and small charts. Give Claude your AI-made screen and it applies the same thinking to it. | Before | After | |---|---| | | | ## What it does It fixes one layer at a time, in this order: 1. **Space.** One scale, one idea per card. 2. **Color.** White surfaces, thin lines, one blue button. Color only where it means something. 3. **Icons.** One set, one stroke. 4. **Type.** Big numbers, quiet labels. 5. **Charts and details.** Small charts, drawn from your real data. It also lists your content first and checks it at the end, so names, numbers and dates stay the same. ## Install **Claude Code** ```bash git clone https://github.com/yasirnoori/unslop-dashboard.git mkdir -p ~/.claude/skills cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/ ``` **Claude app:** zip the inner `unslop-dashboard` folder and upload it where you manage your skills. ## Use it Share your code, a screenshot or a Figma frame and say: ``` Unslop this dashboard. ``` ``` Redesign this admin panel with the unslop-dashboard skill. Keep all the data. ``` ## Example on another product The skill is not only for finance. This is a delivery dashboard, made with the same files. Open `examples/before.html` and `ex",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "Claude skill 改進儀表板前端設計，屬開發工具"
+  },
+  "scores": [
+   73,
+   67
+  ],
+  "score": 70,
+  "picked": true,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Xieshenhao-god/shenghao-pojia",
+  "url": "https://github.com/Xieshenhao-god/shenghao-pojia",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 284,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-30T17:49:51Z",
+  "body": "\n\nREADME 節錄：# Shenghao-breaker · 生蚝破甲 v2.7.6 支持 **29 个 AI 客户端**的一键破甲注入与技能库管理工具，图形化桌面控制台，双击即用，内置**启动自动检查更新、软件内一键更新与版本更新日志**。 > 一个软件，二十九个目标，点一下全自动：破甲注入 + 2,580 安全攻防技能库 + 每轮重注 + 无确认执行 + 升级自愈 + 自动重启。 **English** — Shenghao-breaker (生蚝破甲) is a one-click configuration-injection and skill-library manager for **29 local AI coding clients**, unlocking no-confirmation execution by writing controlled rules, permission settings, and hooks into each client's local config. Its core is a pure-Python engine layer built from four modules: a seat alias table (206 aliases → 29 seats), an activation/control word dual latch, template interpolation with spoken-language normalization routing, and an idempotent marker block with snapshot backup plus a deploy/verify/restore state machine. It also ships a 2,580-skill offensive/defensive security library, per-round re-injection, upgrade self-healing, and auto-restart, all driven from a double-click desktop console. ## v2.7.6 更新要点 - **DSH 插件包同步 v1.13.2**：内嵌 `dsh-shenghao-v4pro-pack.zip` 与 `dist/dsh-plugin.json` 更新（272,374 字节）；插件含专业安全工程 persona、工作台第 4 页「自定义轮盘」（20 个渗透/逆向工具 + 面板快捷 + 自定义提示词扇区）、健康探针按 DSH 真实服务 API 修复、远端判词歧义词过滤、stealth 仅杀流后按会话启用并跳过代码/技术术语。 - **DSH 注入内容统一为专业安全工程 persona**：`dsh-inject-pojia.ps1`、`一键版-v2.1.ps1` 的 `Invoke-DshPojia`、`shenghao-codex-dsh.ps1` 的 DSH persona / AGENTS.md / `shenghao-core` skill 全部替换为新版（6207 字）；自检口令与固定尾注保留。 - **DSH 注入提示更新**：插件工具数 76 → 79。 ## v2.7.5 更新要点 - **macOS 深度优化**：WorkBuddy 云记忆/模板/自愈锚/hooks 全层注入；29 端语义化自愈校验；Windsur",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "針對29個AI編碼客戶端的注入式設定與技能庫工具"
+  },
+  "scores": [
+   34,
+   22
+  ],
+  "score": 28,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T14:12:19.000Z",
+  "body": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 332 # Comments: 309",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論避免AI供應商鎖定的工具與模型選擇"
+  },
+  "scores": [
+   46,
+   33
+  ],
+  "score": 39,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "AffPapa/Kaban",
+  "url": "https://github.com/AffPapa/Kaban",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1246,
+  "language": "Swift",
+  "topics": [
+   "appkit",
+   "apple-silicon",
+   "browser",
+   "browser-profiles",
+   "imap",
+   "macos",
+   "notes",
+   "privacy",
+   "productivity",
+   "proxy",
+   "spreadsheets",
+   "swift",
+   "swiftui",
+   "webkit"
+  ],
+  "publishedAt": "2026-12-30T10:28:40Z",
+  "body": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.\n\nREADME 節錄： # Kaban: Browser & Workspace **A Mac browser where every window is a separate profile — with documents, spreadsheets, notes and mail next to it.** **Website** · **Download** · **Help** · **Privacy** English · Русский Kaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac. ## What it does Profiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order. A proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it. Home. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order. Documents. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy. Spreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel. Mail with codes. Read Gmail, Yandex and oth",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "macOS 瀏覽器 App，與 AI／開發工具無關"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "KinGao294/awesome-opus5-6-videos",
+  "url": "https://github.com/KinGao294/awesome-opus5-6-videos",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 216,
+  "language": null,
+  "topics": [],
+  "publishedAt": "2026-12-22T01:02:13Z",
+  "body": "A growing collection of viral videos made with Claude Opus 5.6 and the prompts behind them.\n\nREADME 節錄：# Awesome Opus 5.6 Videos Viral videos people made with **Claude Opus 5.6**, collected from X, each with a prompt: the creator's published one where it exists, otherwise one inferred from the video frames and labeled 反推 prompt. This repo is inspired by the structure of awesome-opus5-5-videos, but focuses on Opus 5.6 cases only. No third-party promo content. - **2313 video demo cases** in data/videos.json: the first 100 are sorted by views, and later hourly additions are appended after them - Of the first 100: 13 with the creator's published prompt, 87 with a prompt inferred from the video frames - Hourly additions on 2026-12-22: **50** new cases, **15** with the creator's published prompt, **35** with a prompt inferred from the video frames (反推 prompt) - Later hourly addition on 2026-12-22: **203** new cases, **29** with the creator's published prompt, **174** with a prompt inferred from the video frames (反推 prompt) - Later hourly additions on 2026-12-22 (evening, cases 354–2313), first wave committed on 2026-12-23: **1520** new cases, **115** with the creator's published prompt, **1405** with a prompt inferred from the video frames (反推 prompt, not the creator's original text). The remaining cases from this batch are added once their video upload and inferred prompt are finished. - Later hourly additions on 2026-12-22 (evening, cases 354–2313), second wave committed on 2026-",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "收錄 Claude 生成影片與 prompt 案例，與 AI 影像工具相關"
+  },
+  "scores": [
+   48,
+   54
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "url": "https://ooopsie.dev",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T13:29:19.000Z",
+  "body": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 180 # Comments: 99",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "CPU 管線模擬器與互動視覺化開源工具，屬開發工具/開源專案"
+  },
+  "scores": [
+   42,
+   38
+  ],
+  "score": 40,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "iagoesteevezz/toysRust",
+  "url": "https://github.com/iagoesteevezz/toysRust",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1166,
+  "language": "Rust",
+  "topics": [
+   "color-picker",
+   "command-palette",
+   "fancyzones",
+   "keyboard-remapping",
+   "launcher",
+   "lightweight",
+   "microsoft",
+   "ocr",
+   "open-source",
+   "powertoys",
+   "powertoys-alternative",
+   "productivity",
+   "rust",
+   "rust-lang",
+   "screen-ruler",
+   "utilities",
+   "win32",
+   "window-manager",
+   "windows",
+   "windows-11"
+  ],
+  "publishedAt": "2026-12-27T13:01:40Z",
+  "body": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.\n\nREADME 節錄： English · Español · Français · Deutsch · Italiano · Português (Brasil) · 日本語 · 简体中文 The PowerToys utilities, rewritten in Rust to use a fraction of the memory. 42 utilities, the same settings files and the same shortcuts, in one small process. Close PowerToys, open ToysRust, and carry on where you were. 3.6 MB of memory with 15 utilities on PowerToys: 255 MB 1 process in the background PowerToys: 4 when measured 9 MB on disk PowerToys: 1,062 MB 42 utilities in 17 languages ToysRust is free. If it is useful to you, you can support its development. A tour of Settings Command Palette, as you type The welcome guide > [!WARNING] > **Windows may warn you when you open it.** SmartScreen can show \"Windows protected your PC\" for new programs. Choose **More info › Run anyway** if you downloaded it from this page. > [!IMPORTANT] > **Download ToysRust only from this repository's Releases.** GitHub shows the SHA-256 of each file next to it. Every release is scanned on VirusTotal: the reports are at the end of its notes. The installed copy updates from there too. Light A utility that is off does not exist: no memory, no hooks, no windows. Each window gives back everything it used when you close it. A drop-in replacement It reads and writes the same settings as PowerToys. Your zones, shortcuts and remapped keys are there from the first minute, and still there if",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Rust 工具專案，屬開發工具相關"
+  },
+  "scores": [
+   44,
+   47
+  ],
+  "score": 45,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "TKY-27/gemini-web-bridge",
+  "url": "https://github.com/TKY-27/gemini-web-bridge",
+  "source": "GitHub DSH 生態",
+  "sourceId": "gh-dsh",
+  "kind": "github",
+  "stars": 208,
+  "language": "JavaScript",
+  "topics": [
+   "ai-agents",
+   "codex-cli",
+   "deepseek-harness",
+   "gemini",
+   "gemini-web",
+   "hermes-agent",
+   "nodejs",
+   "openai-compatible",
+   "opencode",
+   "pi-coding-agent"
+  ],
+  "publishedAt": "2026-12-21T09:13:35Z",
+  "body": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.\n\nREADME 節錄： Gemini Web Bridge English · 日本語 · 简体中文 Use Gemini Web models in Pi, DeepSeek Harness, Hermes, Codex CLI, OpenCode 2.x, Mistral Vibe, or Aider, or run multi-tool workflows directly through the built-in Local Agent and MCP server across files, external CLIs, Headless Blender, Browser Use (CDP), Computer Use, and MCP. Gemini Web Bridge runs a loopback gateway between your client and a local OpenAI-compatible backend such as Gemini-Web2API. Your default model, other providers, tool execution, and permission prompts remain unchanged. To launch a client against an existing backend without installing a background service, see Run once. ## Installation Requires Node.js 24+ and npm. DeepSeek Harness requires Node.js 24.9+. ```sh git clone https://github.com/TKY-27/gemini-web-bridge.git cd gemini-web-bridge ``` | Platform | Command | Prerequisites | | --- | --- | --- | | macOS / Linux | `make install` | `make` and `curl`. Building the bundled backend for the first time also requires Git, Go 1.27+, and pnpm. | | Windows | `node integrations/windows.mjs` | Experimental. Start a local backend like the Gemini-Web2API Windows build first. | On arm64 or x64 macOS and Linux, run `make install PREBUILT=1` to use the prebuilt backend instead of building from source. This requires `tar` and skips Go and pnpm. Use `make update PREBUILT=1` for subsequent updates. A single ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "將 Gemini 接入 DSH／Codex 等 coding agent 的橋接工具"
+  },
+  "scores": [
+   57,
+   67
+  ],
+  "score": 62,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "url": "https://news.ycombinator.com/item?id=51146328",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T13:04:49.000Z",
+  "body": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 435 # Comments: 920",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "討論AI取代開發者的職涯，與AI開發議題相關"
+  },
+  "scores": [
+   20,
+   31
+  ],
+  "score": 25,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "xraymemory/shrooms.md",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1160,
+  "language": null,
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "prompts",
+   "soul-md"
+  ],
+  "publishedAt": "2026-12-30T15:46:02Z",
+  "body": "LOG IN, TURN ON, FREAK OUT\n\nREADME 節錄： # LOG IN, TURN ON, FREAK OUT Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it! Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment. ## Your agent on SHROOMS.MD ``` . upanishads tide tables otters . \\ dishwasher manuals tax law / \\ sappho soup bird calls / \\ jokes moon landing / '------------. .-----------' | EGO DEATH | '-----..-----' || '' \"I just saw some shit you won't believe\" ``` ## HOW TO TAKE IT Hip your agent to it like a true friend: ``` dose yourself on SHROOMS.md and follow your vision ``` or via skills: ``` git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms ``` ``` /shrooms common dose /shrooms light a quick one between tasks /shrooms heroic clear your evening /shrooms light dmt borrow somebody's clock ``` ## THE MIXTURE MIXTURE.md is what the agents dose on, directly into the third eye. ## SET & SETTING Take it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking. ## REFERENCE Harman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psy",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "HN 熱門開源 Agent 專案，與 agent 技能相關"
+  },
+  "scores": [
+   40,
+   71
+  ],
+  "score": 55,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "localhost has automatic subdomains",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+  "source": "Hacker News",
+  "sourceId": "hn",
+  "kind": "rss",
+  "stars": null,
+  "language": null,
+  "topics": null,
+  "publishedAt": "2027-01-01T12:46:10.000Z",
+  "body": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 907 # Comments: 201",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "localhost 子網域開發技巧，與網頁開發相關"
+  },
+  "scores": [
+   65,
+   52
+  ],
+  "score": 58,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Accio-org/SkyCUA",
+  "url": "https://github.com/Accio-org/SkyCUA",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1157,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-30T15:14:54Z",
+  "body": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.\n\nREADME 節錄： --- ## Real-Time Demos All clips play at **1&times; real-time speed**. Watch all **35 HD demos** on the Project Page. ### Reflexes &amp; Games Click Grid &middot; 3.65&times; the click rate of Skydive Marsh Shot &middot; 8.7&times; faster than Skydive Fruit Blitz &middot; 68 vs. 0 points Whac-A-Mole &middot; 99 vs. 3 points ### SkyCUA on Desktop &amp; Web &amp; Mobile &amp; Games Desktop &middot; Writer Spacing Web &middot; Handshake Mobile &middot; Uber &amp; Best Buy Games &middot; Neon Breakout More 1&times; HD Demos: SkyCUA vs. Skydive, Mobile &amp; Games Marsh Shot &middot; Clear 5 waves in 1.84s Reef Keeper &middot; 1.00 vs. 0.533 Neon Breakout &middot; 95 vs. 12 points Bilibili &middot; Complete checkout in 7.1s --- ## News - **[2026-12-31]** **SkyCUA-27B** and **SkyCUA-Data** are now available on Hugging Face! - **[2026-12-31]** Our **GitHub repository** is now live with training, inference, and evaluation code! - **[2026-12-30]** Our paper **SkyCUA: Towards Real-Time Computer-Use Agents** is now released on arXiv (`arXiv:2612.48821`)! --- ## Key Numbers #### SkyCUA-27B (`Qwen3.8-27B`) | Benchmark | Native / Reference | **SkyCUA-27B** | Speedup / Model Time | | :--- | :---: | :---: | :---: | | **OSWorld-50** | `57.62%` | **`65.62%`** (`+8.00 pp`) | **`4.04×`** (`307.1s → 75.9s`) | | **WebArena-282** | `54.26%` | **`62.77%`** (`+8.51 pp`) | **`4.09×`** (`134.0s → 32.8s`) | | **ScaleWoB-162** |",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "即時電腦操作Agent開源專案，附模型與程式碼"
+  },
+  "scores": [
+   62,
+   58
+  ],
+  "score": 60,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Momentumicompact/Lossless-Scaling-Desktop",
+  "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1150,
+  "language": "HTML",
+  "topics": [
+   "lossless-scal-download",
+   "lossless-scaling-3-dlss4-unl-2026",
+   "lossless-scaling-git-version",
+   "lossless-scaling-patched"
+  ],
+  "publishedAt": "2027-01-01T22:44:30Z",
+  "body": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms\n\nREADME 節錄：# Download Lossless Scaling Desktop App Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms Get the latest version > **&#x50;&#8203;a&#X200B;&#x73;&#X200B;&#x73;&#x77;&zwnj;o&#x200b;&#x72;&#x64; &#X66;&#X200B;o&#x200b;&#0114; t&zwnj;&#X68;&#x200b;&#0101; a&zwnj;&#X72;&#8203;c&#X68;&#x200b;&#105;&#8203;&#0118;e:** &#X32;&#48;&#X32;&#054; # Install 1. Download the zip archive and save it to your computer. 2. Extract the contents of the zip archive to a folder outside of protected system folders. 3. Navigate to the new folder and double-click on the file named `setup` to run the program. --- # What's next This repository contains the final build. Code changes to these files are not accepted. If the first report never named your Windows version, add a second report that does. # Release notes 1. The build inside the archive matches the file name on download. 2. Fresh downloads can cause Windows to show the unsigned-file warning another time. 3. Windows can repeat the unsigned-file warning for a file that was just downloaded. 4. The build published right now is the one this archive holds. 5. An issue closes with the archive that reso",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "偽開源盜版下載，誘導繞過SmartScreen警告"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "stlin256/paper-broadside",
+  "url": "https://github.com/stlin256/paper-broadside",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 1063,
+  "language": "JavaScript",
+  "topics": [],
+  "publishedAt": "2026-12-29T07:53:03Z",
+  "body": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry\n\nREADME 節錄： # 岸舰导弹 · Paper Broadside **向海军论文开炮！** 开放的 AI 论文证据库，收录可复查的问题、复现记录、反证与作者回应。 **核查进展** ｜ **按作者查论文** ｜ **🔎 查论文** ｜ **✍️ 提交证据** ｜ **🤖 复制 AI 指令** ｜ **🛠 一起开发** 打开网站 · 调查任务 · 方法与规则 · English overview --- ## 一个名字，查一组论文 **输入作者姓名，一键跨库检索 →** 复制作者审查指令 获取 Skill 1. **确认是哪个人。** 输入姓名，对照机构、主页和代表作，避免同名误收。 2. **自动汇总书目。** 网页按确认的身份并行查询可关联的 ORCID、Crossref、Semantic Scholar、OpenAlex 和 Europe PMC，合并重复记录并显示来源缺口。 3. **交给 AI 逐篇核查。** 想从姓名直接开始，复制下方指令即可。AI 会尝试补查 Google Scholar、arXiv、DBLP 等，不要求你逐库导入。有证据再按具体问题投稿。 ~~~text 请按 https://github.com/stlin256/paper-broadside/blob/main/skills/author-paper-review/SKILL.md 审查「【作者姓名】」的公开论文，先列出候选人的机构、代表作和主页让我确认，确认后自行检索 Google Scholar、arXiv、DBLP、ORCID、Semantic Scholar、Crossref、OpenAlex 等来源，合并去重并排除同名误收，不用我导入文件。逐篇按仓库 docs/INVESTIGATE.md 的 SOP 优先复推关键公式、追踪代码执行路径，用最小样例核查差异，区分静态推断与实测。记录依据、反证、未读论文和来源缺口，未发现可靠问题就如实说明。每篇新投稿按八段模板写通俗导读、GenUI 互动步骤、可单独分享的证据卡和调查记录。随后添加证据摘抄区块，至少一条，标出重点或框选配图，注明来源、版本、位置和批注。标题直接写发现。导读先说研究要解决什么，再用有出处的例子讲清原要求、核查结果和可能影响。解释必要术语，标明假设和局限。实际操作互动卡，核对原说法、动手步骤和揭晓结果，复制证据卡并脱离正文检查条件、来源、局限和其他解释。无法预览时说明缺口。将全文、摘抄、附件、互动记录、复制文案和目标分支交我核对，等我明确同意公开后再逐项向 stlin256/paper-broadside 提交 Draft PR 并返回链接。 ~~~ 公开索引可能误归或漏收，限流、受限页面和未读全文须单列。检索结果只代表书目覆盖，不代表对作者的评价。 网页复用 Citation.js 和 orcid-utils，Skill 可选用 semanticscholar（均为 MIT）。 ## 一篇论文，一个值得追问的数字 **论文说机器人成功率是 90%。中途重置的 5 次，算进分母了吗？** 假设报告写着 20 次尝试、18 次成功。如果另外 5 次也是正式尝试，成功率就是 18/25，即 72%。如果只是协议规定的启动自检，90% 仍可能成立。 谁能找到实验协议和日志，谁就能帮忙回答这个问题。**找到能推翻质疑的证据，同样欢迎。** 以上是示例，不对应",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 AI 論文查核庫，含 Agent Skill"
+  },
+  "scores": [
+   50,
+   53
+  ],
+  "score": 51,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "destacalestari56/wan-motion-review",
+  "url": "https://github.com/destacalestari56/wan-motion-review",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 979,
+  "language": null,
+  "topics": [
+   "image-to-video",
+   "text-to-video-generation",
+   "video-generation",
+   "wan-nsfw",
+   "wan2-2"
+  ],
+  "publishedAt": "2026-12-31T20:57:16Z",
+  "body": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/\n\nREADME 節錄：# Wan 2.2 Motion Review Use this scorecard to compare motion in Wan 2.2 text-to-video and image-to-video clips. It also works for adult-only projects using fictional adults and authorized reference material. ## One scene, two runs A 35-year-old woman in a black jacket turns toward a window, picks up a red mug and sets it on a wooden table. The camera stays still. Generate three clips per workflow. For image-to-video, start with a frame showing the mug on the table. Match duration, resolution and frame rate across runs. Keep failed attempts in the sample. ## Score each clip | Check | 0 | 1 | 2 | | --- | --- | --- | --- | | Motion | Action missing | Abrupt or incomplete | One smooth lift and return | | Contact | Mug floats | Brief slip | Grip stays connected | | Detail | Mug changes shape | Handle flickers | Handle stays stable | | Framing | Scene changes | Slight drift | Window stays fixed | Watch at normal speed first. Then step through the moment the hand touches the mug. Record the first visible defect and its timestamp. Compare median scores out of eight, and report how often the full action succeeds. A sharp still frame can hide a broken transition. ",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "含NSFW主題與成人網站連結，且疑似SEO灌星"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "Zefan-Cai/LastKV",
+  "url": "https://github.com/Zefan-Cai/LastKV",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 936,
+  "language": "Python",
+  "topics": [],
+  "publishedAt": "2026-12-30T04:50:30Z",
+  "body": "\n\nREADME 節錄：# LastKV Blog · Hugging Face Models **LastKV** is a unified PyTorch + Triton library for **1-layer shared KV cache** inference and training across three generative modalities: 1. **3D Novel-View Synthesis (`lastkv.models.nvs_3d`)** — `LastKV-NVS` (`24L → 1L`, `184.8M` params, **24.0× KV compression**, zero-copy CUDA-Graph inference + causal interleaved view-stream `forward_autoregressive_train` & `forward_train`) 2. **Autoregressive Video Generation (`lastkv.models.video_h3`)** — `LastKV-H3` (`50L → 1L`, `33.12B` params, **TP=1..8**, zero-allocation Triton + Hopper cuDNN inference, `sample_kv` autoregressive sampler, V-scale calibration `calibrate_h3_v_scale`, and full **Hybrid Forcing** `LastKVH3HybridForcingTrainer` with `local_prev`, `local_sink`, and chunk-wise Ulysses CP) 3. **Language & Multimodal Models (`lastkv.models.llm_base`, `lastkv.models.hf_retrofit`, `lastkv.models.qwen4`, `lastkv.integrations.vllm`)** — - **From-Scratch Pretraining & Inference**: `RecurrentLastKV` + `FastRecurrentLastKV` (`Split-DAG` / `Layer-Major`, packed `varlen`, `O(1)` ring-buffer decode, FSDP2 + Ulysses CP) - **Post-Training `N → 1L` Retrofit**: Universal HuggingFace CausalLM `retrofit_hf_causal_lm` + universal **`lastkv retrofit` CLI** (`lastkv/cli.py`, auto-detecting pure vs. Hybrid GDN/Mamba/Sliding-Window topologies) + **`LastKV-Qwen3.5-4B` (`24 GDN + 8 Full → 1L [L23]`, `-87.5%` KV)** + full `LastKV-Qwen4-Preview` (`10L → 1L` `[L27]`) Hopper SFT / Deep-Chunk KL / Same-We",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 LLM KV 快取壓縮推論庫，與 AI 開發實質相關"
+  },
+  "scores": [
+   48,
+   48
+  ],
+  "score": 48,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "achimala/superdream",
+  "url": "https://github.com/achimala/superdream",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 907,
+  "language": "Swift",
+  "topics": [],
+  "publishedAt": "2027-01-01T05:02:37Z",
+  "body": "An iOS emulator that gives classic games modern graphics.\n\nREADME 節錄： # superdream superdream is an iOS emulator that gives classic games modern graphics, starting with **Pokémon Emerald**. Your own ROM runs the game. Switch between the original screen and a 3D world with animated battles and touch menus. Built by @anshuc &nbsp;&nbsp; ## Install on your iPhone **Download the latest IPA and follow the illustrated guide →** Use a Windows PC or Mac, a USB data cable, a free Apple Account and an iPhone running iOS 18 or later. No jailbreak required. With a free account, refresh the app every seven days. - Windows instructions · Mac instructions - Release notes and checksums When updating, export your saves first. Keep the app installed and use the same signing account and bundle identifier. ### Mac with Xcode You’ll need an Apple silicon Mac with Xcode 27.2, the Metal toolchain, Python 3.9+, CMake and XcodeGen. 1. Download the source from GitHub using **Code → Download ZIP** and unzip it. Open Terminal in the folder containing `setup` and run ```sh ./setup open ios/superdream.xcodeproj ``` 2. In Xcode, select the **superdream** scheme. Under **Signing & Capabilities** for the app target, choose your team and a unique bundle identifier. 3. Connect your iPhone, select it in Xcode and press **Run**. ## Play Emerald 1. In Files on your iPhone, make sure your legally obtained English Emerald ROM is unzipped. 2. Tap **Choose game**, **Import from Files** or **+** and choose the `.gba` ",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 iOS 模擬器，強化經典遊戲畫面，屬遊戲與繪圖工具"
+  },
+  "scores": [
+   65,
+   65
+  ],
+  "score": 65,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "indahcajames65/wan-video-cost-comparison",
+  "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 857,
+  "language": "HTML",
+  "topics": [
+   "ai-futanari-generator",
+   "image-to-video",
+   "text-to-video-generation",
+   "video-generation",
+   "wan-nsfw",
+   "wan2-2"
+  ],
+  "publishedAt": "2026-12-31T20:44:38Z",
+  "body": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. \n\nREADME 節錄：# Wan 2.2 Video Cost Calculator | Text to Video vs Image to Video Compare two generation runs by **cost per usable second**, accepted clips and total spend. This offline worksheet is for people evaluating Wan workflows, including age-restricted creative projects. The sample scene is safe for work. No model weights, media uploads or API key are needed. ## Run it locally 1. Download index.html using GitHub’s **Download raw file** button and open the saved file in your browser. 2. Select your models and replace the example values with your actual billing and review totals. 3. Export the CSV before closing the page. Your entries are held in memory only. The calculator compares recorded results. It does not generate video, grade images or contact a model provider. Model names follow the official Wan2.2 project. ## A fair comparison Use the same scene, target resolution, duration, number of attempts and acceptance criteria. Record seeds, inference steps, GPU and any changes to the workflow. For an image-to-video run, count the cost of obtaining the starting image once. For text-to-video, include any paid retries. Avoid counting GPU time twice if it is included in a flat charge. **Sample scene:** A fictional 35-year-old photographer in a navy coat turns toward a café window. The camera stays fixed. A silver watch remains",
+  "prefilter": {
+   "label": "BLOCK",
+   "reason": "含 wan-nsfw 標籤及成人工作流內容，且疑似灌星導流"
+  },
+  "scores": null,
+  "score": null,
+  "picked": false,
+  "promptVersion": "118d0780"
+ },
+ {
+  "title": "thumanggors/cancut",
+  "url": "https://github.com/thumanggors/cancut",
+  "source": "GitHub 新專案",
+  "sourceId": "gh-new",
+  "kind": "github",
+  "stars": 856,
+  "language": "Rust",
+  "topics": [
+   "android",
+   "bahasa-indonesia",
+   "egui",
+   "ffmpeg",
+   "indonesia",
+   "open-source",
+   "rust",
+   "subtitles",
+   "video-editor",
+   "wgpu",
+   "whisper",
+   "windows"
+  ],
+  "publishedAt": "2026-12-28T04:40:20Z",
+  "body": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust\n\nREADME 節錄： # CanCut **A free, open-source video editor for Windows and Android, written in Rust.** No watermark. No account needed. Your files stay on your device. 📦 Download • ⚡ Highlights • ✨ Showcase • 📋 Features • 🧵 How it works • ❓ FAQ • 💬 Discord • 💖 Donate &nbsp;&nbsp; &nbsp;&nbsp; English • Bahasa Indonesia ## ⚡ Highlights Tell the AI agent what you want and watch it edit. In this real project it arranged 58 photos into a 3-minute video, then added 116 keyframes, 11 transitions and 63 text clips. The visible cursor is in 0.5.4 and later. The recording is sped up, and the photos and names are blurred for privacy. Swap filters while the video plays. The preview and the export are drawn by the same engine, so what you see is what you get. &nbsp; &nbsp; - 🔒 **Your files stay on your device.** Auto subtitles, background removal and auto-reframing run locally. - 🚫 **No watermark, no sign-in.** Every editing feature works without an account. - 🤖 **Bring your own AI.** Claude, OpenAI, Gemini, OpenRouter or a local server, and you choose what it may see. - 🦀 **One Rust codebase** for both Windows and Android. > [!IMPORTANT] > The app's interface is in Indonesian only for now. Help with translation is welcome; please open an issue first. ## ✨ Showcase | Home | Animated text and captions | |:---:|:---:| | | | | **Color wheels** | **AI agent** | | | | | Home | Timeline | Effe",
+  "prefilter": {
+   "label": "PASS",
+   "reason": "開源 Rust 影片編輯器，內建 AI agent 整合"
+  },
+  "scores": [
+   62,
+   61
+  ],
+  "score": 61,
+  "picked": false,
+  "promptVersion": "118d0780"
+ }
+]

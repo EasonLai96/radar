@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T03:53:54.562Z",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T03:34:43.445Z",
  "siteName": "DSH 雷達",
  "threshold": 66,
  "promptVersions": {
@@ -11,52 +11,19 @@
  },
  "items": [
   {
-   "title": "瀏覽器內的免費設計工具 Bleed",
-   "summary": "Bleed 是免費免註冊的瀏覽器設計工具，排版、修圖、shader 和程式碼共用一個畫布，人與 AI agent 也能一起編輯。",
-   "why": "可接 MCP 讓 AI 改你的遊戲介面，也能寫 WGSL shader 做特效。",
-   "url": "https://github.com/anomalyco/bleed",
+   "title": "AI 儀表板美化 skill",
+   "summary": "unslop-dashboard 是 Claude skill，依序調整間距、顏色、圖示、字型和圖表，讓 AI 做的儀表板更像設計過。",
+   "why": "做網頁後台或數據面板時，可請 Claude 用它改版，並保留原本的資料。",
+   "url": "https://github.com/yasirnoori/unslop-dashboard",
    "source": "GitHub 新專案",
    "alsoFrom": [],
-   "stars": 1141,
-   "score": 74,
+   "stars": 1269,
+   "score": 70,
    "scores": [
-    66,
-    83
+    73,
+    67
    ],
-   "originalTitle": "anomalyco/bleed",
-   "related": []
-  },
-  {
-   "title": "Tressform 用AI做動漫髮型",
-   "summary": "Tressform 是 Blender 的 Agent Skill，依參考圖建出動漫風頭髮並交付可編輯 .blend，V0.4 強化多角度複查。",
-   "why": "想用 AI 輔助 Blender 建模，可看它怎麼把建模流程寫成 Skill。",
-   "url": "https://github.com/Lynays/tressform",
-   "source": "GitHub DSH 生態",
-   "alsoFrom": [],
-   "stars": 238,
-   "score": 67,
-   "scores": [
-    64,
-    71
-   ],
-   "originalTitle": "Lynays/tressform",
-   "related": []
-  },
-  {
-   "title": "Linux 核心編成 WASM 版",
-   "summary": "unkernel 是把真正的 Linux 核心編譯成 WebAssembly 的新專案，系統呼叫由核心直接處理，比模擬整台電腦的 v86 更小更快。",
-   "why": "可當伺服器端程式的沙盒，也能在瀏覽器跑完整 Linux。",
-   "url": "https://simonwillison.net/2026/Dec/31/unkernel",
-   "comments": null,
-   "source": "Simon Willison",
-   "alsoFrom": [],
-   "stars": null,
-   "score": 66,
-   "scores": [
-    66,
-    66
-   ],
-   "originalTitle": "unkernel",
+   "originalTitle": "yasirnoori/unslop-dashboard",
    "related": []
   }
  ],
@@ -64,6 +31,12 @@
   {
    "title": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
+   "score": 65,
+   "source": "GitHub 新專案"
+  },
+  {
+   "title": "achimala/superdream",
+   "url": "https://github.com/achimala/superdream",
    "score": 65,
    "source": "GitHub 新專案"
   },
@@ -78,12 +51,6 @@
    "url": "https://github.com/colombo-77/Trapman",
    "score": 64,
    "source": "GitHub 新專案"
-  },
-  {
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "score": 64,
-   "source": "Hacker News"
   },
   {
    "title": "WindySha/WinDroid",
@@ -109,19 +76,19 @@
    {
     "id": "gh-agent",
     "name": "GitHub Agent 技能",
-    "count": 0,
+    "count": 1,
     "error": null
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "count": 10,
+    "count": 12,
     "error": null
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
-    "count": 3,
+    "count": 4,
     "error": null
    },
    {
@@ -151,23 +118,23 @@
    {
     "id": "latent",
     "name": "Latent Space",
-    "count": 4,
+    "count": 2,
     "error": null
    }
   ],
-  "candidates": 47,
-  "prefilterPass": 37,
-  "scored": 37,
-  "picked": 3,
+  "candidates": 49,
+  "prefilterPass": 35,
+  "scored": 35,
+  "picked": 1,
   "llm": {
-   "calls": 92,
+   "calls": 81,
    "failures": 18,
    "byRoute": {
-    "owob:deepseek-v4.1-flash": 48,
-    "owob:glm-5.3-flash": 22,
-    "avianjay:mrtoasterrr/claude-sonnet-5-5": 4
+    "owob:deepseek-v4.1-flash": 43,
+    "owob:glm-5.3-flash": 19,
+    "avianjay:mrtoasterrr/claude-sonnet-5-5": 1
    },
-   "tokens": 101672
+   "tokens": 82232
   }
  }
 }
